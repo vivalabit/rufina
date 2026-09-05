@@ -12,7 +12,7 @@ import httpx
 from scrapling import Selector
 
 from ..companies import suva
-from .common import Source, Vacancy, clean_text
+from .common import Source, Vacancy, clean_text, swiss_location
 
 
 def zurich(source: Source, client: httpx.Client) -> list[Vacancy]:
@@ -191,29 +191,30 @@ def _unified(client: httpx.Client, board: httpx.URL, locale: str, field: str) ->
 
 def _bechtle(records: list[Vacancy]) -> list[Vacancy]:
     """The CandidateUI component renders the description in a shadow DOM."""
-    from playwright.sync_api import sync_playwright
+    from scrapling.fetchers import DynamicSession
 
     jobs = []
-    with sync_playwright() as playwright:
-        browser = playwright.chromium.launch()
-        page = browser.new_page()
-        try:
-            for vacancy in records:
-                with page.expect_response(
-                    lambda response, key=vacancy.external_id: (
-                        response.url == "https://production.api.recruiting-solutions.org/search"
-                        and response.request.method == "POST"
-                        and f"jobId eq '{key}-" in (response.request.post_data or "")
-                    )
-                ) as result:
-                    page.goto(vacancy.url, wait_until="domcontentloaded")
-                rows = result.value.json()["value"]
-                item = next(
-                    row for row in rows if row["jobId"].split("-")[0] == vacancy.external_id
-                )
-                jobs.append(replace(vacancy, description=item["description"]))
-        finally:
-            browser.close()
+    with DynamicSession(
+        headless=True,
+        google_search=False,
+        capture_xhr=r"^https://production\.api\.recruiting-solutions\.org/search$",
+    ) as browser:
+        for vacancy in records:
+            page = browser.fetch(vacancy.url, network_idle=True)
+            if page.status != 200:
+                raise ValueError(f"Bechtle vacancy page returned {page.status}")
+            rows = (
+                row
+                for result in page.captured_xhr
+                if result.status == 200
+                for row in result.json().get("value", [])
+                if str(row.get("jobId", "")).split("-")[0] == vacancy.external_id
+                and row.get("description")
+            )
+            item = next(rows, None)
+            if item is None:
+                raise ValueError(f"Missing Bechtle details for {vacancy.external_id}")
+            jobs.append(replace(vacancy, description=item["description"]))
     return jobs
 
 
@@ -237,6 +238,14 @@ def successfactors(source: Source, client: httpx.Client) -> list[Vacancy]:
         vacancies = _classic(client, board)
     if board.host == "jobs.bechtle.com" and vacancies:
         return _bechtle(vacancies)
+    if board.host == "jobs.brueckner-group.com" and board.path.startswith("/packsysglobal/"):
+        # All languages share a single international category. The permanent
+        # "General Application" form is present even with no actual jobs.
+        vacancies = [
+            job
+            for job in vacancies
+            if job.title.casefold() != "general application" and swiss_location(job.location)
+        ]
 
     def detail(job: Vacancy) -> Vacancy:
         result = client.get(job.url).raise_for_status()
@@ -261,5 +270,5 @@ def successfactors(source: Source, client: httpx.Client) -> list[Vacancy]:
             apply_url=urljoin(str(result.url), path) if path else None,
         )
 
-    with ThreadPoolExecutor(max_workers=4) as pool:
+    with ThreadPoolExecutor(max_workers=source.options.get("detail_workers", 4)) as pool:
         return list(pool.map(detail, vacancies))
