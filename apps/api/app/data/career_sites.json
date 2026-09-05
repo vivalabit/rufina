@@ -278,7 +278,7 @@
   {"id": "jobcloud", "name": "JobCloud", "url": "https://careers.jobcloud.ch/en/vacancies/", "kind": "swiss", "options": {"platform": "dvinci", "board": "https://mycareer.jobcloud.ch/jobPublication/list.json"}},
   {"id": "jung_von_matt_limmat", "name": "Jung von Matt Limmat", "url": "https://www.jvm.ch/de/jobs", "kind": "pages", "options": {"match": "/de/jobs/[^?#]", "location": "Zürich"}},
   {"id": "ksw", "name": "Kantonsspital Winterthur (KSW)", "url": "https://www.ksw.ch/jobs-karriere/jobs/offene-stellen/", "kind": "swiss", "options": {"platform": "solique", "board": "https://live.solique.ch/ksw/", "location": "Winterthur"}},
-  {"id": "kardex", "name": "Kardex", "url": "https://kardex.wd103.myworkdayjobs.com/Kardex", "kind": "enterprise", "options": {"platform": "workday"}},
+  {"id": "kardex", "name": "Kardex", "url": "https://kardex.wd103.myworkdayjobs.com/Kardex", "kind": "enterprise", "options": {"platform": "workday", "request_interval": 1.5, "country_facet": "locationCountry"}},
   {"id": "kistler", "name": "Kistler", "url": "https://www.kistler.com/CH/de/jobs?country=CH", "kind": "pages", "options": {"match": "/job/\\d+", "location": "Winterthur", "body": "kiep-job-detail"}},
   {"id": "kreativ_media", "name": "Kreativ Media GmbH", "url": "https://www.kreativmedia.ch/de/ueber/jobs/", "kind": "pages", "options": {"match": "/de/ueber/jobs/[^?#]", "location": "Zürich", "exclude": "administration", "empty": "Aktuell sind leider keine Stellen offen"}},
   {"id": "kuhn_rikon", "name": "Kuhn Rikon", "url": "https://kuhnrikon.com/ch_de/ueber-uns/karriere-bei-kuhn-rikon/jobs", "kind": "pages", "options": {"listing": "https://my.jobalino.ch/jobExternalList/de/kuhn-rikon", "match": "/job/de/"}},
