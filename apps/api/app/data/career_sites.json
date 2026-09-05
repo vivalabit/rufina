@@ -122,7 +122,7 @@
   {"id": "quatico_solutions", "name": "Quatico Solutions AG", "url": "https://www.quatico.com/jobs/", "kind": "pages", "options": {"match": "/jobs/[^#?]"}},
   {"id": "qube_research_technologies", "name": "Qube Research & Technologies", "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies", "kind": "feeds", "options": {"provider": "greenhouse", "feed_url": "https://boards-api.greenhouse.io/v1/boards/quberesearchandtechnologies/jobs"}},
   {"id": "quitt_servicehunter", "name": "quitt (ServiceHunter)", "url": "https://quitt.ch/jobs/", "kind": "swiss", "options": {"platform": "join", "code": "quitt"}},
-  {"id": "red_hat", "name": "Red Hat", "url": "https://redhat.wd5.myworkdayjobs.com/Jobs", "kind": "enterprise", "options": {"platform": "workday"}},
+  {"id": "red_hat", "name": "Red Hat", "url": "https://redhat.wd5.myworkdayjobs.com/Jobs", "kind": "enterprise", "options": {"platform": "workday", "request_interval": 1.5, "country_facet": "a"}},
   {"id": "reprisk", "name": "RepRisk", "url": "https://www.reprisk.com/careers", "kind": "feeds", "options": {"provider": "smartrecruiters", "feed_url": "https://api.smartrecruiters.com/v1/companies/RepRiskAG/postings?limit=100"}},
   {"id": "salesforce", "name": "Salesforce", "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site", "kind": "enterprise", "options": {"platform": "workday"}},
   {"id": "sanitas", "name": "Sanitas", "url": "https://www.sanitas.com/en/about-sanitas/career/vacancies.html", "kind": "swiss", "options": {"platform": "prospective", "code": "1002048"}},
