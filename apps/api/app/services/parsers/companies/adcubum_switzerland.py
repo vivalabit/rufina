@@ -13,6 +13,7 @@ from scrapling import Selector
 
 from app.models.parsers import LinkedInSearchRequest, ParsedJob, ParserSearchResponse
 from app.services.parsers.companies.base import DirectCompanyRequestError
+from app.services.parsers.scrapling_client import ScraplingClient
 
 ADCUBUM_JOBS_URL = "https://www.adcubum.com/en/job/list"
 ADCUBUM_COMPANY = "Adcubum AG"
@@ -69,7 +70,7 @@ class AdcubumSwitzerlandJobsParser:
 
     def search(self, request: LinkedInSearchRequest) -> ParserSearchResponse:
         try:
-            with httpx.Client(
+            with ScraplingClient(
                 headers=ADCUBUM_HEADERS,
                 timeout=self.timeout_seconds,
                 follow_redirects=True,
