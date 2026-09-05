@@ -17,6 +17,7 @@ from app.core.vacancy_sources import (
     SUPPORTED_VACANCY_SOURCE_IDS,
     DirectCompanyParserDefinition,
 )
+from app.models.applications import StoredApplicationRecord  # noqa: F401 (register test FK)
 from app.models.job_search import JobSearchPresetCreateRequest
 from app.models.jobs import DiscoveredVacancyRecord
 from app.models.parsers import LinkedInSearchRequest
@@ -216,3 +217,42 @@ def test_scoped_feeds_and_partial_delivery():
     assert [job.title for job in validated.jobs] == ["Cloud", "QA"]
     assert validated.jobs[0].apply_url == BASE + "/2"
     assert error and "detail unavailable" in error
+
+
+def test_watch_accepts_new_structured_openings_and_skips_contact_baseline():
+    baseline = "<h2>Vacancies</h2><p>Send your CV</p>"
+    opts = {
+        "watch": True,
+        "empty": "Vacancies Send your CV",
+        "match": "/jobs/[^/]+",
+        "location": "Zürich",
+    }
+    assert not search({BASE: baseline}, **opts).jobs
+    with pytest.raises(DirectCompanyRequestError, match="confirmed empty"):
+        search({BASE: "<p>Try again later</p>"}, **opts)
+    data = {
+        "@graph": [
+            {"@type": "JobPosting", "title": "Developer", "url": "/jobs/dev", "description": TEXT}
+        ]
+    }
+    jobs = search(
+        {BASE: baseline + f'<script type="application/ld+json">{json.dumps(data)}</script>'}, **opts
+    ).jobs
+    assert [(job.title, job.location) for job in jobs] == [("Developer", "Zürich")]
+
+
+def test_watch_does_not_turn_an_information_page_into_a_position():
+    opts = {"watch": True, "empty": "No vacancies", "match": "/jobs/[^/]+", "location": "Zürich"}
+    link = '<a href="/jobs/info">More</a>'
+    target = BASE + "/info"
+    with pytest.raises(DirectCompanyRequestError, match="Unconfirmed vacancy"):
+        search({BASE: link, target: f"<main><h1>Code of conduct</h1>{TEXT}</main>"}, **opts)
+    result = search(
+        {BASE: link, target: f"<main><h1>Developer</h1>Requirements {TEXT}</main>"}, **opts
+    )
+    assert result.jobs[0].title == "Developer"
+
+
+def test_not_an_ad_when_employer_invites_unsolicited_applications():
+    source = Source("dswiss", "DSwiss", BASE, "feeds", {})
+    assert not normalize(source, [Vacancy("Unsolicited Applications", BASE, "Zürich", TEXT)]).jobs

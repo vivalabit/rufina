@@ -11,7 +11,7 @@ import httpx
 from lxml import etree, html
 from pypdf import PdfReader
 
-from .common import Source, Vacancy, clean_text, swiss_location
+from .common import Source, Vacancy, clean_text, document, swiss_location
 
 Options = dict[str, Any]
 
@@ -24,8 +24,14 @@ def _first(node: html.HtmlElement, selector: str) -> str:
     return next((_text(t) for t in node.cssselect(selector) if _text(t)), "")
 
 
+def _fetch_page(client: httpx.Client, url: str, opts: Options) -> httpx.Response:
+    if opts.get("dynamic"):
+        return client.dynamic(url, wait=900, disable_resources=True)
+    return client.get(url)
+
+
 def _page(response: httpx.Response) -> html.HtmlElement:
-    page = html.fromstring(response.raise_for_status().text)
+    page = document(response)
     for child in page.cssselect("style, noscript, svg, template, iframe"):
         child.drop_tree()
     return page
@@ -108,6 +114,18 @@ def _apple_detail(page: html.HtmlElement, url: str) -> Vacancy:
     )
 
 
+def _check_ad(content: str, url: str) -> None:
+    """Never turn a banner, general invitation or policy PDF into a vacancy."""
+    if not re.search(
+        r"(?i)bewerb|bewirb|aufgaben|anforderungen|wir suchen|dein profil|ihr profil|"
+        r"responsibilit|qualifications|apply (?:now|here|for)|requirements|"
+        r"we are looking for|job description|your role|what you.ll do|"
+        r"vos missions|postuler|candidature",
+        content,
+    ):
+        raise ValueError(f"Unconfirmed vacancy content at {url}")
+
+
 def _detail(
     client: httpx.Client,
     url: str,
@@ -115,10 +133,12 @@ def _detail(
     label: str,
     location: str,
 ) -> Vacancy:
-    response = client.get(url).raise_for_status()
+    response = _fetch_page(client, url, opts).raise_for_status()
     if response.content.startswith(b"%PDF-"):
         pdf = PdfReader(io.BytesIO(response.content))
         content = "\n".join(p.extract_text() for p in pdf.pages)
+        if opts.get("watch"):
+            _check_ad(content, url)
         lines = [line.strip() for line in content.splitlines() if line.strip()]
         title = label if opts.get("use_label") else lines[opts.get("line", 0)]
         title = re.sub(r"\s*\(PDF.*$", "", title, flags=re.IGNORECASE)
@@ -150,6 +170,8 @@ def _detail(
         body = _body(page, opts.get("body", "main"))
         if len(body) > len(clean_text(description)):
             description = body
+    if opts.get("watch") and not schema and apply_url == url:
+        _check_ad(description, url)
     job_type = schema.get("employmentType")
     return Vacancy(
         clean_text(title),
@@ -196,6 +218,15 @@ def _links(page: html.HtmlElement, url: str, opts: Options) -> dict[str, tuple[s
         if not href and a.get("onclick"):
             match = re.search(r"""goToLink\(['"](https://[^'"]+)""", a.get("onclick"))
             href = match[1] if match else ""
+        if opts.get("watch"):
+            if not href or href.startswith(("#", "mailto:", "tel:")):
+                continue
+            link = urlsplit(urljoin(url, href))
+            if (
+                link.path.rstrip("/") == urlsplit(url).path.rstrip("/")
+                and link.query == urlsplit(url).query
+            ):
+                continue
         if not href or not re.search(opts.get("match", "."), href, re.IGNORECASE):
             continue
         if re.search(r"spontanbewerbung|initiativbewerbung|talent[-_]?pool", href, re.IGNORECASE):
@@ -298,7 +329,7 @@ def _structured_board(page: html.HtmlElement, url: str, opts: Options) -> list[V
             Vacancy(
                 title,
                 urljoin(url, link),
-                _location(item),
+                _location(item) or opts.get("location", ""),
                 item["description"],
                 posted_at=item.get("datePosted"),
             )
@@ -310,14 +341,21 @@ def _structured_board(page: html.HtmlElement, url: str, opts: Options) -> list[V
 
 def collect(source: Source, client: httpx.Client) -> list[Vacancy]:
     opts = source.options
-    response = client.get(opts.get("listing", source.url))
+    response = _fetch_page(client, opts.get("listing", source.url), opts)
     url = str(response.url)
     if opts.get("sitemap"):
         links = _sitemap(response, opts)
         page = html.fromstring("<html/>")
     else:
         page = _page(response)
-        if opts.get("structured"):
+        # Structured postings take priority over an invitation to send a CV.
+        if opts.get("structured") or (
+            opts.get("watch")
+            and any(
+                "JobPosting" in (entry.text or "")
+                for entry in page.cssselect('script[type="application/ld+json"]')
+            )
+        ):
             return _structured_board(page, url, opts)
         if opts.get("cards"):
             return _checked(_inline(page, url, opts), page, opts)

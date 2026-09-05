@@ -12,7 +12,7 @@ from urllib.parse import urljoin, urlsplit
 import httpx
 from lxml import html
 
-from .common import Source, Vacancy, clean_text, swiss_location
+from .common import Source, Vacancy, clean_text, document, swiss_location
 
 
 def umantis(source: Source, client: httpx.Client) -> list[Vacancy]:
@@ -21,7 +21,7 @@ def umantis(source: Source, client: httpx.Client) -> list[Vacancy]:
     page = 1
     while True:
         response = client.get(url).raise_for_status()
-        doc = html.fromstring(response.text)
+        doc = document(response)
         entries = doc.xpath('//a[contains(@href,"/Description/")]')
         if not entries:
             if (
@@ -55,7 +55,7 @@ def umantis(source: Source, client: httpx.Client) -> list[Vacancy]:
         url = urljoin(url, unescape(following))
 
     def detail(link: str) -> Vacancy:
-        page = html.document_fromstring(client.get(link).raise_for_status().text)
+        page = document(client.get(link).raise_for_status())
         apply = page.xpath('//a[contains(@href,"/Application/")]/@href')
         if not apply:
             raise ValueError(f"Missing umantis job details: {link}")
@@ -185,7 +185,7 @@ def _custom_list(source: Source, client: httpx.Client):
                 if swiss_location(loc) and "spontanbewerbung" not in row["permalink"].lower():
                     yield Vacancy(clean_text(row["post_title"]), row["permalink"], loc, "")
         return
-    doc = html.fromstring(response.text)
+    doc = document(response)
     if platform == "wingd":
         # The board has two HTML roots. Absolute XPath finds the job list in the second.
         tiles = doc.xpath("//li[@data-url]")
@@ -216,7 +216,7 @@ def custom(source: Source, client: httpx.Client) -> list[Vacancy]:
 
         if urlsplit(record.url).netloc != source.options.get("host", urlsplit(source.url).netloc):
             raise ValueError("Unexpected job host")
-        page = html.fromstring(client.get(record.url).raise_for_status().text)
+        page = document(client.get(record.url).raise_for_status())
         sections = page.xpath(source.options.get("content", "//main"))
         if not sections:
             raise ValueError(f"Missing description for {record.url}")

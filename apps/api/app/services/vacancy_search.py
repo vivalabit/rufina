@@ -555,6 +555,19 @@ def canonical_job_url(value: str | None) -> str:
     ) else ""
     if parts.fragment.startswith(":~:text="):
         item_anchor = parts.fragment
+    # PI-ASP navigates by position UUID, while Tocco uses a numeric key.
+    # Ignore mutable labels, popup mode, and portal/tracking parameters.
+    if (parts.hostname or "").endswith(".pi-asp.de"):
+        match = re.match(
+            r"position,id=([a-fA-F0-9]{8}(?:-[a-fA-F0-9]{4}){3}-[a-fA-F0-9]{12})(?:,|$)",
+            parts.fragment,
+        )
+        if match:
+            item_anchor = "position,id=" + match[1].lower()
+    if parts.hostname in {"tocco.ch", "www.tocco.ch"}:
+        match = re.match(r"detail&key=(\d+)(?:&|$)", parts.fragment)
+        if match:
+            item_anchor = "detail&key=" + match[1]
     # A few direct boards share a single path across all their vacancies.
     # Retain only the record keys. Language and tracking parameters are irrelevant.
     identifiers = sorted(
@@ -562,6 +575,7 @@ def canonical_job_url(value: str | None) -> str:
         for key, value in parse_qsl(parts.query)
         if key.casefold() in {"jobid", "job_id", "vacancyid", "gh_jid", "requisitionid", "yid", "jp"}
         or (key.casefold() == "id" and parts.path.rstrip("/").endswith("/job"))
+        or (key.casefold() == "vacancyno" and parts.path.endswith("/fRecruit__ApplyJob"))
     )
     return urlunsplit(
         (

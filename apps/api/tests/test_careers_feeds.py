@@ -265,3 +265,29 @@ def test_empty_boards_are_distinguished_from_invalid_responses():
             "smartrecruiters",
             {"/board?country=ch&offset=0": {"offset": 0, "totalFound": 2, "content": []}},
         )
+
+
+@pytest.mark.parametrize("code", [200, 404, 429])
+def test_smallpdf_only_uses_workable_when_ashby_is_removed(code):
+    source = Source(
+        "example",
+        "Smallpdf",
+        "https://board.example",
+        "feeds",
+        {"provider": "ashby", "workable_if_missing": "https://archive.example/widget"},
+    )
+    seen = []
+
+    def respond(request):
+        seen.append(request.url.host)
+        if request.url.host == "board.example":
+            return httpx.Response(code, json={"jobs": []})
+        return httpx.Response(200, json={"jobs": []})
+
+    with httpx.Client(transport=httpx.MockTransport(respond)) as client:
+        if code == 429:
+            with pytest.raises(httpx.HTTPStatusError):
+                collect(source, client)
+        else:
+            assert collect(source, client) == []
+    assert seen == (["board.example", "archive.example"] if code == 404 else ["board.example"])
