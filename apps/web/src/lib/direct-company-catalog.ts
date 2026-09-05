@@ -5576,7 +5576,7 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
   {
     id: "wallee",
     name: "Wallee Group",
-    zurichGroup: "watch",
+    zurichGroup: "catalog",
     careersUrl: "https://join.com/companies/wallee",
     logoSrc: "/company-logos/wallee.svg",
     logoAlt: "Wallee Group initials",
