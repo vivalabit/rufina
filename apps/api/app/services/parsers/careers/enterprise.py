@@ -24,12 +24,21 @@ def _workday(source: Source, client: httpx.Client) -> list[Vacancy]:
     url = urlsplit(board)
     tenant = url.path.split("/")[-2] if "/recruiting/" in url.path else url.hostname.split(".")[0]
     api = urljoin(board, f"/wday/cxs/{tenant}/{url.path.split('/')[-1]}")
+    interval = source.options.get("request_interval", 0)
+    next_request = 0.0
 
     def request(path, payload=None):
+        nonlocal next_request
         for attempt in range(3):
+            # Busy tenants rate-limit both search and detail requests. Space
+            # out all requests on these boards, including pagination.
+            if interval and (pause := next_request - time.monotonic()) > 0:
+                time.sleep(pause)
             response = (
                 client.get(api + path) if payload is None else client.post(api + path, json=payload)
             )
+            if interval:
+                next_request = time.monotonic() + interval
             if attempt < 2 and response.status_code == 429:
                 delay = response.headers.get("Retry-After", str(2 ** (attempt + 1)))
                 if delay.isdigit() and int(delay) <= 10:
@@ -51,7 +60,8 @@ def _workday(source: Source, client: httpx.Client) -> list[Vacancy]:
     # Country facets can be custom fields (Salesforce), nested under
     # locationMainGroup, or absent on a site with just one Swiss office.
     field = source.options.get("country_facet")
-    filters = {field: [SWITZERLAND_COUNTRY_FACET]} if field else {}
+    country_value = source.options.get("country_value", SWITZERLAND_COUNTRY_FACET)
+    filters = {field: [country_value]} if field else {}
     first = page(0, filters)
     if first["total"] == 0:
         return []
@@ -82,7 +92,11 @@ def _workday(source: Source, client: httpx.Client) -> list[Vacancy]:
             for facet in iter_facet_nodes(first["facets"])
             if facet["facetParameter"] == field
             for choice in facet["values"]
-            if choice.get("id") == SWITZERLAND_COUNTRY_FACET
+            if choice.get("id") == country_value
+            and (
+                country_value == SWITZERLAND_COUNTRY_FACET
+                or choice.get("descriptor") == "Switzerland"
+            )
         ]
         if counts != [total]:
             raise ValueError("Workday returned an unverified Swiss country filter")
@@ -148,7 +162,7 @@ def _workday(source: Source, client: httpx.Client) -> list[Vacancy]:
             employment_type=info.get("timeType"),
         )
 
-    with ThreadPoolExecutor(max_workers=2) as pool:
+    with ThreadPoolExecutor(max_workers=1 if interval else 2) as pool:
         jobs = [job for job in pool.map(detail, records) if job is not None]
     if jobs and all(job.detail_error for job in jobs):
         raise ValueError(f"No Workday details available: {jobs[0].detail_error}")
@@ -385,37 +399,42 @@ def _phenom(source: Source, client: httpx.Client) -> list[Vacancy]:
 
 def _dxc(source: Source, client: httpx.Client) -> list[Vacancy]:
     """An employer search rendered by the CWS widget, with JSON-LD details."""
-    from playwright.sync_api import sync_playwright
+    from scrapling.fetchers import DynamicSession
 
     board = httpx.URL(source.url).join("/job-search-results/")
     links = {}
-    with sync_playwright() as playwright:
-        browser = playwright.chromium.launch()
-        try:
-            page = browser.new_page()
-            page_number = 1
-            while True:
-                url = board.copy_merge_params({"compliment": "Switzerland", "pg": page_number})
-                page.goto(str(url), wait_until="domcontentloaded")
-                page.wait_for_function(
-                    r"""() => /^\d+$/.test(document.querySelector('#live-results-counter')?.textContent)
-                        && (document.querySelector('#widget-jobsearch-results-list .jobTitle a')
-                            || document.querySelector('#live-results-aria')?.textContent.startsWith('0 Live Results'))"""
-                )
-                total = int(page.locator("#live-results-counter").inner_text())
-                before = len(links)
-                for link in page.locator("#widget-jobsearch-results-list .jobTitle a").all():
-                    target = board.join(link.get_attribute("href"))
-                    if target.host != board.host or not target.path.startswith("/job/"):
-                        raise ValueError("Unexpected DXC job link")
-                    links[str(target)] = None
-                if len(links) == total:
-                    break
-                if len(links) > total or len(links) == before:
-                    raise ValueError("Incomplete DXC search results")
-                page_number += 1
-        finally:
-            browser.close()
+
+    def ready(page):
+        page.wait_for_function(
+            r"""() => /^\d+$/.test(document.querySelector('#live-results-counter')?.textContent)
+                && (document.querySelector('#widget-jobsearch-results-list .jobTitle a')
+                    || document.querySelector('#live-results-aria')?.textContent.startsWith('0 Live Results'))"""
+        )
+
+    with DynamicSession(headless=True, google_search=False) as browser:
+        page_number = 1
+        while True:
+            url = board.copy_merge_params({"compliment": "Switzerland", "pg": page_number})
+            page = browser.fetch(str(url), page_action=ready)
+            if page.status != 200:
+                raise ValueError(f"DXC search returned {page.status}")
+            total = int(page.css("#live-results-counter::text").get() or "-1")
+            before = len(links)
+            for href in page.css("#widget-jobsearch-results-list .jobTitle a::attr(href)").getall():
+                target = board.join(href)
+                if target.host != board.host or not target.path.startswith("/job/"):
+                    raise ValueError("Unexpected DXC job link")
+                links[str(target)] = None
+            if total == 0 and not any(
+                text.startswith("0 Live Results")
+                for text in page.css("#live-results-aria::text").getall()
+            ):
+                raise ValueError("Unconfirmed empty DXC catalog")
+            if len(links) == total:
+                break
+            if len(links) > total or len(links) == before:
+                raise ValueError("Incomplete DXC search results")
+            page_number += 1
 
     jobs = []
     for link in links:
