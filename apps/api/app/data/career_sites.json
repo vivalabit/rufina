@@ -55,7 +55,7 @@
   {"id": "databricks", "name": "Databricks", "url": "https://www.databricks.com/company/careers/open-positions", "kind": "pages", "options": {"links": "#jobWrap a[href]", "local_cards": true, "location": "Zürich"}},
   {"id": "deepjudge", "name": "DeepJudge", "url": "https://jobs.ashbyhq.com/deepjudge", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/deepjudge"}},
   {"id": "denner", "name": "Denner", "url": "https://jobs.migros.ch/de/unsere-unternehmen/denner-ag/offene-stellen", "kind": "enterprise", "options": {"platform": "migros"}},
-  {"id": "dentsu_merkle", "name": "dentsu / Merkle", "url": "https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL", "kind": "enterprise", "options": {"platform": "workday", "country_facet": "locationCountry"}},
+  {"id": "dentsu_merkle", "name": "dentsu / Merkle", "url": "https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL", "kind": "enterprise", "options": {"platform": "workday", "country_facet": "locationCountry", "request_interval": 1.5}},
   {"id": "destinus", "name": "Destinus", "url": "https://apply.workable.com/destinusgroup/", "kind": "feeds", "options": {"provider": "workable", "feed_url": "https://apply.workable.com/api/v1/widget/accounts/destinusgroup"}},
   {"id": "dira_geosystems", "name": "Dira GeoSystems", "url": "https://www.dirageosystems.ch/about.html", "kind": "pages", "options": {"match": "/job-ad-.*-de\\.pdf", "location": "Zürich", "line": 3}},
   {"id": "distran", "name": "Distran", "url": "https://distran.jobs.personio.com/", "kind": "feeds", "options": {"provider": "personio", "feed_url": "https://distran.jobs.personio.com/xml?language=en"}},
