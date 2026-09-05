@@ -2066,7 +2066,7 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
   {
     id: "bluecare",
     name: "BlueCare AG",
-    zurichGroup: "catalog",
+    zurichGroup: "watch",
     careersUrl: "https://bluecare.ch/jobs/",
     logoSrc: "/company-logos/bluecare.svg",
     logoAlt: "BlueCare AG initials",
