@@ -1743,6 +1743,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "usz",
+    name: "Universitätsspital Zürich (USZ)",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.usz.ch/jobs/offene-stellen/",
+    logoSrc: "/company-logos/usz.svg",
+    logoAlt: "Universitätsspital Zürich (USZ) initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

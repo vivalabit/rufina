@@ -5,5 +5,6 @@
   {"id": "kanton_zuerich", "name": "Kanton Zürich", "url": "https://live.solique.ch/kanton-zuerich/", "kind": "swiss", "options": {"platform": "solique", "location": "Kanton Zürich"}},
   {"id": "uzh", "name": "Universität Zürich (UZH)", "url": "https://www.uzh.ch/de/explore/work/jobs", "kind": "swiss", "options": {"platform": "prospective", "code": "1002007"}},
   {"id": "zhaw", "name": "ZHAW", "url": "https://www.zhaw.ch/de/services/jobs-und-karriere/stellenangebote", "kind": "swiss", "options": {"platform": "prospective", "code": "1002929"}},
-  {"id": "stadt_winterthur", "name": "Stadt Winterthur", "url": "https://jobs.winterthur.ch/stellenangebote.html", "kind": "swiss", "options": {"platform": "winterthur", "location": "Winterthur"}}
+  {"id": "stadt_winterthur", "name": "Stadt Winterthur", "url": "https://jobs.winterthur.ch/stellenangebote.html", "kind": "swiss", "options": {"platform": "winterthur", "location": "Winterthur"}},
+  {"id": "usz", "name": "Universitätsspital Zürich (USZ)", "url": "https://www.usz.ch/jobs/offene-stellen/", "kind": "swiss", "options": {"platform": "prospective", "code": "1001134"}}
 ]

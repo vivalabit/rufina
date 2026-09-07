@@ -197,6 +197,7 @@ vacancy-search API key.
 | Universität Zürich (UZH) | [Careers](https://www.uzh.ch/de/explore/work/jobs) | Prospective vacancy catalog |
 | ZHAW | [Careers](https://www.zhaw.ch/de/services/jobs-und-karriere/stellenangebote) | Prospective vacancy catalog |
 | Stadt Winterthur | [Careers](https://jobs.winterthur.ch/stellenangebote.html) | Winterthur vacancy catalog |
+| Universitätsspital Zürich (USZ) | [Careers](https://www.usz.ch/jobs/offene-stellen/) | Prospective vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
