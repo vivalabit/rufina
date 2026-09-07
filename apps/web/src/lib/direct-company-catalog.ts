@@ -1723,6 +1723,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "zhaw",
+    name: "ZHAW",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.zhaw.ch/de/services/jobs-und-karriere/stellenangebote",
+    logoSrc: "/company-logos/zhaw.svg",
+    logoAlt: "ZHAW initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

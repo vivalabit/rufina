@@ -195,6 +195,7 @@ vacancy-search API key.
 | Stadt Zürich | [Careers](https://jobs.stadt-zuerich.ch/search/) | Zurich vacancy catalog |
 | Kanton Zürich | [Careers](https://live.solique.ch/kanton-zuerich/) | Solique vacancy catalog |
 | Universität Zürich (UZH) | [Careers](https://www.uzh.ch/de/explore/work/jobs) | Prospective vacancy catalog |
+| ZHAW | [Careers](https://www.zhaw.ch/de/services/jobs-und-karriere/stellenangebote) | Prospective vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
