@@ -1703,6 +1703,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "kanton_zuerich",
+    name: "Kanton Zürich",
+    zurichGroup: "catalog",
+    careersUrl: "https://live.solique.ch/kanton-zuerich/",
+    logoSrc: "/company-logos/kanton_zuerich.svg",
+    logoAlt: "Kanton Zürich initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
