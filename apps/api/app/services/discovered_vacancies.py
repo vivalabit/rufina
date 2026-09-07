@@ -168,6 +168,9 @@ def discovered_vacancy_to_parsed_job(
 def stable_job_id(job: ParsedJob) -> str:
     source = normalize_source(job.source)
     canonical_url = canonical_job_url(job.url or job.apply_url)
+    # Long ATS paths often differ only after the first 96 characters.
+    if job.raw.get("career_site") and canonical_url:
+        return f"{source}-{sha256_text(canonical_url)[:32]}"
     identity = canonical_url or job_identity(job)
     if not identity:
         identity = hashlib.sha256(

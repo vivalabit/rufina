@@ -7,6 +7,8 @@ import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import type { DirectCompanyDefinition } from "@/lib/direct-company-catalog";
 
+const pageSize = 48;
+
 type DirectCompaniesSourceProps = {
   companies: readonly DirectCompanyDefinition[];
   selectedCompanyIds: string[];
@@ -19,6 +21,7 @@ export function DirectCompaniesSource({
   onSelectedCompanyIdsChange,
 }: DirectCompaniesSourceProps) {
   const [query, setQuery] = useState("");
+  const [visibleCount, setVisibleCount] = useState(pageSize);
   const selectedIds = useMemo(
     () => new Set(selectedCompanyIds),
     [selectedCompanyIds],
@@ -39,6 +42,14 @@ export function DirectCompaniesSource({
   const selectedConfiguredCount = companies.filter((company) =>
     selectedIds.has(company.id),
   ).length;
+  const zurichIds = companies
+    .filter((company) => company.zurichGroup)
+    .map((company) => company.id);
+  const zurichSelected = zurichIds.every((id) => selectedIds.has(id));
+
+  function showMore() {
+    setVisibleCount((count) => Math.min(count + pageSize, filteredCompanies.length));
+  }
 
   function toggleCompany(companyId: string) {
     onSelectedCompanyIdsChange(
@@ -83,12 +94,37 @@ export function DirectCompaniesSource({
         </Button>
       </div>
 
+      {zurichIds.length > 0 && (
+        <div className="mt-3 flex flex-wrap items-center gap-2">
+          <Button
+            type="button"
+            variant="ghost"
+            className="h-8 rounded-md border border-[#fa5d00]/45 px-3 text-xs font-bold"
+            onClick={() =>
+              onSelectedCompanyIdsChange(
+                zurichSelected
+                  ? selectedCompanyIds.filter((id) => !zurichIds.includes(id))
+                  : Array.from(new Set([...selectedCompanyIds, ...zurichIds])),
+              )
+            }
+          >
+            {zurichSelected ? "Clear Zürich group" : "Add Zürich group"} ({zurichIds.length})
+          </Button>
+          <span className="text-xs text-muted">
+            Use the canton filter to narrow vacancies to Zürich.
+          </span>
+        </div>
+      )}
+
       <label className="relative mt-3 block">
         <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted" />
         <input
           type="search"
           value={query}
-          onChange={(event) => setQuery(event.target.value)}
+          onChange={(event) => {
+            setQuery(event.target.value);
+            setVisibleCount(pageSize);
+          }}
           placeholder="Search companies or career pages..."
           className="h-9 w-full rounded-md border border-border bg-white pl-9 pr-3 text-sm font-semibold text-foreground outline-none placeholder:text-muted/65 focus:border-[#fa5d00]/80"
         />
@@ -107,8 +143,20 @@ export function DirectCompaniesSource({
           <p className="mt-1 text-xs font-medium text-muted">Try another name or domain.</p>
         </div>
       ) : (
-        <div className="job-scroll mt-3 grid w-full min-w-0 max-h-56 gap-2 overflow-x-hidden overflow-y-auto pr-1 2xl:max-h-64">
-          {filteredCompanies.map((company) => {
+        <div
+          key={normalizedQuery}
+          className="job-scroll mt-3 grid w-full min-w-0 max-h-56 gap-2 overflow-x-hidden overflow-y-auto pr-1 2xl:max-h-64"
+          onScroll={(event) => {
+            const list = event.currentTarget;
+            if (
+              visibleCount < filteredCompanies.length &&
+              list.scrollTop + list.clientHeight >= list.scrollHeight - 144
+            ) {
+              showMore();
+            }
+          }}
+        >
+          {filteredCompanies.slice(0, visibleCount).map((company) => {
             const selected = selectedIds.has(company.id);
             return (
               <label
@@ -130,6 +178,11 @@ export function DirectCompaniesSource({
                   <span className="block truncate text-sm font-bold text-foreground">
                     {company.name}
                   </span>
+                  {company.zurichGroup === "watch" && (
+                    <span className="block text-xs text-muted">
+                      No Swiss openings at setup
+                    </span>
+                  )}
                   <span className="mt-0.5 block truncate text-xs font-medium text-muted">
                     {company.careersUrl}
                   </span>
@@ -137,6 +190,11 @@ export function DirectCompaniesSource({
               </label>
             );
           })}
+          {filteredCompanies.length > visibleCount && (
+            <Button type="button" variant="ghost" onClick={showMore}>
+              Show more companies ({filteredCompanies.length - visibleCount} left)
+            </Button>
+          )}
         </div>
       )}
     </div>

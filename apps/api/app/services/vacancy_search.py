@@ -7,7 +7,7 @@ from collections.abc import Callable, Mapping, Sequence
 from concurrent.futures import FIRST_COMPLETED, Future, ThreadPoolExecutor, wait
 from dataclasses import dataclass, field
 from typing import Any
-from urllib.parse import urlsplit, urlunsplit
+from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
 from app.core.settings import Settings
 from app.core.vacancy_sources import (
@@ -553,12 +553,22 @@ def canonical_job_url(value: str | None) -> str:
         r"[A-Za-z][A-Za-z0-9_-]*__[0-9a-fA-F]{8}(?:-[0-9a-fA-F]{4}){3}-[0-9a-fA-F]{12}",
         parts.fragment,
     ) else ""
+    if parts.fragment.startswith(":~:text="):
+        item_anchor = parts.fragment
+    # A few direct boards share a single path across all their vacancies.
+    # Retain only the record keys. Language and tracking parameters are irrelevant.
+    identifiers = sorted(
+        (key.casefold(), value)
+        for key, value in parse_qsl(parts.query)
+        if key.casefold() in {"jobid", "job_id", "vacancyid", "gh_jid", "requisitionid", "yid", "jp"}
+        or (key.casefold() == "id" and parts.path.rstrip("/").endswith("/job"))
+    )
     return urlunsplit(
         (
             parts.scheme.casefold(),
             parts.netloc.casefold(),
             parts.path.rstrip("/"),
-            "",
+            urlencode(identifiers),
             item_anchor,
         )
     )

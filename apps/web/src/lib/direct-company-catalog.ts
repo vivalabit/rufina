@@ -4,6 +4,7 @@ export type DirectCompanyDefinition = {
   careersUrl: string;
   logoSrc: string;
   logoAlt: string;
+  zurichGroup?: "catalog" | "watch";
   logoWidth?: number;
   logoHeight?: number;
 };
@@ -1671,6 +1672,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoAlt: "smino AG logo",
     logoWidth: 141,
     logoHeight: 23,
+  },
+  {
+    id: "ubs_experienced",
+    name: "UBS — Experienced Professionals",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5012",
+    logoSrc: "/company-logos/ubs_experienced.svg",
+    logoAlt: "UBS — Experienced Professionals initials",
+    logoWidth: 24,
+    logoHeight: 24,
   },
 ];
 
