@@ -1713,6 +1713,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "uzh",
+    name: "Universität Zürich (UZH)",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.uzh.ch/de/explore/work/jobs",
+    logoSrc: "/company-logos/uzh.svg",
+    logoAlt: "Universität Zürich (UZH) initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
