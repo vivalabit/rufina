@@ -1683,6 +1683,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "migros_mgb",
+    name: "Migros-Genossenschafts-Bund (Group IT)",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.migros.ch/de/unsere-unternehmen/migros-genossenschafts-bund/offene-stellen",
+    logoSrc: "/company-logos/migros_mgb.svg",
+    logoAlt: "Migros-Genossenschafts-Bund (Group IT) initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
