@@ -1753,6 +1753,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "avaloq",
+    name: "Avaloq",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.avaloq.com/careers/job-openings",
+    logoSrc: "/company-logos/avaloq.svg",
+    logoAlt: "Avaloq initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
