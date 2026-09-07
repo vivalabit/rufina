@@ -1693,6 +1693,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "stadt_zuerich",
+    name: "Stadt Zürich",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.stadt-zuerich.ch/search/",
+    logoSrc: "/company-logos/stadt_zuerich.svg",
+    logoAlt: "Stadt Zürich initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

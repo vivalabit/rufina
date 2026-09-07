@@ -192,6 +192,7 @@ vacancy-search API key.
 | Zurich Insurance                  | [Zürich vacancies](https://www.careers.zurich.com/search/?createNewAlert=false&q=&locationsearch=zurich&optionsFacetsDD_shifttype=&optionsFacetsDD_department=&optionsFacetsDD_customfield3=)                                                                                  | SuccessFactors full Zürich catalog with strict result-range reconciliation and CH validation, enriched JobPosting details and direct applications                                                        |
 | UBS — Experienced Professionals | [Careers](https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5012) | UBS vacancy catalog |
 | Migros-Genossenschafts-Bund (Group IT) | [Careers](https://jobs.migros.ch/de/unsere-unternehmen/migros-genossenschafts-bund/offene-stellen) | Migros vacancy catalog |
+| Stadt Zürich | [Careers](https://jobs.stadt-zuerich.ch/search/) | Zurich vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
