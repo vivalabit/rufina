@@ -1733,6 +1733,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "stadt_winterthur",
+    name: "Stadt Winterthur",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.winterthur.ch/stellenangebote.html",
+    logoSrc: "/company-logos/stadt_winterthur.svg",
+    logoAlt: "Stadt Winterthur initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
