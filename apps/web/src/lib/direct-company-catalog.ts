@@ -1903,6 +1903,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "ch_3ap",
+    name: "3ap",
+    zurichGroup: "catalog",
+    careersUrl: "https://3ap.bamboohr.com/careers",
+    logoSrc: "/company-logos/ch_3ap.svg",
+    logoAlt: "3ap initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
