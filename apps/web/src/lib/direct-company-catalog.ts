@@ -1783,6 +1783,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "microsoft_ai",
+    name: "Microsoft AI",
+    zurichGroup: "catalog",
+    careersUrl: "https://job-boards.greenhouse.io/microsoftcorporation",
+    logoSrc: "/company-logos/microsoft_ai.svg",
+    logoAlt: "Microsoft AI initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

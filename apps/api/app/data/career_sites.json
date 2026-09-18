@@ -9,5 +9,6 @@
   {"id": "usz", "name": "Universitätsspital Zürich (USZ)", "url": "https://www.usz.ch/jobs/offene-stellen/", "kind": "swiss", "options": {"platform": "prospective", "code": "1001134"}},
   {"id": "avaloq", "name": "Avaloq", "url": "https://www.avaloq.com/careers/job-openings", "kind": "feeds", "options": {"provider": "smartrecruiters", "feed_url": "https://api.smartrecruiters.com/v1/companies/Avaloq1/postings?limit=100"}},
   {"id": "vontobel", "name": "Vontobel", "url": "https://www.vontobel.com/en-ch/about-vontobel/careers/open-positions/", "kind": "pages", "options": {"match": "/open-positions/[0-9]", "label": "Zürich|Lugano|Genève|Geneva|Bern|Basel|Lucerne|Luzern|St. Gallen|Lausanne"}},
-  {"id": "apple", "name": "Apple", "url": "https://jobs.apple.com/en-us/search?location=zurich-state151", "kind": "pages", "options": {"links": "h3 a[href*=\"/details/\"]", "pages": "apple"}}
+  {"id": "apple", "name": "Apple", "url": "https://jobs.apple.com/en-us/search?location=zurich-state151", "kind": "pages", "options": {"links": "h3 a[href*=\"/details/\"]", "pages": "apple"}},
+  {"id": "microsoft_ai", "name": "Microsoft AI", "url": "https://job-boards.greenhouse.io/microsoftcorporation", "kind": "feeds", "options": {"provider": "greenhouse", "feed_url": "https://boards-api.greenhouse.io/v1/boards/microsoftcorporation/jobs"}}
 ]
