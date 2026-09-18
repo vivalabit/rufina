@@ -216,6 +216,7 @@ vacancy-search API key.
 | 3ap | [Careers](https://3ap.bamboohr.com/careers) | BambooHR vacancy catalog |
 | GetYourGuide | [Careers](https://www.getyourguide.careers/open-roles) | Official vacancy listings and detailed job postings |
 | Act / BJAK | [Careers](https://jobs.ashbyhq.com/actcareers) | Ashby vacancy catalog |
+| AI Medical | [Careers](https://www.ai-medical.ch/careers) | Embedded vacancy cards with individual text links |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

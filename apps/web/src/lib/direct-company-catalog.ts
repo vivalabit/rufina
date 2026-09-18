@@ -1933,6 +1933,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "ai_medical",
+    name: "AI Medical",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.ai-medical.ch/careers",
+    logoSrc: "/company-logos/ai_medical.svg",
+    logoAlt: "AI Medical initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
