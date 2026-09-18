@@ -1863,6 +1863,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "eawag",
+    name: "Eawag",
+    zurichGroup: "catalog",
+    careersUrl: "https://apply.refline.ch/673277/search.html?lang=de",
+    logoSrc: "/company-logos/eawag.svg",
+    logoAlt: "Eawag initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

@@ -17,5 +17,6 @@
   {"id": "netcloud", "name": "Netcloud AG", "url": "https://www.netcloud.ch/jobs", "kind": "pages", "options": {"match": "/offene-stellen/."}},
   {"id": "mesoneer", "name": "mesoneer", "url": "https://www.mesoneer.io/about/jobs", "kind": "pages", "options": {"match": "^/job/.", "swiss_only": true}},
   {"id": "twint", "name": "TWINT", "url": "https://careers.twint.ch/", "kind": "feeds", "options": {"provider": "recruitee", "feed_url": "https://careers.twint.ch/api/offers/"}},
-  {"id": "empa", "name": "Empa", "url": "https://apply.refline.ch/673276/search.html?form.buttons.listAll=1", "kind": "swiss", "options": {"platform": "refline", "code": "673276"}}
+  {"id": "empa", "name": "Empa", "url": "https://apply.refline.ch/673276/search.html?form.buttons.listAll=1", "kind": "swiss", "options": {"platform": "refline", "code": "673276"}},
+  {"id": "eawag", "name": "Eawag", "url": "https://apply.refline.ch/673277/search.html?lang=de", "kind": "swiss", "options": {"platform": "refline", "code": "673277"}}
 ]
