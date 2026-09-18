@@ -1763,6 +1763,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "vontobel",
+    name: "Vontobel",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.vontobel.com/en-ch/about-vontobel/careers/open-positions/",
+    logoSrc: "/company-logos/vontobel.svg",
+    logoAlt: "Vontobel initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
