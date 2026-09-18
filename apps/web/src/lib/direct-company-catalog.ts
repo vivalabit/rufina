@@ -1773,6 +1773,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "apple",
+    name: "Apple",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.apple.com/en-us/search?location=zurich-state151",
+    logoSrc: "/company-logos/apple.svg",
+    logoAlt: "Apple initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

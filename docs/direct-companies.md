@@ -200,6 +200,7 @@ vacancy-search API key.
 | Universitätsspital Zürich (USZ) | [Careers](https://www.usz.ch/jobs/offene-stellen/) | Prospective vacancy catalog |
 | Avaloq | [Careers](https://www.avaloq.com/careers/job-openings) | SmartRecruiters vacancy catalog |
 | Vontobel | [Careers](https://www.vontobel.com/en-ch/about-vontobel/careers/open-positions/) | Official vacancy listings and detailed job postings |
+| Apple | [Careers](https://jobs.apple.com/en-us/search?location=zurich-state151) | Official vacancy listings and detailed job postings |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
