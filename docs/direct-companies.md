@@ -202,6 +202,7 @@ vacancy-search API key.
 | Vontobel | [Careers](https://www.vontobel.com/en-ch/about-vontobel/careers/open-positions/) | Official vacancy listings and detailed job postings |
 | Apple | [Careers](https://jobs.apple.com/en-us/search?location=zurich-state151) | Official vacancy listings and detailed job postings |
 | Microsoft AI | [Careers](https://job-boards.greenhouse.io/microsoftcorporation) | Greenhouse vacancy catalog |
+| G+D Netcetera | [Careers](https://apply.workable.com/netcetera/) | Workable vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

@@ -1793,6 +1793,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "netcetera",
+    name: "G+D Netcetera",
+    zurichGroup: "catalog",
+    careersUrl: "https://apply.workable.com/netcetera/",
+    logoSrc: "/company-logos/netcetera.svg",
+    logoAlt: "G+D Netcetera initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
