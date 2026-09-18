@@ -1953,6 +1953,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "andeo",
+    name: "Andeo",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.andeo.ch/unternehmen/freie_stellen.html",
+    logoSrc: "/company-logos/andeo.svg",
+    logoAlt: "Andeo initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
