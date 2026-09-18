@@ -22,5 +22,6 @@
   {"id": "ekz", "name": "EKZ / enersuisse AG", "url": "https://jobs.ekz.ch/", "kind": "swiss", "options": {"platform": "prospective", "code": "1003036"}},
   {"id": "ipt", "name": "ipt (Innovation Process Technology)", "url": "https://karriere.ipt.ch/jobs", "kind": "extra", "options": {"provider": "ipt", "feed_url": "https://karriere.ipt.ch/sitemaps-1-section-jobs-2-sitemap.xml"}},
   {"id": "sopra_steria", "name": "Sopra Steria", "url": "https://www.soprasteria.ch/karriere/offene-stellen-in-der-schweiz", "kind": "feeds", "options": {"provider": "smartrecruiters", "feed_url": "https://api.smartrecruiters.com/v1/companies/SopraSteria1/postings?limit=100"}},
-  {"id": "ch_3ap", "name": "3ap", "url": "https://3ap.bamboohr.com/careers", "kind": "feeds", "options": {"provider": "bamboohr", "feed_url": "https://3ap.bamboohr.com/careers/list"}}
+  {"id": "ch_3ap", "name": "3ap", "url": "https://3ap.bamboohr.com/careers", "kind": "feeds", "options": {"provider": "bamboohr", "feed_url": "https://3ap.bamboohr.com/careers/list"}},
+  {"id": "getyourguide", "name": "GetYourGuide", "url": "https://www.getyourguide.careers/open-roles", "kind": "pages", "options": {"match": "^/jobs/.", "local_cards": true, "location_selector": ".tag.flag-location"}}
 ]

@@ -214,6 +214,7 @@ vacancy-search API key.
 | ipt (Innovation Process Technology) | [Careers](https://karriere.ipt.ch/jobs) | Ipt vacancy catalog |
 | Sopra Steria | [Careers](https://www.soprasteria.ch/karriere/offene-stellen-in-der-schweiz) | SmartRecruiters vacancy catalog |
 | 3ap | [Careers](https://3ap.bamboohr.com/careers) | BambooHR vacancy catalog |
+| GetYourGuide | [Careers](https://www.getyourguide.careers/open-roles) | Official vacancy listings and detailed job postings |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

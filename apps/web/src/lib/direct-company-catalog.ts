@@ -1913,6 +1913,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "getyourguide",
+    name: "GetYourGuide",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.getyourguide.careers/open-roles",
+    logoSrc: "/company-logos/getyourguide.svg",
+    logoAlt: "GetYourGuide initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
