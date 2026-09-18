@@ -1893,6 +1893,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "sopra_steria",
+    name: "Sopra Steria",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.soprasteria.ch/karriere/offene-stellen-in-der-schweiz",
+    logoSrc: "/company-logos/sopra_steria.svg",
+    logoAlt: "Sopra Steria initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

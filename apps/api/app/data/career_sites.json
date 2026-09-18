@@ -20,5 +20,6 @@
   {"id": "empa", "name": "Empa", "url": "https://apply.refline.ch/673276/search.html?form.buttons.listAll=1", "kind": "swiss", "options": {"platform": "refline", "code": "673276"}},
   {"id": "eawag", "name": "Eawag", "url": "https://apply.refline.ch/673277/search.html?lang=de", "kind": "swiss", "options": {"platform": "refline", "code": "673277"}},
   {"id": "ekz", "name": "EKZ / enersuisse AG", "url": "https://jobs.ekz.ch/", "kind": "swiss", "options": {"platform": "prospective", "code": "1003036"}},
-  {"id": "ipt", "name": "ipt (Innovation Process Technology)", "url": "https://karriere.ipt.ch/jobs", "kind": "extra", "options": {"provider": "ipt", "feed_url": "https://karriere.ipt.ch/sitemaps-1-section-jobs-2-sitemap.xml"}}
+  {"id": "ipt", "name": "ipt (Innovation Process Technology)", "url": "https://karriere.ipt.ch/jobs", "kind": "extra", "options": {"provider": "ipt", "feed_url": "https://karriere.ipt.ch/sitemaps-1-section-jobs-2-sitemap.xml"}},
+  {"id": "sopra_steria", "name": "Sopra Steria", "url": "https://www.soprasteria.ch/karriere/offene-stellen-in-der-schweiz", "kind": "feeds", "options": {"provider": "smartrecruiters", "feed_url": "https://api.smartrecruiters.com/v1/companies/SopraSteria1/postings?limit=100"}}
 ]

@@ -212,6 +212,7 @@ vacancy-search API key.
 | Eawag | [Careers](https://apply.refline.ch/673277/search.html?lang=de) | Refline vacancy catalog |
 | EKZ / enersuisse AG | [Careers](https://jobs.ekz.ch/) | Prospective vacancy catalog |
 | ipt (Innovation Process Technology) | [Careers](https://karriere.ipt.ch/jobs) | Ipt vacancy catalog |
+| Sopra Steria | [Careers](https://www.soprasteria.ch/karriere/offene-stellen-in-der-schweiz) | SmartRecruiters vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
