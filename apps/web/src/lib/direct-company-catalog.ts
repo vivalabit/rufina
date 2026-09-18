@@ -1853,6 +1853,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "empa",
+    name: "Empa",
+    zurichGroup: "catalog",
+    careersUrl: "https://apply.refline.ch/673276/search.html?form.buttons.listAll=1",
+    logoSrc: "/company-logos/empa.svg",
+    logoAlt: "Empa initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
