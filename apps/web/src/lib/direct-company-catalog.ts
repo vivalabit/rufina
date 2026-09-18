@@ -1883,6 +1883,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "ipt",
+    name: "ipt (Innovation Process Technology)",
+    zurichGroup: "catalog",
+    careersUrl: "https://karriere.ipt.ch/jobs",
+    logoSrc: "/company-logos/ipt.svg",
+    logoAlt: "ipt (Innovation Process Technology) initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
