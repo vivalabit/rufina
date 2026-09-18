@@ -204,6 +204,7 @@ vacancy-search API key.
 | Microsoft AI | [Careers](https://job-boards.greenhouse.io/microsoftcorporation) | Greenhouse vacancy catalog |
 | G+D Netcetera | [Careers](https://apply.workable.com/netcetera/) | Workable vacancy catalog |
 | Mettler Toledo | [Careers](https://jobs.mt.com/en/location/jobs/36870/2658434/2) | Official vacancy listings and detailed job postings |
+| Belimo | [Careers](https://jobsredirect.belimo.com/search/) | SuccessFactors vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

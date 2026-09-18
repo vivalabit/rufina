@@ -1813,6 +1813,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "belimo",
+    name: "Belimo",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobsredirect.belimo.com/search/",
+    logoSrc: "/company-logos/belimo.svg",
+    logoAlt: "Belimo initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
