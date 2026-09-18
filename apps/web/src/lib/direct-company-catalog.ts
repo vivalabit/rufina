@@ -1843,6 +1843,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "twint",
+    name: "TWINT",
+    zurichGroup: "catalog",
+    careersUrl: "https://careers.twint.ch/",
+    logoSrc: "/company-logos/twint.svg",
+    logoAlt: "TWINT initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

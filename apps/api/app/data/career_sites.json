@@ -15,5 +15,6 @@
   {"id": "mettler_toledo", "name": "Mettler Toledo", "url": "https://jobs.mt.com/en/location/jobs/36870/2658434/2", "kind": "pages", "options": {"match": "/en/job/", "links": "#search-results-list a[href]", "pages": "talentbrew"}},
   {"id": "belimo", "name": "Belimo", "url": "https://jobsredirect.belimo.com/search/", "kind": "enterprise", "options": {"platform": "successfactors", "country": "CH"}},
   {"id": "netcloud", "name": "Netcloud AG", "url": "https://www.netcloud.ch/jobs", "kind": "pages", "options": {"match": "/offene-stellen/."}},
-  {"id": "mesoneer", "name": "mesoneer", "url": "https://www.mesoneer.io/about/jobs", "kind": "pages", "options": {"match": "^/job/.", "swiss_only": true}}
+  {"id": "mesoneer", "name": "mesoneer", "url": "https://www.mesoneer.io/about/jobs", "kind": "pages", "options": {"match": "^/job/.", "swiss_only": true}},
+  {"id": "twint", "name": "TWINT", "url": "https://careers.twint.ch/", "kind": "feeds", "options": {"provider": "recruitee", "feed_url": "https://careers.twint.ch/api/offers/"}}
 ]

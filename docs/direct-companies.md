@@ -207,6 +207,7 @@ vacancy-search API key.
 | Belimo | [Careers](https://jobsredirect.belimo.com/search/) | SuccessFactors vacancy catalog |
 | Netcloud AG | [Careers](https://www.netcloud.ch/jobs) | Official vacancy listings and detailed job postings |
 | mesoneer | [Careers](https://www.mesoneer.io/about/jobs) | Official vacancy listings and detailed job postings |
+| TWINT | [Careers](https://careers.twint.ch/) | Recruitee vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
