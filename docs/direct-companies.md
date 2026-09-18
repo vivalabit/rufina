@@ -217,6 +217,7 @@ vacancy-search API key.
 | GetYourGuide | [Careers](https://www.getyourguide.careers/open-roles) | Official vacancy listings and detailed job postings |
 | Act / BJAK | [Careers](https://jobs.ashbyhq.com/actcareers) | Ashby vacancy catalog |
 | AI Medical | [Careers](https://www.ai-medical.ch/careers) | Embedded vacancy cards with individual text links |
+| Allianz Suisse | [Careers](https://careers.allianz.com/ch/de/it-jobs) | Phenom vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

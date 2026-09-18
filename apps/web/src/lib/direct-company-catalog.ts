@@ -1943,6 +1943,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "allianz_suisse",
+    name: "Allianz Suisse",
+    zurichGroup: "catalog",
+    careersUrl: "https://careers.allianz.com/ch/de/it-jobs",
+    logoSrc: "/company-logos/allianz_suisse.svg",
+    logoAlt: "Allianz Suisse initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

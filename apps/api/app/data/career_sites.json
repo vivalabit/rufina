@@ -25,5 +25,6 @@
   {"id": "ch_3ap", "name": "3ap", "url": "https://3ap.bamboohr.com/careers", "kind": "feeds", "options": {"provider": "bamboohr", "feed_url": "https://3ap.bamboohr.com/careers/list"}},
   {"id": "getyourguide", "name": "GetYourGuide", "url": "https://www.getyourguide.careers/open-roles", "kind": "pages", "options": {"match": "^/jobs/.", "local_cards": true, "location_selector": ".tag.flag-location"}},
   {"id": "act_bjak", "name": "Act / BJAK", "url": "https://jobs.ashbyhq.com/actcareers", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/actcareers"}},
-  {"id": "ai_medical", "name": "AI Medical", "url": "https://www.ai-medical.ch/careers", "kind": "pages", "options": {"cards": "article.card", "title": "h3 button .text-balance", "location_selector": "h3 .rounded-full:last-child"}}
+  {"id": "ai_medical", "name": "AI Medical", "url": "https://www.ai-medical.ch/careers", "kind": "pages", "options": {"cards": "article.card", "title": "h3 button .text-balance", "location_selector": "h3 .rounded-full:last-child"}},
+  {"id": "allianz_suisse", "name": "Allianz Suisse", "url": "https://careers.allianz.com/ch/de/it-jobs", "kind": "extra", "options": {"provider": "phenom", "feed_url": "https://careers.allianz.com/ch/de/search-results"}}
 ]
