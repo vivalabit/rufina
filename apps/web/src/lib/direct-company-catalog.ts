@@ -1833,6 +1833,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "mesoneer",
+    name: "mesoneer",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.mesoneer.io/about/jobs",
+    logoSrc: "/company-logos/mesoneer.svg",
+    logoAlt: "mesoneer initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

@@ -206,6 +206,7 @@ vacancy-search API key.
 | Mettler Toledo | [Careers](https://jobs.mt.com/en/location/jobs/36870/2658434/2) | Official vacancy listings and detailed job postings |
 | Belimo | [Careers](https://jobsredirect.belimo.com/search/) | SuccessFactors vacancy catalog |
 | Netcloud AG | [Careers](https://www.netcloud.ch/jobs) | Official vacancy listings and detailed job postings |
+| mesoneer | [Careers](https://www.mesoneer.io/about/jobs) | Official vacancy listings and detailed job postings |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
