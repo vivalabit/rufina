@@ -210,6 +210,7 @@ vacancy-search API key.
 | TWINT | [Careers](https://careers.twint.ch/) | Recruitee vacancy catalog |
 | Empa | [Careers](https://apply.refline.ch/673276/search.html?form.buttons.listAll=1) | Refline vacancy catalog |
 | Eawag | [Careers](https://apply.refline.ch/673277/search.html?lang=de) | Refline vacancy catalog |
+| EKZ / enersuisse AG | [Careers](https://jobs.ekz.ch/) | Prospective vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

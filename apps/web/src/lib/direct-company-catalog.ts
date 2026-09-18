@@ -1873,6 +1873,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "ekz",
+    name: "EKZ / enersuisse AG",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.ekz.ch/",
+    logoSrc: "/company-logos/ekz.svg",
+    logoAlt: "EKZ / enersuisse AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
