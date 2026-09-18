@@ -13,5 +13,6 @@
   {"id": "microsoft_ai", "name": "Microsoft AI", "url": "https://job-boards.greenhouse.io/microsoftcorporation", "kind": "feeds", "options": {"provider": "greenhouse", "feed_url": "https://boards-api.greenhouse.io/v1/boards/microsoftcorporation/jobs"}},
   {"id": "netcetera", "name": "G+D Netcetera", "url": "https://apply.workable.com/netcetera/", "kind": "feeds", "options": {"provider": "workable", "feed_url": "https://apply.workable.com/api/v1/widget/accounts/netcetera"}},
   {"id": "mettler_toledo", "name": "Mettler Toledo", "url": "https://jobs.mt.com/en/location/jobs/36870/2658434/2", "kind": "pages", "options": {"match": "/en/job/", "links": "#search-results-list a[href]", "pages": "talentbrew"}},
-  {"id": "belimo", "name": "Belimo", "url": "https://jobsredirect.belimo.com/search/", "kind": "enterprise", "options": {"platform": "successfactors", "country": "CH"}}
+  {"id": "belimo", "name": "Belimo", "url": "https://jobsredirect.belimo.com/search/", "kind": "enterprise", "options": {"platform": "successfactors", "country": "CH"}},
+  {"id": "netcloud", "name": "Netcloud AG", "url": "https://www.netcloud.ch/jobs", "kind": "pages", "options": {"match": "/offene-stellen/."}}
 ]

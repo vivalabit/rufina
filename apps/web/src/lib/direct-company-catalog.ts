@@ -1823,6 +1823,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "netcloud",
+    name: "Netcloud AG",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.netcloud.ch/jobs",
+    logoSrc: "/company-logos/netcloud.svg",
+    logoAlt: "Netcloud AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
