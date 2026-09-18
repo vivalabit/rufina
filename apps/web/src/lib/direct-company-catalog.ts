@@ -1923,6 +1923,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "act_bjak",
+    name: "Act / BJAK",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.ashbyhq.com/actcareers",
+    logoSrc: "/company-logos/act_bjak.svg",
+    logoAlt: "Act / BJAK initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
