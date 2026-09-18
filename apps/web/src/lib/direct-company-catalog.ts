@@ -1803,6 +1803,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "mettler_toledo",
+    name: "Mettler Toledo",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.mt.com/en/location/jobs/36870/2658434/2",
+    logoSrc: "/company-logos/mettler_toledo.svg",
+    logoAlt: "Mettler Toledo initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
