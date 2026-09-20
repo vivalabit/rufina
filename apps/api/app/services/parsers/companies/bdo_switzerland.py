@@ -9,6 +9,7 @@ import httpx
 
 from app.models.parsers import LinkedInSearchRequest, ParsedJob, ParserSearchResponse
 from app.services.parsers.companies.base import DirectCompanyRequestError
+from app.services.parsers.scrapling_client import ScraplingClient
 
 BDO_SWITZERLAND_JOBS_BASE_URL = "https://www.bdo.ch/en-gb/careers/open-jobs"
 BDO_SWITZERLAND_JOBS_API_URL = (
@@ -63,7 +64,7 @@ class BdoSwitzerlandJobsParser:
 
     def search(self, request: LinkedInSearchRequest) -> ParserSearchResponse:
         try:
-            with httpx.Client(
+            with ScraplingClient(
                 headers={**BDO_SWITZERLAND_HEADERS, "Referer": self.base_url},
                 timeout=self.timeout_seconds,
                 follow_redirects=True,
