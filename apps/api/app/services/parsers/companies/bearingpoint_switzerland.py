@@ -13,6 +13,7 @@ from scrapling import Selector
 
 from app.models.parsers import LinkedInSearchRequest, ParsedJob, ParserSearchResponse
 from app.services.parsers.companies.base import DirectCompanyRequestError
+from app.services.parsers.scrapling_client import ScraplingClient
 
 BEARINGPOINT_JOBS_BASE_URL = (
     "https://www.bearingpoint.com/de-ch/karriere/stellenangebote/?country=CH"
@@ -68,7 +69,7 @@ class BearingpointSwitzerlandJobsParser:
 
     def search(self, request: LinkedInSearchRequest) -> ParserSearchResponse:
         try:
-            with httpx.Client(
+            with ScraplingClient(
                 headers=BEARINGPOINT_HEADERS,
                 timeout=self.timeout_seconds,
                 follow_redirects=True,
