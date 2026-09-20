@@ -12,6 +12,7 @@ import httpx
 
 from app.models.parsers import LinkedInSearchRequest, ParsedJob, ParserSearchResponse
 from app.services.parsers.companies.base import DirectCompanyRequestError
+from app.services.parsers.scrapling_client import ScraplingClient
 
 AMAZON_SWITZERLAND_JOBS_BASE_URL = "https://www.amazon.jobs/content/en/locations/switzerland/zurich"
 AMAZON_JOBS_API_URL = "https://www.amazon.jobs/en/search.json"
@@ -57,7 +58,7 @@ class AmazonSwitzerlandJobsParser:
 
     def search(self, request: LinkedInSearchRequest) -> ParserSearchResponse:
         try:
-            with httpx.Client(
+            with ScraplingClient(
                 headers={**AMAZON_HEADERS, "Referer": self.base_url},
                 timeout=self.timeout_seconds,
                 follow_redirects=True,
