@@ -13,6 +13,7 @@ from scrapling import Selector
 
 from app.models.parsers import LinkedInSearchRequest, ParsedJob, ParserSearchResponse
 from app.services.parsers.companies.base import DirectCompanyRequestError
+from app.services.parsers.scrapling_client import ScraplingClient
 
 AITY_JOBS_URL = "https://aity.ch/jobs"
 AITY_CAREER_CENTER_URL = "https://jobs.aity.ch/"
@@ -69,7 +70,7 @@ class AityJobsParser:
 
     def search(self, request: LinkedInSearchRequest) -> ParserSearchResponse:
         try:
-            with httpx.Client(
+            with ScraplingClient(
                 headers=AITY_HEADERS,
                 timeout=self.timeout_seconds,
                 follow_redirects=True,
