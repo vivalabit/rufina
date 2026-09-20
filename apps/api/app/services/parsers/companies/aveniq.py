@@ -10,6 +10,7 @@ import httpx
 
 from app.models.parsers import LinkedInSearchRequest, ParsedJob, ParserSearchResponse
 from app.services.parsers.companies.base import DirectCompanyRequestError
+from app.services.parsers.scrapling_client import ScraplingClient
 
 AVENIQ_JOBS_BASE_URL = "https://aveniq.recruitee.com/"
 AVENIQ_JOBS_API_URL = "https://aveniq.recruitee.com/api/offers/"
@@ -64,7 +65,7 @@ class AveniqJobsParser:
 
     def search(self, request: LinkedInSearchRequest) -> ParserSearchResponse:
         try:
-            with httpx.Client(
+            with ScraplingClient(
                 headers={**AVENIQ_HEADERS, "Referer": self.base_url},
                 timeout=self.timeout_seconds,
                 follow_redirects=True,
