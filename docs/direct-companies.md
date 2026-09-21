@@ -224,6 +224,7 @@ vacancy-search API key.
 | Anza | [Careers](https://apply.workable.com/anza-xyz/) | Workable vacancy catalog |
 | Artefact | [Careers](https://www.artefact.com/careers/explore-our-jobs) | Greenhouse vacancy catalog |
 | Artifact | [Careers](https://artifact.swiss/en/career/) | Recruitee vacancy catalog |
+| aspaara | [Careers](https://join.com/companies/aspaara) | JOIN vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

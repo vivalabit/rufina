@@ -2013,6 +2013,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "aspaara",
+    name: "aspaara",
+    zurichGroup: "catalog",
+    careersUrl: "https://join.com/companies/aspaara",
+    logoSrc: "/company-logos/aspaara.svg",
+    logoAlt: "aspaara initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
