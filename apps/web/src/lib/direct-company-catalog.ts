@@ -2073,6 +2073,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "capcargo",
+    name: "CAPcargo AG",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.capcargo.com/jobs-career-switzerland/",
+    logoSrc: "/company-logos/capcargo.svg",
+    logoAlt: "CAPcargo AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

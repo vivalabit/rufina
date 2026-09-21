@@ -230,6 +230,7 @@ vacancy-search API key.
 | Blockstream | [Careers](https://jobs.ashbyhq.com/blockstream) | Ashby vacancy catalog |
 | BLP Digital | [Careers](https://jobs.ashbyhq.com/blp-digital) | Ashby vacancy catalog |
 | BlueCare AG | [Careers](https://bluecare.ch/jobs/) | Workday vacancy catalog |
+| CAPcargo AG | [Careers](https://www.capcargo.com/jobs-career-switzerland/) | Official vacancy listings and detailed job postings |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
