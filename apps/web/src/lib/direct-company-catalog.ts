@@ -2033,6 +2033,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "bcg",
+    name: "BCG / BCG Platinion",
+    zurichGroup: "catalog",
+    careersUrl: "https://careers.bcg.com/global/en/search-results",
+    logoSrc: "/company-logos/bcg.svg",
+    logoAlt: "BCG / BCG Platinion initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

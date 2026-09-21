@@ -34,5 +34,6 @@
   {"id": "artefact", "name": "Artefact", "url": "https://www.artefact.com/careers/explore-our-jobs", "kind": "feeds", "options": {"provider": "greenhouse", "feed_url": "https://boards-api.greenhouse.io/v1/boards/artefactjobs/jobs"}},
   {"id": "artifact", "name": "Artifact", "url": "https://artifact.swiss/en/career/", "kind": "feeds", "options": {"provider": "recruitee", "feed_url": "https://artifactsa.recruitee.com/api/offers/"}},
   {"id": "aspaara", "name": "aspaara", "url": "https://join.com/companies/aspaara", "kind": "swiss", "options": {"platform": "join", "code": "aspaara"}},
-  {"id": "axept", "name": "Axept", "url": "https://www.axept.ch/offene-stellen", "kind": "pages", "options": {"match": "/offene-stellen/detail/", "up": 2, "card_location": "data-location", "card_title": ".ax-job__title", "use_label": true}}
+  {"id": "axept", "name": "Axept", "url": "https://www.axept.ch/offene-stellen", "kind": "pages", "options": {"match": "/offene-stellen/detail/", "up": 2, "card_location": "data-location", "card_title": ".ax-job__title", "use_label": true}},
+  {"id": "bcg", "name": "BCG / BCG Platinion", "url": "https://careers.bcg.com/global/en/search-results", "kind": "extra", "options": {"provider": "phenom"}}
 ]
