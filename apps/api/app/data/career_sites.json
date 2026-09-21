@@ -39,5 +39,6 @@
   {"id": "blockstream", "name": "Blockstream", "url": "https://jobs.ashbyhq.com/blockstream", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/blockstream"}},
   {"id": "blp_digital", "name": "BLP Digital", "url": "https://jobs.ashbyhq.com/blp-digital", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/blp-digital"}},
   {"id": "bluecare", "name": "BlueCare AG", "url": "https://bluecare.ch/jobs/", "kind": "enterprise", "options": {"platform": "workday", "board": "https://wd502.myworkdaysite.com/recruiting/medbase/Bluecare_jobs"}},
-  {"id": "capcargo", "name": "CAPcargo AG", "url": "https://www.capcargo.com/jobs-career-switzerland/", "kind": "pages", "options": {"links": "a.fusion-button[href^=\"https://www.capcargo.com/\"]", "location": "Kloten"}}
+  {"id": "capcargo", "name": "CAPcargo AG", "url": "https://www.capcargo.com/jobs-career-switzerland/", "kind": "pages", "options": {"links": "a.fusion-button[href^=\"https://www.capcargo.com/\"]", "location": "Kloten"}},
+  {"id": "capco", "name": "Capco", "url": "https://job-boards.greenhouse.io/capco", "kind": "feeds", "options": {"provider": "greenhouse", "feed_url": "https://boards-api.greenhouse.io/v1/boards/capco/jobs"}}
 ]

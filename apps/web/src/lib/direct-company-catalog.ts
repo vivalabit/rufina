@@ -2083,6 +2083,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "capco",
+    name: "Capco",
+    zurichGroup: "catalog",
+    careersUrl: "https://job-boards.greenhouse.io/capco",
+    logoSrc: "/company-logos/capco.svg",
+    logoAlt: "Capco initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
