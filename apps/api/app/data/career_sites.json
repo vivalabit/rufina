@@ -30,5 +30,6 @@
   {"id": "andeo", "name": "Andeo", "url": "https://www.andeo.ch/unternehmen/freie_stellen.html", "kind": "pages", "options": {"match": "/unternehmen/freie_stellen/", "links": ".boxspan [onclick]", "body": ".content", "location": "Winterthur"}},
   {"id": "anthropic", "name": "Anthropic", "url": "https://job-boards.greenhouse.io/anthropic?offices%5B%5D=4029282008", "kind": "feeds", "options": {"provider": "greenhouse", "feed_url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs"}},
   {"id": "anybotics", "name": "ANYbotics", "url": "https://jobs.lever.co/anybotics/?location=Zurich%2C+Switzerland", "kind": "feeds", "options": {"provider": "lever", "feed_url": "https://api.lever.co/v0/postings/anybotics?mode=json"}},
-  {"id": "anza", "name": "Anza", "url": "https://apply.workable.com/anza-xyz/", "kind": "feeds", "options": {"provider": "workable", "feed_url": "https://apply.workable.com/api/v1/widget/accounts/anza-xyz"}}
+  {"id": "anza", "name": "Anza", "url": "https://apply.workable.com/anza-xyz/", "kind": "feeds", "options": {"provider": "workable", "feed_url": "https://apply.workable.com/api/v1/widget/accounts/anza-xyz"}},
+  {"id": "artefact", "name": "Artefact", "url": "https://www.artefact.com/careers/explore-our-jobs", "kind": "feeds", "options": {"provider": "greenhouse", "feed_url": "https://boards-api.greenhouse.io/v1/boards/artefactjobs/jobs"}}
 ]
