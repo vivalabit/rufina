@@ -36,5 +36,6 @@
   {"id": "aspaara", "name": "aspaara", "url": "https://join.com/companies/aspaara", "kind": "swiss", "options": {"platform": "join", "code": "aspaara"}},
   {"id": "axept", "name": "Axept", "url": "https://www.axept.ch/offene-stellen", "kind": "pages", "options": {"match": "/offene-stellen/detail/", "up": 2, "card_location": "data-location", "card_title": ".ax-job__title", "use_label": true}},
   {"id": "bcg", "name": "BCG / BCG Platinion", "url": "https://careers.bcg.com/global/en/search-results", "kind": "extra", "options": {"provider": "phenom"}},
-  {"id": "blockstream", "name": "Blockstream", "url": "https://jobs.ashbyhq.com/blockstream", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/blockstream"}}
+  {"id": "blockstream", "name": "Blockstream", "url": "https://jobs.ashbyhq.com/blockstream", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/blockstream"}},
+  {"id": "blp_digital", "name": "BLP Digital", "url": "https://jobs.ashbyhq.com/blp-digital", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/blp-digital"}}
 ]

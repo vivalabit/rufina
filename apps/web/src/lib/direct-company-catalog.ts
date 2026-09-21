@@ -2053,6 +2053,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "blp_digital",
+    name: "BLP Digital",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.ashbyhq.com/blp-digital",
+    logoSrc: "/company-logos/blp_digital.svg",
+    logoAlt: "BLP Digital initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
