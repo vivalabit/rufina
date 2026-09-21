@@ -227,6 +227,7 @@ vacancy-search API key.
 | aspaara | [Careers](https://join.com/companies/aspaara) | JOIN vacancy catalog |
 | Axept | [Careers](https://www.axept.ch/offene-stellen) | Official vacancy listings and detailed job postings |
 | BCG / BCG Platinion | [Careers](https://careers.bcg.com/global/en/search-results) | Phenom vacancy catalog |
+| Blockstream | [Careers](https://jobs.ashbyhq.com/blockstream) | Ashby vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

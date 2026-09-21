@@ -2043,6 +2043,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "blockstream",
+    name: "Blockstream",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.ashbyhq.com/blockstream",
+    logoSrc: "/company-logos/blockstream.svg",
+    logoAlt: "Blockstream initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
