@@ -1963,6 +1963,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "anthropic",
+    name: "Anthropic",
+    zurichGroup: "catalog",
+    careersUrl: "https://job-boards.greenhouse.io/anthropic?offices%5B%5D=4029282008",
+    logoSrc: "/company-logos/anthropic.svg",
+    logoAlt: "Anthropic initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
