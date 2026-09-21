@@ -2063,6 +2063,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "bluecare",
+    name: "BlueCare AG",
+    zurichGroup: "catalog",
+    careersUrl: "https://bluecare.ch/jobs/",
+    logoSrc: "/company-logos/bluecare.svg",
+    logoAlt: "BlueCare AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
