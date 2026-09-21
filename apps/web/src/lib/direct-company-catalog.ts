@@ -2093,6 +2093,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "capgemini",
+    name: "Capgemini",
+    zurichGroup: "catalog",
+    careersUrl: "https://careers.capgemini.com/search/",
+    logoSrc: "/company-logos/capgemini.svg",
+    logoAlt: "Capgemini initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

@@ -232,6 +232,7 @@ vacancy-search API key.
 | BlueCare AG | [Careers](https://bluecare.ch/jobs/) | Workday vacancy catalog |
 | CAPcargo AG | [Careers](https://www.capcargo.com/jobs-career-switzerland/) | Official vacancy listings and detailed job postings |
 | Capco | [Careers](https://job-boards.greenhouse.io/capco) | Greenhouse vacancy catalog |
+| Capgemini | [Careers](https://careers.capgemini.com/search/) | SuccessFactors vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
