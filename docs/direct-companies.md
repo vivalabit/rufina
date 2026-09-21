@@ -220,6 +220,7 @@ vacancy-search API key.
 | Allianz Suisse | [Careers](https://careers.allianz.com/ch/de/it-jobs) | Phenom vacancy catalog |
 | Andeo | [Careers](https://www.andeo.ch/unternehmen/freie_stellen.html) | Official vacancy listings and detailed job postings |
 | Anthropic | [Careers](https://job-boards.greenhouse.io/anthropic?offices%5B%5D=4029282008) | Greenhouse vacancy catalog |
+| ANYbotics | [Careers](https://jobs.lever.co/anybotics/?location=Zurich%2C+Switzerland) | Lever vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

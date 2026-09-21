@@ -28,5 +28,6 @@
   {"id": "ai_medical", "name": "AI Medical", "url": "https://www.ai-medical.ch/careers", "kind": "pages", "options": {"cards": "article.card", "title": "h3 button .text-balance", "location_selector": "h3 .rounded-full:last-child"}},
   {"id": "allianz_suisse", "name": "Allianz Suisse", "url": "https://careers.allianz.com/ch/de/it-jobs", "kind": "extra", "options": {"provider": "phenom", "feed_url": "https://careers.allianz.com/ch/de/search-results"}},
   {"id": "andeo", "name": "Andeo", "url": "https://www.andeo.ch/unternehmen/freie_stellen.html", "kind": "pages", "options": {"match": "/unternehmen/freie_stellen/", "links": ".boxspan [onclick]", "body": ".content", "location": "Winterthur"}},
-  {"id": "anthropic", "name": "Anthropic", "url": "https://job-boards.greenhouse.io/anthropic?offices%5B%5D=4029282008", "kind": "feeds", "options": {"provider": "greenhouse", "feed_url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs"}}
+  {"id": "anthropic", "name": "Anthropic", "url": "https://job-boards.greenhouse.io/anthropic?offices%5B%5D=4029282008", "kind": "feeds", "options": {"provider": "greenhouse", "feed_url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs"}},
+  {"id": "anybotics", "name": "ANYbotics", "url": "https://jobs.lever.co/anybotics/?location=Zurich%2C+Switzerland", "kind": "feeds", "options": {"provider": "lever", "feed_url": "https://api.lever.co/v0/postings/anybotics?mode=json"}}
 ]
