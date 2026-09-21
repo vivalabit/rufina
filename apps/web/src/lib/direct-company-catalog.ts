@@ -2023,6 +2023,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "axept",
+    name: "Axept",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.axept.ch/offene-stellen",
+    logoSrc: "/company-logos/axept.svg",
+    logoAlt: "Axept initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

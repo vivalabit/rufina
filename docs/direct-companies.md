@@ -225,6 +225,7 @@ vacancy-search API key.
 | Artefact | [Careers](https://www.artefact.com/careers/explore-our-jobs) | Greenhouse vacancy catalog |
 | Artifact | [Careers](https://artifact.swiss/en/career/) | Recruitee vacancy catalog |
 | aspaara | [Careers](https://join.com/companies/aspaara) | JOIN vacancy catalog |
+| Axept | [Careers](https://www.axept.ch/offene-stellen) | Official vacancy listings and detailed job postings |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
