@@ -2003,6 +2003,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "artifact",
+    name: "Artifact",
+    zurichGroup: "catalog",
+    careersUrl: "https://artifact.swiss/en/career/",
+    logoSrc: "/company-logos/artifact.svg",
+    logoAlt: "Artifact initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
