@@ -2153,6 +2153,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "coresystems",
+    name: "Coresystems",
+    zurichGroup: "catalog",
+    careersUrl: "https://join.com/companies/coresystems",
+    logoSrc: "/company-logos/coresystems.svg",
+    logoAlt: "Coresystems initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
