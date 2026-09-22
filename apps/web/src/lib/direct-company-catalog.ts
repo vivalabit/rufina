@@ -2283,6 +2283,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "dufour_aerospace",
+    name: "Dufour Aerospace",
+    zurichGroup: "catalog",
+    careersUrl: "https://join.com/companies/dufour",
+    logoSrc: "/company-logos/dufour_aerospace.svg",
+    logoAlt: "Dufour Aerospace initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
