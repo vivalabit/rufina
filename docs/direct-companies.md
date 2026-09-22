@@ -234,6 +234,7 @@ vacancy-search API key.
 | Capco | [Careers](https://job-boards.greenhouse.io/capco) | Greenhouse vacancy catalog |
 | Capgemini | [Careers](https://careers.capgemini.com/search/) | SuccessFactors vacancy catalog |
 | CDDS | [Careers](https://join.com/companies/cddsai) | JOIN vacancy catalog |
+| Celonis | [Careers](https://careers.celonis.com/) | Greenhouse vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

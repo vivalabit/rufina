@@ -2113,6 +2113,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "celonis",
+    name: "Celonis",
+    zurichGroup: "catalog",
+    careersUrl: "https://careers.celonis.com/",
+    logoSrc: "/company-logos/celonis.svg",
+    logoAlt: "Celonis initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
