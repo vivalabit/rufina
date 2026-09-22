@@ -243,6 +243,7 @@ vacancy-search API key.
 | CREALOGIX | [Careers](https://careers.smartrecruiters.com/CREALOGIX) | SmartRecruiters vacancy catalog |
 | Crypto Finance AG | [Careers](https://apply.workable.com/crypto-finance/) | Workable vacancy catalog |
 | D ONE | [Careers](https://apply.workable.com/d-one/) | Workable vacancy catalog |
+| Databricks | [Careers](https://www.databricks.com/company/careers/open-positions) | Official vacancy listings and detailed job postings |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

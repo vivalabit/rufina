@@ -51,5 +51,6 @@
   {"id": "cradle", "name": "Cradle", "url": "https://jobs.ashbyhq.com/cradlebio", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/cradlebio"}},
   {"id": "crealogix", "name": "CREALOGIX", "url": "https://careers.smartrecruiters.com/CREALOGIX", "kind": "feeds", "options": {"provider": "smartrecruiters", "feed_url": "https://api.smartrecruiters.com/v1/companies/CREALOGIX/postings?limit=100"}},
   {"id": "crypto_finance", "name": "Crypto Finance AG", "url": "https://apply.workable.com/crypto-finance/", "kind": "feeds", "options": {"provider": "workable", "feed_url": "https://apply.workable.com/api/v1/widget/accounts/crypto-finance"}},
-  {"id": "d_one", "name": "D ONE", "url": "https://apply.workable.com/d-one/", "kind": "feeds", "options": {"provider": "workable", "feed_url": "https://apply.workable.com/api/v1/widget/accounts/d-one"}}
+  {"id": "d_one", "name": "D ONE", "url": "https://apply.workable.com/d-one/", "kind": "feeds", "options": {"provider": "workable", "feed_url": "https://apply.workable.com/api/v1/widget/accounts/d-one"}},
+  {"id": "databricks", "name": "Databricks", "url": "https://www.databricks.com/company/careers/open-positions", "kind": "pages", "options": {"links": "#jobWrap a[href]", "local_cards": true, "location": "Zürich"}}
 ]

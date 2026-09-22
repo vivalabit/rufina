@@ -2203,6 +2203,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "databricks",
+    name: "Databricks",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.databricks.com/company/careers/open-positions",
+    logoSrc: "/company-logos/databricks.svg",
+    logoAlt: "Databricks initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
