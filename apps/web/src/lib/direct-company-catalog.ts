@@ -2233,6 +2233,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "dentsu_merkle",
+    name: "dentsu / Merkle",
+    zurichGroup: "catalog",
+    careersUrl: "https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL",
+    logoSrc: "/company-logos/dentsu_merkle.svg",
+    logoAlt: "dentsu / Merkle initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

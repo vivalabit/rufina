@@ -246,6 +246,7 @@ vacancy-search API key.
 | Databricks | [Careers](https://www.databricks.com/company/careers/open-positions) | Official vacancy listings and detailed job postings |
 | DeepJudge | [Careers](https://jobs.ashbyhq.com/deepjudge) | Ashby vacancy catalog |
 | Denner | [Careers](https://jobs.migros.ch/de/unsere-unternehmen/denner-ag/offene-stellen) | Migros vacancy catalog |
+| dentsu / Merkle | [Careers](https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL) | Workday vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
