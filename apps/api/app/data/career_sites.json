@@ -58,5 +58,6 @@
   {"id": "dentsu_merkle", "name": "dentsu / Merkle", "url": "https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL", "kind": "enterprise", "options": {"platform": "workday", "country_facet": "locationCountry"}},
   {"id": "destinus", "name": "Destinus", "url": "https://apply.workable.com/destinusgroup/", "kind": "feeds", "options": {"provider": "workable", "feed_url": "https://apply.workable.com/api/v1/widget/accounts/destinusgroup"}},
   {"id": "dira_geosystems", "name": "Dira GeoSystems", "url": "https://www.dirageosystems.ch/about.html", "kind": "pages", "options": {"match": "/job-ad-.*-de\\.pdf", "location": "Zürich", "line": 3}},
-  {"id": "distran", "name": "Distran", "url": "https://distran.jobs.personio.com/", "kind": "feeds", "options": {"provider": "personio", "feed_url": "https://distran.jobs.personio.com/xml?language=en"}}
+  {"id": "distran", "name": "Distran", "url": "https://distran.jobs.personio.com/", "kind": "feeds", "options": {"provider": "personio", "feed_url": "https://distran.jobs.personio.com/xml?language=en"}},
+  {"id": "dormakaba", "name": "dormakaba", "url": "https://jobs.dormakaba.com/search/", "kind": "enterprise", "options": {"platform": "successfactors", "locales": ["de_DE", "en_US", "fr_FR", "it_IT"], "filter": "location"}}
 ]

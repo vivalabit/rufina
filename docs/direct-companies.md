@@ -250,6 +250,7 @@ vacancy-search API key.
 | Destinus | [Careers](https://apply.workable.com/destinusgroup/) | Workable vacancy catalog |
 | Dira GeoSystems | [Careers](https://www.dirageosystems.ch/about.html) | Official vacancy listings and detailed job postings |
 | Distran | [Careers](https://distran.jobs.personio.com/) | Personio vacancy catalog |
+| dormakaba | [Careers](https://jobs.dormakaba.com/search/) | SuccessFactors vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
