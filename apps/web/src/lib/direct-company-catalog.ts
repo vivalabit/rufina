@@ -2133,6 +2133,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "cleo",
+    name: "CLEO AG",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.cleoag.ch/offene-stellen",
+    logoSrc: "/company-logos/cleo.svg",
+    logoAlt: "CLEO AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

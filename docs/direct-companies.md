@@ -236,6 +236,7 @@ vacancy-search API key.
 | CDDS | [Careers](https://join.com/companies/cddsai) | JOIN vacancy catalog |
 | Celonis | [Careers](https://careers.celonis.com/) | Greenhouse vacancy catalog |
 | Circuit Mind | [Careers](https://careers.circuitmind.io/) | Official vacancy listings and detailed job postings |
+| CLEO AG | [Careers](https://www.cleoag.ch/offene-stellen) | Embedded vacancy cards with individual text links |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
