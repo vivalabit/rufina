@@ -2223,6 +2223,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "denner",
+    name: "Denner",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.migros.ch/de/unsere-unternehmen/denner-ag/offene-stellen",
+    logoSrc: "/company-logos/denner.svg",
+    logoAlt: "Denner initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
