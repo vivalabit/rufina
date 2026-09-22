@@ -2193,6 +2193,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "d_one",
+    name: "D ONE",
+    zurichGroup: "catalog",
+    careersUrl: "https://apply.workable.com/d-one/",
+    logoSrc: "/company-logos/d_one.svg",
+    logoAlt: "D ONE initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
