@@ -2253,6 +2253,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "dira_geosystems",
+    name: "Dira GeoSystems",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.dirageosystems.ch/about.html",
+    logoSrc: "/company-logos/dira_geosystems.svg",
+    logoAlt: "Dira GeoSystems initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

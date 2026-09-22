@@ -248,6 +248,7 @@ vacancy-search API key.
 | Denner | [Careers](https://jobs.migros.ch/de/unsere-unternehmen/denner-ag/offene-stellen) | Migros vacancy catalog |
 | dentsu / Merkle | [Careers](https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL) | Workday vacancy catalog |
 | Destinus | [Careers](https://apply.workable.com/destinusgroup/) | Workable vacancy catalog |
+| Dira GeoSystems | [Careers](https://www.dirageosystems.ch/about.html) | Official vacancy listings and detailed job postings |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
