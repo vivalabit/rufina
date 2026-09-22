@@ -2263,6 +2263,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "distran",
+    name: "Distran",
+    zurichGroup: "catalog",
+    careersUrl: "https://distran.jobs.personio.com/",
+    logoSrc: "/company-logos/distran.svg",
+    logoAlt: "Distran initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
