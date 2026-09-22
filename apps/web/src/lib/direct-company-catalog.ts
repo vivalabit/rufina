@@ -2183,6 +2183,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "crypto_finance",
+    name: "Crypto Finance AG",
+    zurichGroup: "catalog",
+    careersUrl: "https://apply.workable.com/crypto-finance/",
+    logoSrc: "/company-logos/crypto_finance.svg",
+    logoAlt: "Crypto Finance AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

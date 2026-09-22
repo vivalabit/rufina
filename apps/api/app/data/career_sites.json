@@ -49,5 +49,6 @@
   {"id": "coop_gruppe", "name": "Coop Gruppe", "url": "https://jobs.coop.ch/", "kind": "swiss", "options": {"platform": "prospective", "code": "1000103", "region_field": "30"}},
   {"id": "coresystems", "name": "Coresystems", "url": "https://join.com/companies/coresystems", "kind": "swiss", "options": {"platform": "join", "code": "coresystems"}},
   {"id": "cradle", "name": "Cradle", "url": "https://jobs.ashbyhq.com/cradlebio", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/cradlebio"}},
-  {"id": "crealogix", "name": "CREALOGIX", "url": "https://careers.smartrecruiters.com/CREALOGIX", "kind": "feeds", "options": {"provider": "smartrecruiters", "feed_url": "https://api.smartrecruiters.com/v1/companies/CREALOGIX/postings?limit=100"}}
+  {"id": "crealogix", "name": "CREALOGIX", "url": "https://careers.smartrecruiters.com/CREALOGIX", "kind": "feeds", "options": {"provider": "smartrecruiters", "feed_url": "https://api.smartrecruiters.com/v1/companies/CREALOGIX/postings?limit=100"}},
+  {"id": "crypto_finance", "name": "Crypto Finance AG", "url": "https://apply.workable.com/crypto-finance/", "kind": "feeds", "options": {"provider": "workable", "feed_url": "https://apply.workable.com/api/v1/widget/accounts/crypto-finance"}}
 ]

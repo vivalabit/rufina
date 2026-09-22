@@ -241,6 +241,7 @@ vacancy-search API key.
 | Coresystems | [Careers](https://join.com/companies/coresystems) | JOIN vacancy catalog |
 | Cradle | [Careers](https://jobs.ashbyhq.com/cradlebio) | Ashby vacancy catalog |
 | CREALOGIX | [Careers](https://careers.smartrecruiters.com/CREALOGIX) | SmartRecruiters vacancy catalog |
+| Crypto Finance AG | [Careers](https://apply.workable.com/crypto-finance/) | Workable vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
