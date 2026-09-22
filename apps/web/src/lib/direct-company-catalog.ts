@@ -2243,6 +2243,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "destinus",
+    name: "Destinus",
+    zurichGroup: "catalog",
+    careersUrl: "https://apply.workable.com/destinusgroup/",
+    logoSrc: "/company-logos/destinus.svg",
+    logoAlt: "Destinus initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
