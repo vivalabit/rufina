@@ -2173,6 +2173,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "crealogix",
+    name: "CREALOGIX",
+    zurichGroup: "catalog",
+    careersUrl: "https://careers.smartrecruiters.com/CREALOGIX",
+    logoSrc: "/company-logos/crealogix.svg",
+    logoAlt: "CREALOGIX initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
