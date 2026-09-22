@@ -2163,6 +2163,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "cradle",
+    name: "Cradle",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.ashbyhq.com/cradlebio",
+    logoSrc: "/company-logos/cradle.svg",
+    logoAlt: "Cradle initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

@@ -47,5 +47,6 @@
   {"id": "circuit_mind", "name": "Circuit Mind", "url": "https://careers.circuitmind.io/", "kind": "pages", "options": {"match": "^/roles/.", "local_cards": true, "location": "Zurich / London"}},
   {"id": "cleo", "name": "CLEO AG", "url": "https://www.cleoag.ch/offene-stellen", "kind": "pages", "options": {"cards": "#comp-lzsacped3", "title": "p:nth-of-type(3)", "location": "Zürich"}},
   {"id": "coop_gruppe", "name": "Coop Gruppe", "url": "https://jobs.coop.ch/", "kind": "swiss", "options": {"platform": "prospective", "code": "1000103", "region_field": "30"}},
-  {"id": "coresystems", "name": "Coresystems", "url": "https://join.com/companies/coresystems", "kind": "swiss", "options": {"platform": "join", "code": "coresystems"}}
+  {"id": "coresystems", "name": "Coresystems", "url": "https://join.com/companies/coresystems", "kind": "swiss", "options": {"platform": "join", "code": "coresystems"}},
+  {"id": "cradle", "name": "Cradle", "url": "https://jobs.ashbyhq.com/cradlebio", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/cradlebio"}}
 ]

@@ -239,6 +239,7 @@ vacancy-search API key.
 | CLEO AG | [Careers](https://www.cleoag.ch/offene-stellen) | Embedded vacancy cards with individual text links |
 | Coop Gruppe | [Careers](https://jobs.coop.ch/) | Prospective vacancy catalog |
 | Coresystems | [Careers](https://join.com/companies/coresystems) | JOIN vacancy catalog |
+| Cradle | [Careers](https://jobs.ashbyhq.com/cradlebio) | Ashby vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
