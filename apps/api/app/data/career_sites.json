@@ -41,5 +41,6 @@
   {"id": "bluecare", "name": "BlueCare AG", "url": "https://bluecare.ch/jobs/", "kind": "enterprise", "options": {"platform": "workday", "board": "https://wd502.myworkdaysite.com/recruiting/medbase/Bluecare_jobs"}},
   {"id": "capcargo", "name": "CAPcargo AG", "url": "https://www.capcargo.com/jobs-career-switzerland/", "kind": "pages", "options": {"links": "a.fusion-button[href^=\"https://www.capcargo.com/\"]", "location": "Kloten"}},
   {"id": "capco", "name": "Capco", "url": "https://job-boards.greenhouse.io/capco", "kind": "feeds", "options": {"provider": "greenhouse", "feed_url": "https://boards-api.greenhouse.io/v1/boards/capco/jobs"}},
-  {"id": "capgemini", "name": "Capgemini", "url": "https://careers.capgemini.com/search/", "kind": "enterprise", "options": {"platform": "successfactors", "country": "CH"}}
+  {"id": "capgemini", "name": "Capgemini", "url": "https://careers.capgemini.com/search/", "kind": "enterprise", "options": {"platform": "successfactors", "country": "CH"}},
+  {"id": "cdds", "name": "CDDS", "url": "https://join.com/companies/cddsai", "kind": "swiss", "options": {"platform": "join", "code": "cddsai"}}
 ]

@@ -2103,6 +2103,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "cdds",
+    name: "CDDS",
+    zurichGroup: "catalog",
+    careersUrl: "https://join.com/companies/cddsai",
+    logoSrc: "/company-logos/cdds.svg",
+    logoAlt: "CDDS initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
