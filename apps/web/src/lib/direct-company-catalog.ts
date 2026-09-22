@@ -2213,6 +2213,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "deepjudge",
+    name: "DeepJudge",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.ashbyhq.com/deepjudge",
+    logoSrc: "/company-logos/deepjudge.svg",
+    logoAlt: "DeepJudge initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
