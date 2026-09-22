@@ -2143,6 +2143,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "coop_gruppe",
+    name: "Coop Gruppe",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.coop.ch/",
+    logoSrc: "/company-logos/coop_gruppe.svg",
+    logoAlt: "Coop Gruppe initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

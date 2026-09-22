@@ -45,5 +45,6 @@
   {"id": "cdds", "name": "CDDS", "url": "https://join.com/companies/cddsai", "kind": "swiss", "options": {"platform": "join", "code": "cddsai"}},
   {"id": "celonis", "name": "Celonis", "url": "https://careers.celonis.com/", "kind": "feeds", "options": {"provider": "greenhouse", "feed_url": "https://boards-api.greenhouse.io/v1/boards/celonis/jobs"}},
   {"id": "circuit_mind", "name": "Circuit Mind", "url": "https://careers.circuitmind.io/", "kind": "pages", "options": {"match": "^/roles/.", "local_cards": true, "location": "Zurich / London"}},
-  {"id": "cleo", "name": "CLEO AG", "url": "https://www.cleoag.ch/offene-stellen", "kind": "pages", "options": {"cards": "#comp-lzsacped3", "title": "p:nth-of-type(3)", "location": "Zürich"}}
+  {"id": "cleo", "name": "CLEO AG", "url": "https://www.cleoag.ch/offene-stellen", "kind": "pages", "options": {"cards": "#comp-lzsacped3", "title": "p:nth-of-type(3)", "location": "Zürich"}},
+  {"id": "coop_gruppe", "name": "Coop Gruppe", "url": "https://jobs.coop.ch/", "kind": "swiss", "options": {"platform": "prospective", "code": "1000103", "region_field": "30"}}
 ]
