@@ -235,6 +235,7 @@ vacancy-search API key.
 | Capgemini | [Careers](https://careers.capgemini.com/search/) | SuccessFactors vacancy catalog |
 | CDDS | [Careers](https://join.com/companies/cddsai) | JOIN vacancy catalog |
 | Celonis | [Careers](https://careers.celonis.com/) | Greenhouse vacancy catalog |
+| Circuit Mind | [Careers](https://careers.circuitmind.io/) | Official vacancy listings and detailed job postings |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

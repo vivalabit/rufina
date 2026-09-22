@@ -2123,6 +2123,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "circuit_mind",
+    name: "Circuit Mind",
+    zurichGroup: "catalog",
+    careersUrl: "https://careers.circuitmind.io/",
+    logoSrc: "/company-logos/circuit_mind.svg",
+    logoAlt: "Circuit Mind initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
