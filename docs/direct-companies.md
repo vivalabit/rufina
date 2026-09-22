@@ -252,6 +252,7 @@ vacancy-search API key.
 | Distran | [Careers](https://distran.jobs.personio.com/) | Personio vacancy catalog |
 | dormakaba | [Careers](https://jobs.dormakaba.com/search/) | SuccessFactors vacancy catalog |
 | Dufour Aerospace | [Careers](https://join.com/companies/dufour) | JOIN vacancy catalog |
+| Dynawell | [Careers](https://www.dynawell.ch/jobs) | Official vacancy listings and detailed job postings |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

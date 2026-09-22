@@ -2293,6 +2293,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "dynawell",
+    name: "Dynawell",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.dynawell.ch/jobs",
+    logoSrc: "/company-logos/dynawell.svg",
+    logoAlt: "Dynawell initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
