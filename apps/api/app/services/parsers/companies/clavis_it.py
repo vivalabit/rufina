@@ -13,6 +13,7 @@ from scrapling import Selector
 
 from app.models.parsers import LinkedInSearchRequest, ParsedJob, ParserSearchResponse
 from app.services.parsers.companies.base import DirectCompanyRequestError
+from app.services.parsers.scrapling_client import ScraplingClient
 
 CLAVIS_IT_JOBS_URL = "https://www.clavisit.com/karriere/jobs"
 CLAVIS_IT_COMPANY = "clavis IT ag"
@@ -77,7 +78,7 @@ class ClavisItJobsParser:
 
     def search(self, request: LinkedInSearchRequest) -> ParserSearchResponse:
         try:
-            with httpx.Client(
+            with ScraplingClient(
                 headers=CLAVIS_IT_HEADERS,
                 timeout=self.timeout_seconds,
                 follow_redirects=True,
