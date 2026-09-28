@@ -255,6 +255,7 @@ vacancy-search API key.
 | Dynawell | [Careers](https://www.dynawell.ch/jobs) | Official vacancy listings and detailed job postings |
 | e3 AG | [Careers](https://www.e3ag.ch/karriere/) | Embedded vacancy cards with individual text links |
 | Enact Intelligence | [Careers](https://jobs.ashbyhq.com/enactintelligence) | Ashby vacancy catalog |
+| Enzian Labs | [Careers](https://jobs.ashbyhq.com/enzianlabs) | Ashby vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

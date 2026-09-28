@@ -2323,6 +2323,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "enzian_labs",
+    name: "Enzian Labs",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.ashbyhq.com/enzianlabs",
+    logoSrc: "/company-logos/enzian_labs.svg",
+    logoAlt: "Enzian Labs initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
