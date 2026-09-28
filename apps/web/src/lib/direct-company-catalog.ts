@@ -2373,6 +2373,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "fifa",
+    name: "FIFA",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.fifa.com/?location_id=%5B25038%5D",
+    logoSrc: "/company-logos/fifa.svg",
+    logoAlt: "FIFA initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

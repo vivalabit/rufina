@@ -260,6 +260,7 @@ vacancy-search API key.
 | Evooq | [Careers](https://careers.smartrecruiters.com/Evooq) | SmartRecruiters vacancy catalog |
 | Exxas | [Careers](https://www.exxas.net/karriere) | Official vacancy listings and detailed job postings |
 | Fanaka GmbH | [Careers](https://www.fanaka.ch/jobs/frontend/) | Embedded vacancy cards with individual text links |
+| FIFA | [Careers](https://jobs.fifa.com/?location_id=%5B25038%5D) | Pinpoint vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
