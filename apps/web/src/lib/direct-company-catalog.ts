@@ -2353,6 +2353,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "exxas",
+    name: "Exxas",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.exxas.net/karriere",
+    logoSrc: "/company-logos/exxas.svg",
+    logoAlt: "Exxas initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
