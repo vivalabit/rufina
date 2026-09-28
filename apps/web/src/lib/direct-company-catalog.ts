@@ -2343,6 +2343,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "evooq",
+    name: "Evooq",
+    zurichGroup: "catalog",
+    careersUrl: "https://careers.smartrecruiters.com/Evooq",
+    logoSrc: "/company-logos/evooq.svg",
+    logoAlt: "Evooq initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

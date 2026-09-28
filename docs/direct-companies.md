@@ -257,6 +257,7 @@ vacancy-search API key.
 | Enact Intelligence | [Careers](https://jobs.ashbyhq.com/enactintelligence) | Ashby vacancy catalog |
 | Enzian Labs | [Careers](https://jobs.ashbyhq.com/enzianlabs) | Ashby vacancy catalog |
 | EthonAI | [Careers](https://jobs.ashbyhq.com/ethon) | Ashby vacancy catalog |
+| Evooq | [Careers](https://careers.smartrecruiters.com/Evooq) | SmartRecruiters vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
