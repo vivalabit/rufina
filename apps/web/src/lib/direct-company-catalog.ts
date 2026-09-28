@@ -2303,6 +2303,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "e3",
+    name: "e3 AG",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.e3ag.ch/karriere/",
+    logoSrc: "/company-logos/e3.svg",
+    logoAlt: "e3 AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

@@ -61,5 +61,6 @@
   {"id": "distran", "name": "Distran", "url": "https://distran.jobs.personio.com/", "kind": "feeds", "options": {"provider": "personio", "feed_url": "https://distran.jobs.personio.com/xml?language=en"}},
   {"id": "dormakaba", "name": "dormakaba", "url": "https://jobs.dormakaba.com/search/", "kind": "enterprise", "options": {"platform": "successfactors", "locales": ["de_DE", "en_US", "fr_FR", "it_IT"], "filter": "location"}},
   {"id": "dufour_aerospace", "name": "Dufour Aerospace", "url": "https://join.com/companies/dufour", "kind": "swiss", "options": {"platform": "join", "code": "dufour"}},
-  {"id": "dynawell", "name": "Dynawell", "url": "https://www.dynawell.ch/jobs", "kind": "pages", "options": {"match": "jobalino\\.ch/(?:public/)?job/", "hosts": ["my.jobalino.ch"], "title": "title", "location": "Bassersdorf"}}
+  {"id": "dynawell", "name": "Dynawell", "url": "https://www.dynawell.ch/jobs", "kind": "pages", "options": {"match": "jobalino\\.ch/(?:public/)?job/", "hosts": ["my.jobalino.ch"], "title": "title", "location": "Bassersdorf"}},
+  {"id": "e3", "name": "e3 AG", "url": "https://www.e3ag.ch/karriere/", "kind": "pages", "options": {"cards": ".et_pb_module_inner:has(> .chiac-header)", "title": ".chiac-title", "label": "\\d ?%", "location": "Zürich"}}
 ]

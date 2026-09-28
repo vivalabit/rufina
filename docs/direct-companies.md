@@ -253,6 +253,7 @@ vacancy-search API key.
 | dormakaba | [Careers](https://jobs.dormakaba.com/search/) | SuccessFactors vacancy catalog |
 | Dufour Aerospace | [Careers](https://join.com/companies/dufour) | JOIN vacancy catalog |
 | Dynawell | [Careers](https://www.dynawell.ch/jobs) | Official vacancy listings and detailed job postings |
+| e3 AG | [Careers](https://www.e3ag.ch/karriere/) | Embedded vacancy cards with individual text links |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
