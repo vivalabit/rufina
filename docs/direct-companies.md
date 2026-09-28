@@ -259,6 +259,7 @@ vacancy-search API key.
 | EthonAI | [Careers](https://jobs.ashbyhq.com/ethon) | Ashby vacancy catalog |
 | Evooq | [Careers](https://careers.smartrecruiters.com/Evooq) | SmartRecruiters vacancy catalog |
 | Exxas | [Careers](https://www.exxas.net/karriere) | Official vacancy listings and detailed job postings |
+| Fanaka GmbH | [Careers](https://www.fanaka.ch/jobs/frontend/) | Embedded vacancy cards with individual text links |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

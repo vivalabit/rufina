@@ -2363,6 +2363,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "fanaka",
+    name: "Fanaka GmbH",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.fanaka.ch/jobs/frontend/",
+    logoSrc: "/company-logos/fanaka.svg",
+    logoAlt: "Fanaka GmbH initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
