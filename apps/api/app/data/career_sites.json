@@ -64,5 +64,6 @@
   {"id": "dynawell", "name": "Dynawell", "url": "https://www.dynawell.ch/jobs", "kind": "pages", "options": {"match": "jobalino\\.ch/(?:public/)?job/", "hosts": ["my.jobalino.ch"], "title": "title", "location": "Bassersdorf"}},
   {"id": "e3", "name": "e3 AG", "url": "https://www.e3ag.ch/karriere/", "kind": "pages", "options": {"cards": ".et_pb_module_inner:has(> .chiac-header)", "title": ".chiac-title", "label": "\\d ?%", "location": "Zürich"}},
   {"id": "enact_intelligence", "name": "Enact Intelligence", "url": "https://jobs.ashbyhq.com/enactintelligence", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/enactintelligence"}},
-  {"id": "enzian_labs", "name": "Enzian Labs", "url": "https://jobs.ashbyhq.com/enzianlabs", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/enzianlabs"}}
+  {"id": "enzian_labs", "name": "Enzian Labs", "url": "https://jobs.ashbyhq.com/enzianlabs", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/enzianlabs"}},
+  {"id": "ethonai", "name": "EthonAI", "url": "https://jobs.ashbyhq.com/ethon", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/ethon"}}
 ]

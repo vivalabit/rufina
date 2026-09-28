@@ -2333,6 +2333,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "ethonai",
+    name: "EthonAI",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.ashbyhq.com/ethon",
+    logoSrc: "/company-logos/ethonai.svg",
+    logoAlt: "EthonAI initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
