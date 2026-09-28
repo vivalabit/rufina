@@ -2313,6 +2313,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "enact_intelligence",
+    name: "Enact Intelligence",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.ashbyhq.com/enactintelligence",
+    logoSrc: "/company-logos/enact_intelligence.svg",
+    logoAlt: "Enact Intelligence initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
