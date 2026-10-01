@@ -2473,6 +2473,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "hirslanden",
+    name: "Hirslanden",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.hirslanden.ch/?locale=de_DE",
+    logoSrc: "/company-logos/hirslanden.svg",
+    logoAlt: "Hirslanden initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

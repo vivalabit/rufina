@@ -78,5 +78,6 @@
   {"id": "gft_schweiz", "name": "GFT Schweiz", "url": "https://jobs.gft.com/Switzerland/go/switzerland/4411301/", "kind": "enterprise", "options": {"platform": "successfactors"}},
   {"id": "grape_insurance", "name": "grape insurance AG", "url": "https://www.grapehealth.ch/careers", "kind": "feeds", "options": {"provider": "lever", "feed_url": "https://api.eu.lever.co/v0/postings/grape-health?mode=json"}},
   {"id": "gravis_robotics", "name": "Gravis Robotics", "url": "https://jobs.lever.co/gravisrobotics?location=Zurich", "kind": "feeds", "options": {"provider": "lever", "feed_url": "https://api.lever.co/v0/postings/gravisrobotics?mode=json"}},
-  {"id": "hcltech", "name": "HCLTech", "url": "https://careers.hcltech.com/search/", "kind": "enterprise", "options": {"platform": "successfactors", "locales": ["en_US"], "filter": "custCountryRegion"}}
+  {"id": "hcltech", "name": "HCLTech", "url": "https://careers.hcltech.com/search/", "kind": "enterprise", "options": {"platform": "successfactors", "locales": ["en_US"], "filter": "custCountryRegion"}},
+  {"id": "hirslanden", "name": "Hirslanden", "url": "https://jobs.hirslanden.ch/?locale=de_DE", "kind": "enterprise", "options": {"platform": "successfactors", "country": "CH"}}
 ]
