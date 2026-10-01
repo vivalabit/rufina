@@ -2443,6 +2443,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "grape_insurance",
+    name: "grape insurance AG",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.grapehealth.ch/careers",
+    logoSrc: "/company-logos/grape_insurance.svg",
+    logoAlt: "grape insurance AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
