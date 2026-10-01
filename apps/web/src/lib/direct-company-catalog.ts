@@ -2423,6 +2423,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "genpeach_ai",
+    name: "GenPeach AI",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.ashbyhq.com/genpeach",
+    logoSrc: "/company-logos/genpeach_ai.svg",
+    logoAlt: "GenPeach AI initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
