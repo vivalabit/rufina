@@ -269,6 +269,7 @@ vacancy-search API key.
 | GFT Schweiz | [Careers](https://jobs.gft.com/Switzerland/go/switzerland/4411301/) | SuccessFactors vacancy catalog |
 | grape insurance AG | [Careers](https://www.grapehealth.ch/careers) | Lever vacancy catalog |
 | Gravis Robotics | [Careers](https://jobs.lever.co/gravisrobotics?location=Zurich) | Lever vacancy catalog |
+| HCLTech | [Careers](https://careers.hcltech.com/search/) | SuccessFactors vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

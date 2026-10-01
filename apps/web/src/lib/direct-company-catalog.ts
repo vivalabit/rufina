@@ -2463,6 +2463,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "hcltech",
+    name: "HCLTech",
+    zurichGroup: "catalog",
+    careersUrl: "https://careers.hcltech.com/search/",
+    logoSrc: "/company-logos/hcltech.svg",
+    logoAlt: "HCLTech initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
