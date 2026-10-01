@@ -266,6 +266,7 @@ vacancy-search API key.
 | Fortinet | [Careers](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/jobs?location=Switzerland&locationId=300000000361301&locationLevel=country&mode=location) | Oracle vacancy catalog |
 | G-20 Group | [Careers](https://apply.workable.com/g-20-advisors-ag/) | Workable vacancy catalog |
 | GenPeach AI | [Careers](https://jobs.ashbyhq.com/genpeach) | Ashby vacancy catalog |
+| GFT Schweiz | [Careers](https://jobs.gft.com/Switzerland/go/switzerland/4411301/) | SuccessFactors vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

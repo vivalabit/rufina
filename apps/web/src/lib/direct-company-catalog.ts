@@ -2433,6 +2433,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "gft_schweiz",
+    name: "GFT Schweiz",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.gft.com/Switzerland/go/switzerland/4411301/",
+    logoSrc: "/company-logos/gft_schweiz.svg",
+    logoAlt: "GFT Schweiz initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
