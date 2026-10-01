@@ -2393,6 +2393,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "flink_robotics",
+    name: "Flink Robotics",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.ashbyhq.com/flink",
+    logoSrc: "/company-logos/flink_robotics.svg",
+    logoAlt: "Flink Robotics initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
