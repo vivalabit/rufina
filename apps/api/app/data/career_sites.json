@@ -71,5 +71,6 @@
   {"id": "fanaka", "name": "Fanaka GmbH", "url": "https://www.fanaka.ch/jobs/frontend/", "kind": "pages", "options": {"cards": "body", "title": "h1", "location": "Zürich / Bern"}},
   {"id": "fifa", "name": "FIFA", "url": "https://jobs.fifa.com/?location_id=%5B25038%5D", "kind": "extra", "options": {"provider": "pinpoint", "feed_url": "https://jobs.fifa.com/postings.json"}},
   {"id": "flexion_robotics", "name": "Flexion Robotics", "url": "https://apply.workable.com/flexion-robotics/", "kind": "feeds", "options": {"provider": "workable", "feed_url": "https://apply.workable.com/api/v1/widget/accounts/flexion-robotics"}},
-  {"id": "flink_robotics", "name": "Flink Robotics", "url": "https://jobs.ashbyhq.com/flink", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/flink"}}
+  {"id": "flink_robotics", "name": "Flink Robotics", "url": "https://jobs.ashbyhq.com/flink", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/flink"}},
+  {"id": "fortinet", "name": "Fortinet", "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/jobs?location=Switzerland&locationId=300000000361301&locationLevel=country&mode=location", "kind": "enterprise", "options": {"platform": "oracle"}}
 ]

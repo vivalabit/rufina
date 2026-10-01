@@ -2403,6 +2403,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "fortinet",
+    name: "Fortinet",
+    zurichGroup: "catalog",
+    careersUrl: "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/jobs?location=Switzerland&locationId=300000000361301&locationLevel=country&mode=location",
+    logoSrc: "/company-logos/fortinet.svg",
+    logoAlt: "Fortinet initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
