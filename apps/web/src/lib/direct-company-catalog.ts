@@ -2383,6 +2383,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "flexion_robotics",
+    name: "Flexion Robotics",
+    zurichGroup: "catalog",
+    careersUrl: "https://apply.workable.com/flexion-robotics/",
+    logoSrc: "/company-logos/flexion_robotics.svg",
+    logoAlt: "Flexion Robotics initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

@@ -69,5 +69,6 @@
   {"id": "evooq", "name": "Evooq", "url": "https://careers.smartrecruiters.com/Evooq", "kind": "feeds", "options": {"provider": "smartrecruiters", "feed_url": "https://api.smartrecruiters.com/v1/companies/Evooq/postings?limit=100"}},
   {"id": "exxas", "name": "Exxas", "url": "https://www.exxas.net/karriere", "kind": "pages", "options": {"links": "a.jobs_item", "title": "h3", "location": "Schlieren"}},
   {"id": "fanaka", "name": "Fanaka GmbH", "url": "https://www.fanaka.ch/jobs/frontend/", "kind": "pages", "options": {"cards": "body", "title": "h1", "location": "Zürich / Bern"}},
-  {"id": "fifa", "name": "FIFA", "url": "https://jobs.fifa.com/?location_id=%5B25038%5D", "kind": "extra", "options": {"provider": "pinpoint", "feed_url": "https://jobs.fifa.com/postings.json"}}
+  {"id": "fifa", "name": "FIFA", "url": "https://jobs.fifa.com/?location_id=%5B25038%5D", "kind": "extra", "options": {"provider": "pinpoint", "feed_url": "https://jobs.fifa.com/postings.json"}},
+  {"id": "flexion_robotics", "name": "Flexion Robotics", "url": "https://apply.workable.com/flexion-robotics/", "kind": "feeds", "options": {"provider": "workable", "feed_url": "https://apply.workable.com/api/v1/widget/accounts/flexion-robotics"}}
 ]
