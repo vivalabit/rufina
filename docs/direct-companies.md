@@ -268,6 +268,7 @@ vacancy-search API key.
 | GenPeach AI | [Careers](https://jobs.ashbyhq.com/genpeach) | Ashby vacancy catalog |
 | GFT Schweiz | [Careers](https://jobs.gft.com/Switzerland/go/switzerland/4411301/) | SuccessFactors vacancy catalog |
 | grape insurance AG | [Careers](https://www.grapehealth.ch/careers) | Lever vacancy catalog |
+| Gravis Robotics | [Careers](https://jobs.lever.co/gravisrobotics?location=Zurich) | Lever vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

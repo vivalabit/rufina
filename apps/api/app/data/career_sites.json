@@ -76,5 +76,6 @@
   {"id": "g_20", "name": "G-20 Group", "url": "https://apply.workable.com/g-20-advisors-ag/", "kind": "feeds", "options": {"provider": "workable", "feed_url": "https://apply.workable.com/api/v1/widget/accounts/g-20-advisors-ag"}},
   {"id": "genpeach_ai", "name": "GenPeach AI", "url": "https://jobs.ashbyhq.com/genpeach", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/genpeach"}},
   {"id": "gft_schweiz", "name": "GFT Schweiz", "url": "https://jobs.gft.com/Switzerland/go/switzerland/4411301/", "kind": "enterprise", "options": {"platform": "successfactors"}},
-  {"id": "grape_insurance", "name": "grape insurance AG", "url": "https://www.grapehealth.ch/careers", "kind": "feeds", "options": {"provider": "lever", "feed_url": "https://api.eu.lever.co/v0/postings/grape-health?mode=json"}}
+  {"id": "grape_insurance", "name": "grape insurance AG", "url": "https://www.grapehealth.ch/careers", "kind": "feeds", "options": {"provider": "lever", "feed_url": "https://api.eu.lever.co/v0/postings/grape-health?mode=json"}},
+  {"id": "gravis_robotics", "name": "Gravis Robotics", "url": "https://jobs.lever.co/gravisrobotics?location=Zurich", "kind": "feeds", "options": {"provider": "lever", "feed_url": "https://api.lever.co/v0/postings/gravisrobotics?mode=json"}}
 ]

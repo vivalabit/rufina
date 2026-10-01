@@ -2453,6 +2453,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "gravis_robotics",
+    name: "Gravis Robotics",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.lever.co/gravisrobotics?location=Zurich",
+    logoSrc: "/company-logos/gravis_robotics.svg",
+    logoAlt: "Gravis Robotics initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
