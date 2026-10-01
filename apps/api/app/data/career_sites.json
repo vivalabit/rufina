@@ -79,5 +79,6 @@
   {"id": "grape_insurance", "name": "grape insurance AG", "url": "https://www.grapehealth.ch/careers", "kind": "feeds", "options": {"provider": "lever", "feed_url": "https://api.eu.lever.co/v0/postings/grape-health?mode=json"}},
   {"id": "gravis_robotics", "name": "Gravis Robotics", "url": "https://jobs.lever.co/gravisrobotics?location=Zurich", "kind": "feeds", "options": {"provider": "lever", "feed_url": "https://api.lever.co/v0/postings/gravisrobotics?mode=json"}},
   {"id": "hcltech", "name": "HCLTech", "url": "https://careers.hcltech.com/search/", "kind": "enterprise", "options": {"platform": "successfactors", "locales": ["en_US"], "filter": "custCountryRegion"}},
-  {"id": "hirslanden", "name": "Hirslanden", "url": "https://jobs.hirslanden.ch/?locale=de_DE", "kind": "enterprise", "options": {"platform": "successfactors", "country": "CH"}}
+  {"id": "hirslanden", "name": "Hirslanden", "url": "https://jobs.hirslanden.ch/?locale=de_DE", "kind": "enterprise", "options": {"platform": "successfactors", "country": "CH"}},
+  {"id": "hitachi_energy", "name": "Hitachi Energy", "url": "https://www.hitachienergy.com/ch/de/careers/open-jobs", "kind": "extra", "options": {"provider": "hitachi", "feed_url": "https://www.hitachienergy.com/ch/de/careers/open-jobs/_jcr_content/root/container/content_1/content/grid_0/joblist.listsearchresults.json?location=Switzerland"}}
 ]

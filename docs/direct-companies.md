@@ -271,6 +271,7 @@ vacancy-search API key.
 | Gravis Robotics | [Careers](https://jobs.lever.co/gravisrobotics?location=Zurich) | Lever vacancy catalog |
 | HCLTech | [Careers](https://careers.hcltech.com/search/) | SuccessFactors vacancy catalog |
 | Hirslanden | [Careers](https://jobs.hirslanden.ch/?locale=de_DE) | SuccessFactors vacancy catalog |
+| Hitachi Energy | [Careers](https://www.hitachienergy.com/ch/de/careers/open-jobs) | Hitachi vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

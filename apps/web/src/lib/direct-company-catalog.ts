@@ -2483,6 +2483,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "hitachi_energy",
+    name: "Hitachi Energy",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.hitachienergy.com/ch/de/careers/open-jobs",
+    logoSrc: "/company-logos/hitachi_energy.svg",
+    logoAlt: "Hitachi Energy initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
