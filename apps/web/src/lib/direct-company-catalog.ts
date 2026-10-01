@@ -2493,6 +2493,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "idea_creation_e_guma",
+    name: "Idea Creation (e-guma)",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.e-guma.ch/ueber-uns/jobs/",
+    logoSrc: "/company-logos/idea_creation_e_guma.svg",
+    logoAlt: "Idea Creation (e-guma) initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

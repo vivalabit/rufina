@@ -272,6 +272,7 @@ vacancy-search API key.
 | HCLTech | [Careers](https://careers.hcltech.com/search/) | SuccessFactors vacancy catalog |
 | Hirslanden | [Careers](https://jobs.hirslanden.ch/?locale=de_DE) | SuccessFactors vacancy catalog |
 | Hitachi Energy | [Careers](https://www.hitachienergy.com/ch/de/careers/open-jobs) | Hitachi vacancy catalog |
+| Idea Creation (e-guma) | [Careers](https://www.e-guma.ch/ueber-uns/jobs/) | Official vacancy listings and detailed job postings |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
