@@ -2573,6 +2573,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "jua",
+    name: "Jua",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.ashbyhq.com/jua",
+    logoSrc: "/company-logos/jua.svg",
+    logoAlt: "Jua initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

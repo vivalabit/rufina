@@ -88,5 +88,6 @@
   {"id": "intellishore", "name": "Intellishore", "url": "https://job-boards.greenhouse.io/intellishoredk", "kind": "feeds", "options": {"provider": "greenhouse", "feed_url": "https://boards-api.greenhouse.io/v1/boards/intellishoredk/jobs"}},
   {"id": "intrinsic", "name": "Intrinsic", "url": "https://www.intrinsic.ai/careers", "kind": "feeds", "options": {"provider": "greenhouse", "feed_url": "https://boards-api.greenhouse.io/v1/boards/intrinsicrobotics/jobs"}},
   {"id": "itivity", "name": "ITIVITY AG", "url": "https://www.itivity.ch/ueber-uns/karriere-/-jobs", "kind": "pages", "options": {"match": "/karriere/detail/", "location": "Dübendorf"}},
-  {"id": "iudex_non_calculat", "name": "Iudex Non Calculat", "url": "https://iudexnc.ai/careers", "kind": "pages", "options": {"match": "^/careers/."}}
+  {"id": "iudex_non_calculat", "name": "Iudex Non Calculat", "url": "https://iudexnc.ai/careers", "kind": "pages", "options": {"match": "^/careers/."}},
+  {"id": "jua", "name": "Jua", "url": "https://jobs.ashbyhq.com/jua", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/jua"}}
 ]
