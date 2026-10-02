@@ -93,5 +93,6 @@
   {"id": "keyfactor", "name": "Keyfactor", "url": "https://job-boards.greenhouse.io/keyfactorinc", "kind": "feeds", "options": {"provider": "greenhouse", "feed_url": "https://boards-api.greenhouse.io/v1/boards/keyfactorinc/jobs"}},
   {"id": "kinaxion", "name": "Kinaxion", "url": "https://join.com/companies/kinaxioncom", "kind": "swiss", "options": {"platform": "join", "code": "kinaxioncom"}},
   {"id": "klein_computer_system", "name": "Klein Computer System", "url": "https://www.klein.ch/karriere", "kind": "pages", "options": {"match": "^/karriere/.", "location": "Volketswil"}},
-  {"id": "laelaps_ai", "name": "Laelaps AI", "url": "https://jobs.ashbyhq.com/laelaps", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/laelaps"}}
+  {"id": "laelaps_ai", "name": "Laelaps AI", "url": "https://jobs.ashbyhq.com/laelaps", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/laelaps"}},
+  {"id": "lyceum", "name": "Lyceum", "url": "https://lyceum-technology.jobs.personio.com/", "kind": "feeds", "options": {"provider": "personio", "feed_url": "https://lyceum-technology.jobs.personio.com/xml?language=en"}}
 ]

@@ -285,6 +285,7 @@ vacancy-search API key.
 | Kinaxion | [Careers](https://join.com/companies/kinaxioncom) | JOIN vacancy catalog |
 | Klein Computer System | [Careers](https://www.klein.ch/karriere) | Official vacancy listings and detailed job postings |
 | Laelaps AI | [Careers](https://jobs.ashbyhq.com/laelaps) | Ashby vacancy catalog |
+| Lyceum | [Careers](https://lyceum-technology.jobs.personio.com/) | Personio vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

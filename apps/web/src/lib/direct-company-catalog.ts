@@ -2623,6 +2623,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "lyceum",
+    name: "Lyceum",
+    zurichGroup: "catalog",
+    careersUrl: "https://lyceum-technology.jobs.personio.com/",
+    logoSrc: "/company-logos/lyceum.svg",
+    logoAlt: "Lyceum initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
