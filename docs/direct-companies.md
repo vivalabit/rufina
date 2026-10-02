@@ -289,6 +289,7 @@ vacancy-search API key.
 | Maison du Software (Techgroup) | [Careers](https://maisondu.software/karriere) | Recruitee vacancy catalog |
 | McKinsey / QuantumBlack | [Careers](https://www.mckinsey.com/careers/search-jobs) | Mckinsey vacancy catalog |
 | microagi | [Careers](https://jobs.ashbyhq.com/microagi) | Ashby vacancy catalog |
+| Migros Industrie | [Careers](https://jobs.migros.ch/de/unsere-unternehmen/migros-industrie/offene-stellen) | Migros vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
