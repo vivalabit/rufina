@@ -284,6 +284,7 @@ vacancy-search API key.
 | Keyfactor | [Careers](https://job-boards.greenhouse.io/keyfactorinc) | Greenhouse vacancy catalog |
 | Kinaxion | [Careers](https://join.com/companies/kinaxioncom) | JOIN vacancy catalog |
 | Klein Computer System | [Careers](https://www.klein.ch/karriere) | Official vacancy listings and detailed job postings |
+| Laelaps AI | [Careers](https://jobs.ashbyhq.com/laelaps) | Ashby vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

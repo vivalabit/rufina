@@ -2613,6 +2613,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "laelaps_ai",
+    name: "Laelaps AI",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.ashbyhq.com/laelaps",
+    logoSrc: "/company-logos/laelaps_ai.svg",
+    logoAlt: "Laelaps AI initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
