@@ -81,5 +81,6 @@
   {"id": "hcltech", "name": "HCLTech", "url": "https://careers.hcltech.com/search/", "kind": "enterprise", "options": {"platform": "successfactors", "locales": ["en_US"], "filter": "custCountryRegion"}},
   {"id": "hirslanden", "name": "Hirslanden", "url": "https://jobs.hirslanden.ch/?locale=de_DE", "kind": "enterprise", "options": {"platform": "successfactors", "country": "CH"}},
   {"id": "hitachi_energy", "name": "Hitachi Energy", "url": "https://www.hitachienergy.com/ch/de/careers/open-jobs", "kind": "extra", "options": {"provider": "hitachi", "feed_url": "https://www.hitachienergy.com/ch/de/careers/open-jobs/_jcr_content/root/container/content_1/content/grid_0/joblist.listsearchresults.json?location=Switzerland"}},
-  {"id": "idea_creation_e_guma", "name": "Idea Creation (e-guma)", "url": "https://www.e-guma.ch/ueber-uns/jobs/", "kind": "pages", "options": {"match": "/ueber-uns/jobs/[^#?]", "location": "Zürich", "title": "title", "title_suffix": "\\s+[–-] e-guma.*$"}}
+  {"id": "idea_creation_e_guma", "name": "Idea Creation (e-guma)", "url": "https://www.e-guma.ch/ueber-uns/jobs/", "kind": "pages", "options": {"match": "/ueber-uns/jobs/[^#?]", "location": "Zürich", "title": "title", "title_suffix": "\\s+[–-] e-guma.*$"}},
+  {"id": "implenia", "name": "Implenia", "url": "https://jobs.implenia.com/search/", "kind": "enterprise", "options": {"platform": "successfactors", "locales": ["de_DE", "fr_FR", "en_US", "it_IT"], "exclude_brands": ["wincasa"]}}
 ]

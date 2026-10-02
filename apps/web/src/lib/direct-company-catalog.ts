@@ -2503,6 +2503,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "implenia",
+    name: "Implenia",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.implenia.com/search/",
+    logoSrc: "/company-logos/implenia.svg",
+    logoAlt: "Implenia initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
