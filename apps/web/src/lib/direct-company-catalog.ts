@@ -2603,6 +2603,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "klein_computer_system",
+    name: "Klein Computer System",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.klein.ch/karriere",
+    logoSrc: "/company-logos/klein_computer_system.svg",
+    logoAlt: "Klein Computer System initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
