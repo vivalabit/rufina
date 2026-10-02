@@ -2633,6 +2633,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "maison_du_software_techgroup",
+    name: "Maison du Software (Techgroup)",
+    zurichGroup: "catalog",
+    careersUrl: "https://maisondu.software/karriere",
+    logoSrc: "/company-logos/maison_du_software_techgroup.svg",
+    logoAlt: "Maison du Software (Techgroup) initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
