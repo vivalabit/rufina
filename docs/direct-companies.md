@@ -277,6 +277,7 @@ vacancy-search API key.
 | Infogate AG | [Careers](https://www.infogate.ch/unternehmen/jobs/) | Official vacancy listings and detailed job postings |
 | Inspacion | [Careers](https://join.com/companies/inspacion) | JOIN vacancy catalog |
 | Intellishore | [Careers](https://job-boards.greenhouse.io/intellishoredk) | Greenhouse vacancy catalog |
+| Intrinsic | [Careers](https://www.intrinsic.ai/careers) | Greenhouse vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

@@ -2543,6 +2543,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "intrinsic",
+    name: "Intrinsic",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.intrinsic.ai/careers",
+    logoSrc: "/company-logos/intrinsic.svg",
+    logoAlt: "Intrinsic initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

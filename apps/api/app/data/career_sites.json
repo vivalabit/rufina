@@ -85,5 +85,6 @@
   {"id": "implenia", "name": "Implenia", "url": "https://jobs.implenia.com/search/", "kind": "enterprise", "options": {"platform": "successfactors", "locales": ["de_DE", "fr_FR", "en_US", "it_IT"], "exclude_brands": ["wincasa"]}},
   {"id": "infogate", "name": "Infogate AG", "url": "https://www.infogate.ch/unternehmen/jobs/", "kind": "pages", "options": {"match": "/unternehmen/jobs/[^#?]", "location": "Zürich (Oerlikon)"}},
   {"id": "inspacion", "name": "Inspacion", "url": "https://join.com/companies/inspacion", "kind": "swiss", "options": {"platform": "join", "code": "inspacion"}},
-  {"id": "intellishore", "name": "Intellishore", "url": "https://job-boards.greenhouse.io/intellishoredk", "kind": "feeds", "options": {"provider": "greenhouse", "feed_url": "https://boards-api.greenhouse.io/v1/boards/intellishoredk/jobs"}}
+  {"id": "intellishore", "name": "Intellishore", "url": "https://job-boards.greenhouse.io/intellishoredk", "kind": "feeds", "options": {"provider": "greenhouse", "feed_url": "https://boards-api.greenhouse.io/v1/boards/intellishoredk/jobs"}},
+  {"id": "intrinsic", "name": "Intrinsic", "url": "https://www.intrinsic.ai/careers", "kind": "feeds", "options": {"provider": "greenhouse", "feed_url": "https://boards-api.greenhouse.io/v1/boards/intrinsicrobotics/jobs"}}
 ]
