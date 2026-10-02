@@ -2593,6 +2593,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "kinaxion",
+    name: "Kinaxion",
+    zurichGroup: "catalog",
+    careersUrl: "https://join.com/companies/kinaxioncom",
+    logoSrc: "/company-logos/kinaxion.svg",
+    logoAlt: "Kinaxion initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
