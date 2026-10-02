@@ -275,6 +275,7 @@ vacancy-search API key.
 | Idea Creation (e-guma) | [Careers](https://www.e-guma.ch/ueber-uns/jobs/) | Official vacancy listings and detailed job postings |
 | Implenia | [Careers](https://jobs.implenia.com/search/) | SuccessFactors vacancy catalog |
 | Infogate AG | [Careers](https://www.infogate.ch/unternehmen/jobs/) | Official vacancy listings and detailed job postings |
+| Inspacion | [Careers](https://join.com/companies/inspacion) | JOIN vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

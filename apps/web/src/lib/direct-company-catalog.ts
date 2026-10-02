@@ -2523,6 +2523,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "inspacion",
+    name: "Inspacion",
+    zurichGroup: "catalog",
+    careersUrl: "https://join.com/companies/inspacion",
+    logoSrc: "/company-logos/inspacion.svg",
+    logoAlt: "Inspacion initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
