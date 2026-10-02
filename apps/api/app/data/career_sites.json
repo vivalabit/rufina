@@ -100,5 +100,6 @@
   {"id": "microagi", "name": "microagi", "url": "https://jobs.ashbyhq.com/microagi", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/microagi"}},
   {"id": "migros_industrie", "name": "Migros Industrie", "url": "https://jobs.migros.ch/de/unsere-unternehmen/migros-industrie/offene-stellen", "kind": "enterprise", "options": {"platform": "migros"}},
   {"id": "mimic_robotics", "name": "Mimic Robotics / Black Forest Labs", "url": "https://www.mimicrobotics.com/careers", "kind": "pages", "options": {"match": "jobs.gem.com/mimicrobotics-com/.", "local_cards": true, "hosts": ["jobs.gem.com"], "meta": true, "title": "title", "location": "Zürich"}},
-  {"id": "mistral_ai", "name": "Mistral AI", "url": "https://jobs.ashbyhq.com/mistral.ai", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/mistral.ai"}}
+  {"id": "mistral_ai", "name": "Mistral AI", "url": "https://jobs.ashbyhq.com/mistral.ai", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/mistral.ai"}},
+  {"id": "moneypark_finovo", "name": "MoneyPark / finovo", "url": "https://apply.workable.com/moneypark/", "kind": "feeds", "options": {"provider": "workable", "feed_url": "https://apply.workable.com/api/v1/widget/accounts/moneypark"}}
 ]

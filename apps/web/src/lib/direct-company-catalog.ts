@@ -2693,6 +2693,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "moneypark_finovo",
+    name: "MoneyPark / finovo",
+    zurichGroup: "catalog",
+    careersUrl: "https://apply.workable.com/moneypark/",
+    logoSrc: "/company-logos/moneypark_finovo.svg",
+    logoAlt: "MoneyPark / finovo initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
