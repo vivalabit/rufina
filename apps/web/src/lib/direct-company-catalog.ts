@@ -2513,6 +2513,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "infogate",
+    name: "Infogate AG",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.infogate.ch/unternehmen/jobs/",
+    logoSrc: "/company-logos/infogate.svg",
+    logoAlt: "Infogate AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

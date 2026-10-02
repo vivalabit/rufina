@@ -274,6 +274,7 @@ vacancy-search API key.
 | Hitachi Energy | [Careers](https://www.hitachienergy.com/ch/de/careers/open-jobs) | Hitachi vacancy catalog |
 | Idea Creation (e-guma) | [Careers](https://www.e-guma.ch/ueber-uns/jobs/) | Official vacancy listings and detailed job postings |
 | Implenia | [Careers](https://jobs.implenia.com/search/) | SuccessFactors vacancy catalog |
+| Infogate AG | [Careers](https://www.infogate.ch/unternehmen/jobs/) | Official vacancy listings and detailed job postings |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
