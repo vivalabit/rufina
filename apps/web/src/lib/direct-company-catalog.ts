@@ -2643,6 +2643,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "mckinsey",
+    name: "McKinsey / QuantumBlack",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.mckinsey.com/careers/search-jobs",
+    logoSrc: "/company-logos/mckinsey.svg",
+    logoAlt: "McKinsey / QuantumBlack initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
