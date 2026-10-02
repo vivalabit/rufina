@@ -2553,6 +2553,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "itivity",
+    name: "ITIVITY AG",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.itivity.ch/ueber-uns/karriere-/-jobs",
+    logoSrc: "/company-logos/itivity.svg",
+    logoAlt: "ITIVITY AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

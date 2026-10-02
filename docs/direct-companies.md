@@ -278,6 +278,7 @@ vacancy-search API key.
 | Inspacion | [Careers](https://join.com/companies/inspacion) | JOIN vacancy catalog |
 | Intellishore | [Careers](https://job-boards.greenhouse.io/intellishoredk) | Greenhouse vacancy catalog |
 | Intrinsic | [Careers](https://www.intrinsic.ai/careers) | Greenhouse vacancy catalog |
+| ITIVITY AG | [Careers](https://www.itivity.ch/ueber-uns/karriere-/-jobs) | Official vacancy listings and detailed job postings |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
