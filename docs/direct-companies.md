@@ -281,6 +281,7 @@ vacancy-search API key.
 | ITIVITY AG | [Careers](https://www.itivity.ch/ueber-uns/karriere-/-jobs) | Official vacancy listings and detailed job postings |
 | Iudex Non Calculat | [Careers](https://iudexnc.ai/careers) | Official vacancy listings and detailed job postings |
 | Jua | [Careers](https://jobs.ashbyhq.com/jua) | Ashby vacancy catalog |
+| Keyfactor | [Careers](https://job-boards.greenhouse.io/keyfactorinc) | Greenhouse vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

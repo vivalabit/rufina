@@ -2583,6 +2583,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "keyfactor",
+    name: "Keyfactor",
+    zurichGroup: "catalog",
+    careersUrl: "https://job-boards.greenhouse.io/keyfactorinc",
+    logoSrc: "/company-logos/keyfactor.svg",
+    logoAlt: "Keyfactor initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
