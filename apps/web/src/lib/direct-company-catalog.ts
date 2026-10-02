@@ -2563,6 +2563,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "iudex_non_calculat",
+    name: "Iudex Non Calculat",
+    zurichGroup: "catalog",
+    careersUrl: "https://iudexnc.ai/careers",
+    logoSrc: "/company-logos/iudex_non_calculat.svg",
+    logoAlt: "Iudex Non Calculat initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
