@@ -2653,6 +2653,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "microagi",
+    name: "microagi",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.ashbyhq.com/microagi",
+    logoSrc: "/company-logos/microagi.svg",
+    logoAlt: "microagi initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

@@ -96,5 +96,6 @@
   {"id": "laelaps_ai", "name": "Laelaps AI", "url": "https://jobs.ashbyhq.com/laelaps", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/laelaps"}},
   {"id": "lyceum", "name": "Lyceum", "url": "https://lyceum-technology.jobs.personio.com/", "kind": "feeds", "options": {"provider": "personio", "feed_url": "https://lyceum-technology.jobs.personio.com/xml?language=en"}},
   {"id": "maison_du_software_techgroup", "name": "Maison du Software (Techgroup)", "url": "https://maisondu.software/karriere", "kind": "feeds", "options": {"provider": "recruitee", "feed_url": "https://maisondu.software/api/offers/"}},
-  {"id": "mckinsey", "name": "McKinsey / QuantumBlack", "url": "https://www.mckinsey.com/careers/search-jobs", "kind": "extra", "options": {"provider": "mckinsey"}}
+  {"id": "mckinsey", "name": "McKinsey / QuantumBlack", "url": "https://www.mckinsey.com/careers/search-jobs", "kind": "extra", "options": {"provider": "mckinsey"}},
+  {"id": "microagi", "name": "microagi", "url": "https://jobs.ashbyhq.com/microagi", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/microagi"}}
 ]
