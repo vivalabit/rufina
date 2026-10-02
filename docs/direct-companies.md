@@ -290,6 +290,7 @@ vacancy-search API key.
 | McKinsey / QuantumBlack | [Careers](https://www.mckinsey.com/careers/search-jobs) | Mckinsey vacancy catalog |
 | microagi | [Careers](https://jobs.ashbyhq.com/microagi) | Ashby vacancy catalog |
 | Migros Industrie | [Careers](https://jobs.migros.ch/de/unsere-unternehmen/migros-industrie/offene-stellen) | Migros vacancy catalog |
+| Mimic Robotics / Black Forest Labs | [Careers](https://www.mimicrobotics.com/careers) | Official vacancy listings and detailed job postings |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

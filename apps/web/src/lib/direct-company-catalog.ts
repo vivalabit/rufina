@@ -2673,6 +2673,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "mimic_robotics",
+    name: "Mimic Robotics / Black Forest Labs",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.mimicrobotics.com/careers",
+    logoSrc: "/company-logos/mimic_robotics.svg",
+    logoAlt: "Mimic Robotics / Black Forest Labs initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
