@@ -2683,6 +2683,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "mistral_ai",
+    name: "Mistral AI",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.ashbyhq.com/mistral.ai",
+    logoSrc: "/company-logos/mistral_ai.svg",
+    logoAlt: "Mistral AI initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

@@ -291,6 +291,7 @@ vacancy-search API key.
 | microagi | [Careers](https://jobs.ashbyhq.com/microagi) | Ashby vacancy catalog |
 | Migros Industrie | [Careers](https://jobs.migros.ch/de/unsere-unternehmen/migros-industrie/offene-stellen) | Migros vacancy catalog |
 | Mimic Robotics / Black Forest Labs | [Careers](https://www.mimicrobotics.com/careers) | Official vacancy listings and detailed job postings |
+| Mistral AI | [Careers](https://jobs.ashbyhq.com/mistral.ai) | Ashby vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
