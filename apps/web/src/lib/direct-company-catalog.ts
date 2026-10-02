@@ -2533,6 +2533,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "intellishore",
+    name: "Intellishore",
+    zurichGroup: "catalog",
+    careersUrl: "https://job-boards.greenhouse.io/intellishoredk",
+    logoSrc: "/company-logos/intellishore.svg",
+    logoAlt: "Intellishore initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
