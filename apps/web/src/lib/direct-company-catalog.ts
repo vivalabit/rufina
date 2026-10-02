@@ -2703,6 +2703,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "movemi",
+    name: "movemi AG",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.migros.ch/de/unsere-unternehmen/movemi-ag/offene-stellen",
+    logoSrc: "/company-logos/movemi.svg",
+    logoAlt: "movemi AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
