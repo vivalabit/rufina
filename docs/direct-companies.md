@@ -299,6 +299,7 @@ vacancy-search API key.
 | Nomagic | [Careers](https://jobs.lever.co/Nomagic) | Lever vacancy catalog |
 | NTT DATA Business Solutions | [Careers](https://careers.nttdata-solutions.com/) | SuccessFactors vacancy catalog |
 | Odyssey | [Careers](https://jobs.ashbyhq.com/odysseyml) | Ashby vacancy catalog |
+| OEKO-TEX | [Careers](https://www.oeko-tex.com/en/jobs/) | Official vacancy listings and detailed job postings |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
