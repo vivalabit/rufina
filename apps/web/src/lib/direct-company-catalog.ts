@@ -2773,6 +2773,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "olymp",
+    name: "Olymp AG",
+    zurichGroup: "catalog",
+    careersUrl: "https://landing.olymp.swiss/karriere/",
+    logoSrc: "/company-logos/olymp.svg",
+    logoAlt: "Olymp AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
