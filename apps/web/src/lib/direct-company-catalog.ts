@@ -2733,6 +2733,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "nomagic",
+    name: "Nomagic",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.lever.co/Nomagic",
+    logoSrc: "/company-logos/nomagic.svg",
+    logoAlt: "Nomagic initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
