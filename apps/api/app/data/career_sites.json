@@ -105,5 +105,6 @@
   {"id": "movemi", "name": "movemi AG", "url": "https://jobs.migros.ch/de/unsere-unternehmen/movemi-ag/offene-stellen", "kind": "enterprise", "options": {"platform": "migros"}},
   {"id": "mp_technology", "name": "mp technology AG", "url": "https://www.mptechnology.ch/uber-uns/jobs/", "kind": "pages", "options": {"cards": ".main-col .bd > h3", "label": "Engineer", "siblings": true, "location": "Zürich"}},
   {"id": "netlight", "name": "Netlight", "url": "https://jobs.lever.co/netlight", "kind": "feeds", "options": {"provider": "lever", "feed_url": "https://api.lever.co/v0/postings/netlight?mode=json"}},
-  {"id": "nomagic", "name": "Nomagic", "url": "https://jobs.lever.co/Nomagic", "kind": "feeds", "options": {"provider": "lever", "feed_url": "https://api.lever.co/v0/postings/Nomagic?mode=json"}}
+  {"id": "nomagic", "name": "Nomagic", "url": "https://jobs.lever.co/Nomagic", "kind": "feeds", "options": {"provider": "lever", "feed_url": "https://api.lever.co/v0/postings/Nomagic?mode=json"}},
+  {"id": "ntt_data_business_solutions", "name": "NTT DATA Business Solutions", "url": "https://careers.nttdata-solutions.com/", "kind": "enterprise", "options": {"platform": "successfactors", "locales": ["de_DE", "en_US", "fr_FR"]}}
 ]

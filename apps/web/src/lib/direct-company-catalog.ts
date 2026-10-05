@@ -2743,6 +2743,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "ntt_data_business_solutions",
+    name: "NTT DATA Business Solutions",
+    zurichGroup: "catalog",
+    careersUrl: "https://careers.nttdata-solutions.com/",
+    logoSrc: "/company-logos/ntt_data_business_solutions.svg",
+    logoAlt: "NTT DATA Business Solutions initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
