@@ -295,6 +295,7 @@ vacancy-search API key.
 | MoneyPark / finovo | [Careers](https://apply.workable.com/moneypark/) | Workable vacancy catalog |
 | movemi AG | [Careers](https://jobs.migros.ch/de/unsere-unternehmen/movemi-ag/offene-stellen) | Migros vacancy catalog |
 | mp technology AG | [Careers](https://www.mptechnology.ch/uber-uns/jobs/) | Embedded vacancy cards with individual text links |
+| Netlight | [Careers](https://jobs.lever.co/netlight) | Lever vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

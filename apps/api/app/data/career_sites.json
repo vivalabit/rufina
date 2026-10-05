@@ -103,5 +103,6 @@
   {"id": "mistral_ai", "name": "Mistral AI", "url": "https://jobs.ashbyhq.com/mistral.ai", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/mistral.ai"}},
   {"id": "moneypark_finovo", "name": "MoneyPark / finovo", "url": "https://apply.workable.com/moneypark/", "kind": "feeds", "options": {"provider": "workable", "feed_url": "https://apply.workable.com/api/v1/widget/accounts/moneypark"}},
   {"id": "movemi", "name": "movemi AG", "url": "https://jobs.migros.ch/de/unsere-unternehmen/movemi-ag/offene-stellen", "kind": "enterprise", "options": {"platform": "migros"}},
-  {"id": "mp_technology", "name": "mp technology AG", "url": "https://www.mptechnology.ch/uber-uns/jobs/", "kind": "pages", "options": {"cards": ".main-col .bd > h3", "label": "Engineer", "siblings": true, "location": "Zürich"}}
+  {"id": "mp_technology", "name": "mp technology AG", "url": "https://www.mptechnology.ch/uber-uns/jobs/", "kind": "pages", "options": {"cards": ".main-col .bd > h3", "label": "Engineer", "siblings": true, "location": "Zürich"}},
+  {"id": "netlight", "name": "Netlight", "url": "https://jobs.lever.co/netlight", "kind": "feeds", "options": {"provider": "lever", "feed_url": "https://api.lever.co/v0/postings/netlight?mode=json"}}
 ]
