@@ -2713,6 +2713,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "mp_technology",
+    name: "mp technology AG",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.mptechnology.ch/uber-uns/jobs/",
+    logoSrc: "/company-logos/mp_technology.svg",
+    logoAlt: "mp technology AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
