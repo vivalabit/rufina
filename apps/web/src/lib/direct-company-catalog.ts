@@ -2783,6 +2783,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "open_circle",
+    name: "open circle ag",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.open-circle.ch/career/",
+    logoSrc: "/company-logos/open_circle.svg",
+    logoAlt: "open circle ag initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

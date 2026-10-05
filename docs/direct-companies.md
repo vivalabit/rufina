@@ -301,6 +301,7 @@ vacancy-search API key.
 | Odyssey | [Careers](https://jobs.ashbyhq.com/odysseyml) | Ashby vacancy catalog |
 | OEKO-TEX | [Careers](https://www.oeko-tex.com/en/jobs/) | Official vacancy listings and detailed job postings |
 | Olymp AG | [Careers](https://landing.olymp.swiss/karriere/) | Embedded vacancy cards with individual text links |
+| open circle ag | [Careers](https://www.open-circle.ch/career/) | Official vacancy listings and detailed job postings |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
