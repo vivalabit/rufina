@@ -2753,6 +2753,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "odyssey",
+    name: "Odyssey",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.ashbyhq.com/odysseyml",
+    logoSrc: "/company-logos/odyssey.svg",
+    logoAlt: "Odyssey initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
