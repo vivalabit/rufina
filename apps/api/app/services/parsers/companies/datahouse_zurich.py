@@ -12,6 +12,7 @@ from scrapling import Selector
 
 from app.models.parsers import LinkedInSearchRequest, ParsedJob, ParserSearchResponse
 from app.services.parsers.companies.base import DirectCompanyRequestError
+from app.services.parsers.scrapling_client import ScraplingClient
 
 DATAHOUSE_ZURICH_JOBS_BASE_URL = "https://www.datahouse.ch/en/career/"
 DATAHOUSE_ZURICH_JOBS_DETAIL_API_URL = (
@@ -64,7 +65,7 @@ class DatahouseZurichJobsParser:
 
     def search(self, request: LinkedInSearchRequest) -> ParserSearchResponse:
         try:
-            with httpx.Client(
+            with ScraplingClient(
                 headers=DATAHOUSE_HEADERS,
                 timeout=self.timeout_seconds,
                 follow_redirects=True,
