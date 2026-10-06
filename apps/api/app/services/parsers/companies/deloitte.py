@@ -15,6 +15,7 @@ from scrapling import Selector
 
 from app.models.parsers import LinkedInSearchRequest, ParsedJob, ParserSearchResponse
 from app.services.parsers.companies.base import DirectCompanyRequestError
+from app.services.parsers.scrapling_client import ScraplingClient
 
 DELOITTE_JOBS_BASE_URL = "https://apply.deloitte.ch/CHCareers/"
 DELOITTE_RESULTS_PER_PAGE = 6
@@ -67,7 +68,7 @@ class DeloitteJobsParser:
 
     def search(self, request: LinkedInSearchRequest) -> ParserSearchResponse:
         try:
-            with httpx.Client(
+            with ScraplingClient(
                 headers=DELOITTE_HEADERS,
                 timeout=self.timeout_seconds,
                 follow_redirects=True,
