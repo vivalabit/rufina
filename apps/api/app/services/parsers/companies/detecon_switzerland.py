@@ -12,6 +12,7 @@ from scrapling import Selector
 
 from app.models.parsers import LinkedInSearchRequest, ParsedJob, ParserSearchResponse
 from app.services.parsers.companies.base import DirectCompanyRequestError
+from app.services.parsers.scrapling_client import ScraplingClient
 
 DETECON_SWITZERLAND_JOBS_URL = "https://www.detecon.com/de/jobs"
 DETECON_HEADERS = {
@@ -52,7 +53,7 @@ class DeteconSwitzerlandJobsParser:
 
     def search(self, request: LinkedInSearchRequest) -> ParserSearchResponse:
         try:
-            with httpx.Client(
+            with ScraplingClient(
                 headers=DETECON_HEADERS,
                 timeout=self.timeout_seconds,
                 follow_redirects=True,
