@@ -317,6 +317,7 @@ vacancy-search API key.
 | RepRisk | [Careers](https://www.reprisk.com/careers) | SmartRecruiters vacancy catalog |
 | Salesforce | [Careers](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site) | Workday vacancy catalog |
 | Sanitas | [Careers](https://www.sanitas.com/en/about-sanitas/career/vacancies.html) | Prospective vacancy catalog |
+| SAP Fioneer | [Careers](https://apply.workable.com/fioneer/) | Workable vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

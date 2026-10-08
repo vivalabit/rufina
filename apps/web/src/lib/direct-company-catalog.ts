@@ -2943,6 +2943,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "sap_fioneer",
+    name: "SAP Fioneer",
+    zurichGroup: "catalog",
+    careersUrl: "https://apply.workable.com/fioneer/",
+    logoSrc: "/company-logos/sap_fioneer.svg",
+    logoAlt: "SAP Fioneer initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
