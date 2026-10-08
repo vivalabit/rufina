@@ -2863,6 +2863,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "proxima",
+    name: "Proxima",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.ashbyhq.com/proxima",
+    logoSrc: "/company-logos/proxima.svg",
+    logoAlt: "Proxima initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

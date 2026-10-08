@@ -309,6 +309,7 @@ vacancy-search API key.
 | Porters | [Careers](https://jobs.ashbyhq.com/porters) | Ashby vacancy catalog |
 | Powerfully GmbH | [Careers](https://www.powerfully.ch/jobs) | Embedded vacancy cards with individual text links |
 | PrivaSphere AG | [Careers](https://www.privasphere.com/h/index.php?id=35&L=0) | JOIN vacancy catalog |
+| Proxima | [Careers](https://jobs.ashbyhq.com/proxima) | Ashby vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
