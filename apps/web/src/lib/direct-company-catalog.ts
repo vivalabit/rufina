@@ -2823,6 +2823,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "paretolabs",
+    name: "ParetoLabs",
+    zurichGroup: "catalog",
+    careersUrl: "https://join.com/companies/paretolabs",
+    logoSrc: "/company-logos/paretolabs.svg",
+    logoAlt: "ParetoLabs initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

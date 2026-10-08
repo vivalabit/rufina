@@ -305,6 +305,7 @@ vacancy-search API key.
 | OpenAI | [Careers](https://openai.com/careers/search/?l=2accdeab-a029-418f-b635-f185078fe222) | Ashby vacancy catalog |
 | OWT (Open Web Technology) | [Careers](https://apply.workable.com/owt-swiss/) | Workable vacancy catalog |
 | Palo Alto Networks | [Careers](https://jobs.paloaltonetworks.com/en/location/zurich-jobs/47263/2658434-2657895-2657896/4) | Official vacancy listings and detailed job postings |
+| ParetoLabs | [Careers](https://join.com/companies/paretolabs) | JOIN vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
