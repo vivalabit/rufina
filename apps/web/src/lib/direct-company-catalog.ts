@@ -2803,6 +2803,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "owt_open_web_technology",
+    name: "OWT (Open Web Technology)",
+    zurichGroup: "catalog",
+    careersUrl: "https://apply.workable.com/owt-swiss/",
+    logoSrc: "/company-logos/owt_open_web_technology.svg",
+    logoAlt: "OWT (Open Web Technology) initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
