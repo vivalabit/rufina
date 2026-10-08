@@ -110,5 +110,6 @@
   {"id": "odyssey", "name": "Odyssey", "url": "https://jobs.ashbyhq.com/odysseyml", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/odysseyml"}},
   {"id": "oeko_tex", "name": "OEKO-TEX", "url": "https://www.oeko-tex.com/en/jobs/", "kind": "pages", "options": {"match": "/Jobs/.+\\.pdf", "up": 6, "card_title": "h2", "use_label": true, "location": "Zürich"}},
   {"id": "olymp", "name": "Olymp AG", "url": "https://landing.olymp.swiss/karriere/", "kind": "pages", "options": {"cards": "details.careers-role", "title": ".careers-role__title", "location": "Zürich"}},
-  {"id": "open_circle", "name": "open circle ag", "url": "https://www.open-circle.ch/career/", "kind": "pages", "options": {"match": "open-circle\\.ch/career/[^#?]"}}
+  {"id": "open_circle", "name": "open circle ag", "url": "https://www.open-circle.ch/career/", "kind": "pages", "options": {"match": "open-circle\\.ch/career/[^#?]"}},
+  {"id": "openai", "name": "OpenAI", "url": "https://openai.com/careers/search/?l=2accdeab-a029-418f-b635-f185078fe222", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/openai"}}
 ]

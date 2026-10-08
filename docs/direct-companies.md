@@ -302,6 +302,7 @@ vacancy-search API key.
 | OEKO-TEX | [Careers](https://www.oeko-tex.com/en/jobs/) | Official vacancy listings and detailed job postings |
 | Olymp AG | [Careers](https://landing.olymp.swiss/karriere/) | Embedded vacancy cards with individual text links |
 | open circle ag | [Careers](https://www.open-circle.ch/career/) | Official vacancy listings and detailed job postings |
+| OpenAI | [Careers](https://openai.com/careers/search/?l=2accdeab-a029-418f-b635-f185078fe222) | Ashby vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

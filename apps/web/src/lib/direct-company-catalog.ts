@@ -2793,6 +2793,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "openai",
+    name: "OpenAI",
+    zurichGroup: "catalog",
+    careersUrl: "https://openai.com/careers/search/?l=2accdeab-a029-418f-b635-f185078fe222",
+    logoSrc: "/company-logos/openai.svg",
+    logoAlt: "OpenAI initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
