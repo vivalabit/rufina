@@ -2853,6 +2853,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "privasphere",
+    name: "PrivaSphere AG",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.privasphere.com/h/index.php?id=35&L=0",
+    logoSrc: "/company-logos/privasphere.svg",
+    logoAlt: "PrivaSphere AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
