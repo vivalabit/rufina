@@ -121,5 +121,6 @@
   {"id": "proxima", "name": "Proxima", "url": "https://jobs.ashbyhq.com/proxima", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/proxima"}},
   {"id": "quatico_solutions", "name": "Quatico Solutions AG", "url": "https://www.quatico.com/jobs/", "kind": "pages", "options": {"match": "/jobs/[^#?]"}},
   {"id": "qube_research_technologies", "name": "Qube Research & Technologies", "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies", "kind": "feeds", "options": {"provider": "greenhouse", "feed_url": "https://boards-api.greenhouse.io/v1/boards/quberesearchandtechnologies/jobs"}},
-  {"id": "quitt_servicehunter", "name": "quitt (ServiceHunter)", "url": "https://quitt.ch/jobs/", "kind": "swiss", "options": {"platform": "join", "code": "quitt"}}
+  {"id": "quitt_servicehunter", "name": "quitt (ServiceHunter)", "url": "https://quitt.ch/jobs/", "kind": "swiss", "options": {"platform": "join", "code": "quitt"}},
+  {"id": "red_hat", "name": "Red Hat", "url": "https://redhat.wd5.myworkdayjobs.com/Jobs", "kind": "enterprise", "options": {"platform": "workday"}}
 ]

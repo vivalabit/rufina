@@ -2903,6 +2903,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "red_hat",
+    name: "Red Hat",
+    zurichGroup: "catalog",
+    careersUrl: "https://redhat.wd5.myworkdayjobs.com/Jobs",
+    logoSrc: "/company-logos/red_hat.svg",
+    logoAlt: "Red Hat initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
