@@ -114,5 +114,6 @@
   {"id": "openai", "name": "OpenAI", "url": "https://openai.com/careers/search/?l=2accdeab-a029-418f-b635-f185078fe222", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/openai"}},
   {"id": "owt_open_web_technology", "name": "OWT (Open Web Technology)", "url": "https://apply.workable.com/owt-swiss/", "kind": "feeds", "options": {"provider": "workable", "feed_url": "https://apply.workable.com/api/v1/widget/accounts/owt-swiss"}},
   {"id": "palo_alto_networks", "name": "Palo Alto Networks", "url": "https://jobs.paloaltonetworks.com/en/location/zurich-jobs/47263/2658434-2657895-2657896/4", "kind": "pages", "options": {"match": "/en/job/", "links": "#search-results-list a[href]", "pages": "talentbrew"}},
-  {"id": "paretolabs", "name": "ParetoLabs", "url": "https://join.com/companies/paretolabs", "kind": "swiss", "options": {"platform": "join", "code": "paretolabs"}}
+  {"id": "paretolabs", "name": "ParetoLabs", "url": "https://join.com/companies/paretolabs", "kind": "swiss", "options": {"platform": "join", "code": "paretolabs"}},
+  {"id": "porters", "name": "Porters", "url": "https://jobs.ashbyhq.com/porters", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/porters"}}
 ]

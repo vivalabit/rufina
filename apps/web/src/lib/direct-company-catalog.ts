@@ -2833,6 +2833,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "porters",
+    name: "Porters",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.ashbyhq.com/porters",
+    logoSrc: "/company-logos/porters.svg",
+    logoAlt: "Porters initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
