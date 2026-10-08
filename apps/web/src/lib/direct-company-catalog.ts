@@ -2813,6 +2813,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "palo_alto_networks",
+    name: "Palo Alto Networks",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.paloaltonetworks.com/en/location/zurich-jobs/47263/2658434-2657895-2657896/4",
+    logoSrc: "/company-logos/palo_alto_networks.svg",
+    logoAlt: "Palo Alto Networks initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
