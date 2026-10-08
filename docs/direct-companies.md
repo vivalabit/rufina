@@ -311,6 +311,7 @@ vacancy-search API key.
 | PrivaSphere AG | [Careers](https://www.privasphere.com/h/index.php?id=35&L=0) | JOIN vacancy catalog |
 | Proxima | [Careers](https://jobs.ashbyhq.com/proxima) | Ashby vacancy catalog |
 | Quatico Solutions AG | [Careers](https://www.quatico.com/jobs/) | Official vacancy listings and detailed job postings |
+| Qube Research & Technologies | [Careers](https://job-boards.greenhouse.io/quberesearchandtechnologies) | Greenhouse vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

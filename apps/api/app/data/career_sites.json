@@ -119,5 +119,6 @@
   {"id": "powerfully", "name": "Powerfully GmbH", "url": "https://www.powerfully.ch/jobs", "kind": "pages", "options": {"cards": "section:has(h4.font_4)", "title": "h4.font_4", "location": "Effretikon"}},
   {"id": "privasphere", "name": "PrivaSphere AG", "url": "https://www.privasphere.com/h/index.php?id=35&L=0", "kind": "swiss", "options": {"platform": "join", "code": "privasphere"}},
   {"id": "proxima", "name": "Proxima", "url": "https://jobs.ashbyhq.com/proxima", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/proxima"}},
-  {"id": "quatico_solutions", "name": "Quatico Solutions AG", "url": "https://www.quatico.com/jobs/", "kind": "pages", "options": {"match": "/jobs/[^#?]"}}
+  {"id": "quatico_solutions", "name": "Quatico Solutions AG", "url": "https://www.quatico.com/jobs/", "kind": "pages", "options": {"match": "/jobs/[^#?]"}},
+  {"id": "qube_research_technologies", "name": "Qube Research & Technologies", "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies", "kind": "feeds", "options": {"provider": "greenhouse", "feed_url": "https://boards-api.greenhouse.io/v1/boards/quberesearchandtechnologies/jobs"}}
 ]

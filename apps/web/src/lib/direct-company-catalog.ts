@@ -2883,6 +2883,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "qube_research_technologies",
+    name: "Qube Research & Technologies",
+    zurichGroup: "catalog",
+    careersUrl: "https://job-boards.greenhouse.io/quberesearchandtechnologies",
+    logoSrc: "/company-logos/qube_research_technologies.svg",
+    logoAlt: "Qube Research & Technologies initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
