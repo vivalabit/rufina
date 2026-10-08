@@ -118,5 +118,6 @@
   {"id": "porters", "name": "Porters", "url": "https://jobs.ashbyhq.com/porters", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/porters"}},
   {"id": "powerfully", "name": "Powerfully GmbH", "url": "https://www.powerfully.ch/jobs", "kind": "pages", "options": {"cards": "section:has(h4.font_4)", "title": "h4.font_4", "location": "Effretikon"}},
   {"id": "privasphere", "name": "PrivaSphere AG", "url": "https://www.privasphere.com/h/index.php?id=35&L=0", "kind": "swiss", "options": {"platform": "join", "code": "privasphere"}},
-  {"id": "proxima", "name": "Proxima", "url": "https://jobs.ashbyhq.com/proxima", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/proxima"}}
+  {"id": "proxima", "name": "Proxima", "url": "https://jobs.ashbyhq.com/proxima", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/proxima"}},
+  {"id": "quatico_solutions", "name": "Quatico Solutions AG", "url": "https://www.quatico.com/jobs/", "kind": "pages", "options": {"match": "/jobs/[^#?]"}}
 ]

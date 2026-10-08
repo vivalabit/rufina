@@ -2873,6 +2873,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "quatico_solutions",
+    name: "Quatico Solutions AG",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.quatico.com/jobs/",
+    logoSrc: "/company-logos/quatico_solutions.svg",
+    logoAlt: "Quatico Solutions AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
