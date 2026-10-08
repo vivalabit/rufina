@@ -2843,6 +2843,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "powerfully",
+    name: "Powerfully GmbH",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.powerfully.ch/jobs",
+    logoSrc: "/company-logos/powerfully.svg",
+    logoAlt: "Powerfully GmbH initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

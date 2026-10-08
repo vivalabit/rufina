@@ -307,6 +307,7 @@ vacancy-search API key.
 | Palo Alto Networks | [Careers](https://jobs.paloaltonetworks.com/en/location/zurich-jobs/47263/2658434-2657895-2657896/4) | Official vacancy listings and detailed job postings |
 | ParetoLabs | [Careers](https://join.com/companies/paretolabs) | JOIN vacancy catalog |
 | Porters | [Careers](https://jobs.ashbyhq.com/porters) | Ashby vacancy catalog |
+| Powerfully GmbH | [Careers](https://www.powerfully.ch/jobs) | Embedded vacancy cards with individual text links |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
