@@ -2923,6 +2923,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "salesforce",
+    name: "Salesforce",
+    zurichGroup: "catalog",
+    careersUrl: "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site",
+    logoSrc: "/company-logos/salesforce.svg",
+    logoAlt: "Salesforce initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
