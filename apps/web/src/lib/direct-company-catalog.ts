@@ -2893,6 +2893,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "quitt_servicehunter",
+    name: "quitt (ServiceHunter)",
+    zurichGroup: "catalog",
+    careersUrl: "https://quitt.ch/jobs/",
+    logoSrc: "/company-logos/quitt_servicehunter.svg",
+    logoAlt: "quitt (ServiceHunter) initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
