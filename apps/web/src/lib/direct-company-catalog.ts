@@ -2933,6 +2933,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "sanitas",
+    name: "Sanitas",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.sanitas.com/en/about-sanitas/career/vacancies.html",
+    logoSrc: "/company-logos/sanitas.svg",
+    logoAlt: "Sanitas initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

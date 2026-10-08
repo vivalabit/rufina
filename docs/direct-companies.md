@@ -316,6 +316,7 @@ vacancy-search API key.
 | Red Hat | [Careers](https://redhat.wd5.myworkdayjobs.com/Jobs) | Workday vacancy catalog |
 | RepRisk | [Careers](https://www.reprisk.com/careers) | SmartRecruiters vacancy catalog |
 | Salesforce | [Careers](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site) | Workday vacancy catalog |
+| Sanitas | [Careers](https://www.sanitas.com/en/about-sanitas/career/vacancies.html) | Prospective vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

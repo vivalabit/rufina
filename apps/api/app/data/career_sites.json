@@ -124,5 +124,6 @@
   {"id": "quitt_servicehunter", "name": "quitt (ServiceHunter)", "url": "https://quitt.ch/jobs/", "kind": "swiss", "options": {"platform": "join", "code": "quitt"}},
   {"id": "red_hat", "name": "Red Hat", "url": "https://redhat.wd5.myworkdayjobs.com/Jobs", "kind": "enterprise", "options": {"platform": "workday"}},
   {"id": "reprisk", "name": "RepRisk", "url": "https://www.reprisk.com/careers", "kind": "feeds", "options": {"provider": "smartrecruiters", "feed_url": "https://api.smartrecruiters.com/v1/companies/RepRiskAG/postings?limit=100"}},
-  {"id": "salesforce", "name": "Salesforce", "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site", "kind": "enterprise", "options": {"platform": "workday"}}
+  {"id": "salesforce", "name": "Salesforce", "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site", "kind": "enterprise", "options": {"platform": "workday"}},
+  {"id": "sanitas", "name": "Sanitas", "url": "https://www.sanitas.com/en/about-sanitas/career/vacancies.html", "kind": "swiss", "options": {"platform": "prospective", "code": "1002048"}}
 ]
