@@ -2913,6 +2913,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "reprisk",
+    name: "RepRisk",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.reprisk.com/careers",
+    logoSrc: "/company-logos/reprisk.svg",
+    logoAlt: "RepRisk initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

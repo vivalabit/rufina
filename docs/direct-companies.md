@@ -314,6 +314,7 @@ vacancy-search API key.
 | Qube Research & Technologies | [Careers](https://job-boards.greenhouse.io/quberesearchandtechnologies) | Greenhouse vacancy catalog |
 | quitt (ServiceHunter) | [Careers](https://quitt.ch/jobs/) | JOIN vacancy catalog |
 | Red Hat | [Careers](https://redhat.wd5.myworkdayjobs.com/Jobs) | Workday vacancy catalog |
+| RepRisk | [Careers](https://www.reprisk.com/careers) | SmartRecruiters vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
