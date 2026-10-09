@@ -11,6 +11,7 @@ import httpx
 
 from app.models.parsers import LinkedInSearchRequest, ParsedJob, ParserSearchResponse
 from app.services.parsers.companies.base import DirectCompanyRequestError
+from app.services.parsers.scrapling_client import ScraplingClient
 
 EMMI_JOBS_BASE_URL = "https://group.emmi.com/che/de/arbeiten-bei-emmi/offene-stellen"
 EMMI_JOBS_API_URL = "https://ohws.prospective.ch/public/v1/medium/1003228/jobs"
@@ -54,7 +55,7 @@ class EmmiJobsParser:
 
     def search(self, request: LinkedInSearchRequest) -> ParserSearchResponse:
         try:
-            with httpx.Client(
+            with ScraplingClient(
                 headers={
                     **EMMI_HEADERS,
                     "Origin": origin(self.base_url),
