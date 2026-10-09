@@ -3,6 +3,7 @@ from __future__ import annotations
 import json
 from datetime import UTC, datetime
 from math import ceil
+from types import SimpleNamespace
 
 import httpx
 import pytest
@@ -15,8 +16,10 @@ from app.services.parsers.companies.base import DirectCompanyRequestError
 from app.services.parsers.companies.equans_switzerland import (
     EQUANS_FILTERS,
     EQUANS_RESULTS_PER_PAGE,
+    EQUANS_SWITZERLAND_JOBS_SEARCH_URL,
     EquansSwitzerlandJobsParser,
 )
+from app.services.parsers.scrapling_client import ScraplingClient
 from app.services.vacancy_search import create_vacancy_search_runner
 
 BASE_URL = (
@@ -83,6 +86,73 @@ def request_page(request: httpx.Request) -> int:
     assert body["facets"] == ["country_en"]
     assert "description_en" in body["attributesToRetrieve"]
     return int(body["page"])
+
+
+def test_equans_default_reads_public_widget_without_credentials(monkeypatch) -> None:
+    records = [catalog_record(index) for index in range(25)]
+    records[0]["apply_url_en"] = (
+        "https://career55.sapsf.eu/careers?company=equans&career_ns=job_application&career_job_req_id=1000"
+    )
+    records[0]["_highlightResult"] = {"extra": "Not part of the vacancy"}
+    records[1]["description_en"] = "-"
+    calls = []
+
+    def dynamic(client, url, *, page_setup, page_action):
+        assert url == BASE_URL
+        assert "x-algolia-api-key" not in client.headers
+        board_url = httpx.URL(EQUANS_SWITZERLAND_JOBS_SEARCH_URL).copy_with(
+            path="/1/indexes/*/queries"
+        )
+
+        def on(event, receive):
+            assert event == "response"
+
+            def deliver(number):
+                calls.append(number)
+                result = search_payload(
+                    records[:24] if number == 0 else records[24:],
+                    total=25,
+                    page=number,
+                )
+                data = {
+                    "results": [
+                        {"index": "jobs_offer", **result},
+                        {"index": "jobs_offer", "hitsPerPage": 0, "nbHits": 3000, "page": 0},
+                    ]
+                }
+                receive(SimpleNamespace(url=str(board_url), status=200, json=lambda: data))
+
+            deliver(0)
+            page.locator = lambda selector: SimpleNamespace(click=lambda **kw: deliver(1))
+
+        page = SimpleNamespace(
+            on=on,
+            get_by_text=lambda *args, **kwargs: SimpleNamespace(count=lambda: 0),
+        )
+        page_setup(page)
+        page_action(page)
+        return httpx.Response(200, request=httpx.Request("GET", url))
+
+    monkeypatch.setattr(ScraplingClient, "dynamic", dynamic)
+    parser = EquansSwitzerlandJobsParser(
+        base_url=BASE_URL,
+        transport=httpx.MockTransport(lambda request: pytest.fail("Unexpected direct request")),
+    )
+    result = parser.search(LinkedInSearchRequest())
+    assert calls == [0, 1]
+    assert len(result.jobs) == 25
+    assert result.jobs[0].apply_url == records[0]["apply_url_en"]
+    assert "_highlightResult" not in result.jobs[0].raw
+    assert result.jobs[1].description is None and result.jobs[1].raw["detail_error"]
+    assert result.jobs[-1].raw["listing_page"] == 1
+
+
+def test_equans_default_rejects_a_missing_widget() -> None:
+    parser = EquansSwitzerlandJobsParser(
+        transport=httpx.MockTransport(lambda request: httpx.Response(200, text="Loading"))
+    )
+    with pytest.raises(DirectCompanyRequestError, match="did not load results page 1"):
+        parser.search(LinkedInSearchRequest())
 
 
 def test_equans_scans_complete_swiss_catalog() -> None:
@@ -184,13 +254,14 @@ def test_equans_rejects_invalid_or_non_swiss_records(
     message: str,
 ) -> None:
     parser = EquansSwitzerlandJobsParser(
+        search_url=SEARCH_URL,
         transport=httpx.MockTransport(
             lambda request: httpx.Response(
                 200,
                 json=search_payload([record], total=1, page=0),
                 request=request,
             )
-        )
+        ),
     )
 
     with pytest.raises(DirectCompanyRequestError, match=message):
@@ -201,9 +272,10 @@ def test_equans_rejects_inconsistent_swiss_facets() -> None:
     payload = search_payload([catalog_record(0)], total=1, page=0)
     payload["facets"] = {"country_en": {"Switzerland": 2}}
     parser = EquansSwitzerlandJobsParser(
+        search_url=SEARCH_URL,
         transport=httpx.MockTransport(
             lambda request: httpx.Response(200, json=payload, request=request)
-        )
+        ),
     )
 
     with pytest.raises(DirectCompanyRequestError, match="Swiss facets"):
@@ -212,6 +284,7 @@ def test_equans_rejects_inconsistent_swiss_facets() -> None:
 
 def test_equans_enforces_page_limit() -> None:
     parser = EquansSwitzerlandJobsParser(
+        search_url=SEARCH_URL,
         max_pages=1,
         transport=httpx.MockTransport(
             lambda request: httpx.Response(
