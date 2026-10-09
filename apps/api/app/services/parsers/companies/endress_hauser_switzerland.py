@@ -11,6 +11,7 @@ import httpx
 
 from app.models.parsers import LinkedInSearchRequest, ParsedJob, ParserSearchResponse
 from app.services.parsers.companies.base import DirectCompanyRequestError
+from app.services.parsers.scrapling_client import ScraplingClient
 
 ENDRESS_HAUSER_SWITZERLAND_JOBS_BASE_URL = (
     "https://careers.endress.com/Switzerland/content/search/?locale=en_US&"
@@ -68,7 +69,7 @@ class EndressHauserSwitzerlandJobsParser:
 
     def search(self, request: LinkedInSearchRequest) -> ParserSearchResponse:
         try:
-            with httpx.Client(
+            with ScraplingClient(
                 headers={
                     **ENDRESS_HAUSER_SWITZERLAND_HEADERS,
                     "Referer": self.base_url,
