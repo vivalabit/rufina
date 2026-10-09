@@ -12,6 +12,7 @@ from scrapling import Selector
 
 from app.models.parsers import LinkedInSearchRequest, ParsedJob, ParserSearchResponse
 from app.services.parsers.companies.base import DirectCompanyRequestError
+from app.services.parsers.scrapling_client import ScraplingClient
 
 FISBA_JOBS_BASE_URL = "https://www.fisba.com/en/current-vacancies"
 FISBA_HEADERS = {
@@ -61,10 +62,11 @@ class FisbaJobsParser:
 
     def search(self, request: LinkedInSearchRequest) -> ParserSearchResponse:
         try:
-            with httpx.Client(
+            with ScraplingClient(
                 headers={**FISBA_HEADERS, "Referer": self.base_url},
                 timeout=self.timeout_seconds,
                 follow_redirects=True,
+                scrapling_defaults=True,
                 transport=self.transport,
             ) as client:
                 response = client.get(self.base_url)
