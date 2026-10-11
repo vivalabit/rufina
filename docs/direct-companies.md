@@ -318,6 +318,7 @@ vacancy-search API key.
 | Salesforce | [Careers](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site) | Workday vacancy catalog |
 | Sanitas | [Careers](https://www.sanitas.com/en/about-sanitas/career/vacancies.html) | Prospective vacancy catalog |
 | SAP Fioneer | [Careers](https://apply.workable.com/fioneer/) | Workable vacancy catalog |
+| Scalera | [Careers](https://jobs.ashbyhq.com/scalera) | Ashby vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

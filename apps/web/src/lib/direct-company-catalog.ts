@@ -2953,6 +2953,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "scalera",
+    name: "Scalera",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.ashbyhq.com/scalera",
+    logoSrc: "/company-logos/scalera.svg",
+    logoAlt: "Scalera initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
