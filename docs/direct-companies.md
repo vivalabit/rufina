@@ -322,6 +322,7 @@ vacancy-search API key.
 | Scopely | [Careers](https://careers.scopely.com/) | Greenhouse vacancy catalog |
 | Sereact | [Careers](https://jobs.ashbyhq.com/sereact) | Ashby vacancy catalog |
 | sizeless | [Careers](https://join.com/companies/sizelessco) | JOIN vacancy catalog |
+| Skydio | [Careers](https://jobs.ashbyhq.com/skydio) | Ashby vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

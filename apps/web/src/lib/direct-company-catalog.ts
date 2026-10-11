@@ -2993,6 +2993,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "skydio",
+    name: "Skydio",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.ashbyhq.com/skydio",
+    logoSrc: "/company-logos/skydio.svg",
+    logoAlt: "Skydio initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
