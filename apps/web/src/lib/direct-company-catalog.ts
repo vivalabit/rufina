@@ -3013,6 +3013,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "sr_technics",
+    name: "SR Technics",
+    zurichGroup: "catalog",
+    careersUrl: "https://careers.srtechnics.com/",
+    logoSrc: "/company-logos/sr_technics.svg",
+    logoAlt: "SR Technics initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

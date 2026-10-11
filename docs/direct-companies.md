@@ -324,6 +324,7 @@ vacancy-search API key.
 | sizeless | [Careers](https://join.com/companies/sizelessco) | JOIN vacancy catalog |
 | Skydio | [Careers](https://jobs.ashbyhq.com/skydio) | Ashby vacancy catalog |
 | Snowflake | [Careers](https://careers.snowflake.com/us/en/emea-jobs) | Ashby vacancy catalog |
+| SR Technics | [Careers](https://careers.srtechnics.com/) | Srtechnics vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

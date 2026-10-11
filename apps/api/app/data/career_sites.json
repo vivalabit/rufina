@@ -132,5 +132,6 @@
   {"id": "sereact", "name": "Sereact", "url": "https://jobs.ashbyhq.com/sereact", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/sereact"}},
   {"id": "sizeless", "name": "sizeless", "url": "https://join.com/companies/sizelessco", "kind": "swiss", "options": {"platform": "join", "code": "sizelessco"}},
   {"id": "skydio", "name": "Skydio", "url": "https://jobs.ashbyhq.com/skydio", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/skydio"}},
-  {"id": "snowflake", "name": "Snowflake", "url": "https://careers.snowflake.com/us/en/emea-jobs", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/snowflake"}}
+  {"id": "snowflake", "name": "Snowflake", "url": "https://careers.snowflake.com/us/en/emea-jobs", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/snowflake"}},
+  {"id": "sr_technics", "name": "SR Technics", "url": "https://careers.srtechnics.com/", "kind": "extra", "options": {"provider": "srtechnics", "feed_url": "https://careers.srtechnics.com/sitemap-jobs.xml"}}
 ]
