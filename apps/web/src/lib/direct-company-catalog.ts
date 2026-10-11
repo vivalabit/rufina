@@ -2983,6 +2983,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "sizeless",
+    name: "sizeless",
+    zurichGroup: "catalog",
+    careersUrl: "https://join.com/companies/sizelessco",
+    logoSrc: "/company-logos/sizeless.svg",
+    logoAlt: "sizeless initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

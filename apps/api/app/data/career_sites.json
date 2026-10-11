@@ -129,5 +129,6 @@
   {"id": "sap_fioneer", "name": "SAP Fioneer", "url": "https://apply.workable.com/fioneer/", "kind": "feeds", "options": {"provider": "workable", "feed_url": "https://apply.workable.com/api/v1/widget/accounts/fioneer"}},
   {"id": "scalera", "name": "Scalera", "url": "https://jobs.ashbyhq.com/scalera", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/scalera"}},
   {"id": "scopely", "name": "Scopely", "url": "https://careers.scopely.com/", "kind": "feeds", "options": {"provider": "greenhouse", "feed_url": "https://boards-api.greenhouse.io/v1/boards/scopely/jobs"}},
-  {"id": "sereact", "name": "Sereact", "url": "https://jobs.ashbyhq.com/sereact", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/sereact"}}
+  {"id": "sereact", "name": "Sereact", "url": "https://jobs.ashbyhq.com/sereact", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/sereact"}},
+  {"id": "sizeless", "name": "sizeless", "url": "https://join.com/companies/sizelessco", "kind": "swiss", "options": {"platform": "join", "code": "sizelessco"}}
 ]
