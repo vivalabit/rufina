@@ -2963,6 +2963,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "scopely",
+    name: "Scopely",
+    zurichGroup: "catalog",
+    careersUrl: "https://careers.scopely.com/",
+    logoSrc: "/company-logos/scopely.svg",
+    logoAlt: "Scopely initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
