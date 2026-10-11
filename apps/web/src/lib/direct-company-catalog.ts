@@ -3003,6 +3003,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "snowflake",
+    name: "Snowflake",
+    zurichGroup: "catalog",
+    careersUrl: "https://careers.snowflake.com/us/en/emea-jobs",
+    logoSrc: "/company-logos/snowflake.svg",
+    logoAlt: "Snowflake initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
