@@ -325,6 +325,7 @@ vacancy-search API key.
 | Skydio | [Careers](https://jobs.ashbyhq.com/skydio) | Ashby vacancy catalog |
 | Snowflake | [Careers](https://careers.snowflake.com/us/en/emea-jobs) | Ashby vacancy catalog |
 | SR Technics | [Careers](https://careers.srtechnics.com/) | Srtechnics vacancy catalog |
+| Swisscard AECS | [Careers](https://jobs.swisscard.ch/go/Alle-Stellen/5504701/) | SuccessFactors vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

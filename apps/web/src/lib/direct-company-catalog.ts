@@ -3023,6 +3023,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "swisscard_aecs",
+    name: "Swisscard AECS",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.swisscard.ch/go/Alle-Stellen/5504701/",
+    logoSrc: "/company-logos/swisscard_aecs.svg",
+    logoAlt: "Swisscard AECS initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

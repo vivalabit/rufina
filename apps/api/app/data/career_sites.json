@@ -133,5 +133,6 @@
   {"id": "sizeless", "name": "sizeless", "url": "https://join.com/companies/sizelessco", "kind": "swiss", "options": {"platform": "join", "code": "sizelessco"}},
   {"id": "skydio", "name": "Skydio", "url": "https://jobs.ashbyhq.com/skydio", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/skydio"}},
   {"id": "snowflake", "name": "Snowflake", "url": "https://careers.snowflake.com/us/en/emea-jobs", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/snowflake"}},
-  {"id": "sr_technics", "name": "SR Technics", "url": "https://careers.srtechnics.com/", "kind": "extra", "options": {"provider": "srtechnics", "feed_url": "https://careers.srtechnics.com/sitemap-jobs.xml"}}
+  {"id": "sr_technics", "name": "SR Technics", "url": "https://careers.srtechnics.com/", "kind": "extra", "options": {"provider": "srtechnics", "feed_url": "https://careers.srtechnics.com/sitemap-jobs.xml"}},
+  {"id": "swisscard_aecs", "name": "Swisscard AECS", "url": "https://jobs.swisscard.ch/go/Alle-Stellen/5504701/", "kind": "enterprise", "options": {"platform": "successfactors"}}
 ]
