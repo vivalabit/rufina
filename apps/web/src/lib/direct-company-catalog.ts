@@ -3033,6 +3033,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "tenstorrent",
+    name: "Tenstorrent",
+    zurichGroup: "catalog",
+    careersUrl: "https://job-boards.greenhouse.io/tenstorrent",
+    logoSrc: "/company-logos/tenstorrent.svg",
+    logoAlt: "Tenstorrent initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
