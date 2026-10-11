@@ -135,5 +135,6 @@
   {"id": "snowflake", "name": "Snowflake", "url": "https://careers.snowflake.com/us/en/emea-jobs", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/snowflake"}},
   {"id": "sr_technics", "name": "SR Technics", "url": "https://careers.srtechnics.com/", "kind": "extra", "options": {"provider": "srtechnics", "feed_url": "https://careers.srtechnics.com/sitemap-jobs.xml"}},
   {"id": "swisscard_aecs", "name": "Swisscard AECS", "url": "https://jobs.swisscard.ch/go/Alle-Stellen/5504701/", "kind": "enterprise", "options": {"platform": "successfactors"}},
-  {"id": "tenstorrent", "name": "Tenstorrent", "url": "https://job-boards.greenhouse.io/tenstorrent", "kind": "feeds", "options": {"provider": "greenhouse", "feed_url": "https://boards-api.greenhouse.io/v1/boards/tenstorrent/jobs"}}
+  {"id": "tenstorrent", "name": "Tenstorrent", "url": "https://job-boards.greenhouse.io/tenstorrent", "kind": "feeds", "options": {"provider": "greenhouse", "feed_url": "https://boards-api.greenhouse.io/v1/boards/tenstorrent/jobs"}},
+  {"id": "upgreat", "name": "UPGREAT", "url": "https://www.upgreat.ch/jobs", "kind": "pages", "options": {"match": "/offene-stellen/[^#?]", "title": "h3", "location": "Fehraltorf"}}
 ]

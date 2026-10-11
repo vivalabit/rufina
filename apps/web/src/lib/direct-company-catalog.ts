@@ -3043,6 +3043,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "upgreat",
+    name: "UPGREAT",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.upgreat.ch/jobs",
+    logoSrc: "/company-logos/upgreat.svg",
+    logoAlt: "UPGREAT initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
