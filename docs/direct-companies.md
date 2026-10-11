@@ -320,6 +320,7 @@ vacancy-search API key.
 | SAP Fioneer | [Careers](https://apply.workable.com/fioneer/) | Workable vacancy catalog |
 | Scalera | [Careers](https://jobs.ashbyhq.com/scalera) | Ashby vacancy catalog |
 | Scopely | [Careers](https://careers.scopely.com/) | Greenhouse vacancy catalog |
+| Sereact | [Careers](https://jobs.ashbyhq.com/sereact) | Ashby vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

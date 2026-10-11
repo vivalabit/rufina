@@ -2973,6 +2973,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "sereact",
+    name: "Sereact",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.ashbyhq.com/sereact",
+    logoSrc: "/company-logos/sereact.svg",
+    logoAlt: "Sereact initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
