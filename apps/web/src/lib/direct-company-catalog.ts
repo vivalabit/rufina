@@ -3063,6 +3063,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "ventoo",
+    name: "Ventoo AG",
+    zurichGroup: "catalog",
+    careersUrl: "https://join.com/companies/ventoo",
+    logoSrc: "/company-logos/ventoo.svg",
+    logoAlt: "Ventoo AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

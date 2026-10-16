@@ -329,6 +329,7 @@ vacancy-search API key.
 | Tenstorrent | [Careers](https://job-boards.greenhouse.io/tenstorrent) | Greenhouse vacancy catalog |
 | UPGREAT | [Careers](https://www.upgreat.ch/jobs) | Official vacancy listings and detailed job postings |
 | Veeda AI | [Careers](https://jobs.ashbyhq.com/veeda-ai) | Ashby vacancy catalog |
+| Ventoo AG | [Careers](https://join.com/companies/ventoo) | JOIN vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
