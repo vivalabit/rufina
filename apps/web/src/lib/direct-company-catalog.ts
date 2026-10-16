@@ -3073,6 +3073,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "vertec",
+    name: "Vertec AG",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.vertec.com/de-ch/karriere/",
+    logoSrc: "/company-logos/vertec.svg",
+    logoAlt: "Vertec AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

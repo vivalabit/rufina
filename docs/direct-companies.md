@@ -330,6 +330,7 @@ vacancy-search API key.
 | UPGREAT | [Careers](https://www.upgreat.ch/jobs) | Official vacancy listings and detailed job postings |
 | Veeda AI | [Careers](https://jobs.ashbyhq.com/veeda-ai) | Ashby vacancy catalog |
 | Ventoo AG | [Careers](https://join.com/companies/ventoo) | JOIN vacancy catalog |
+| Vertec AG | [Careers](https://www.vertec.com/de-ch/karriere/) | Official vacancy listings and detailed job postings |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
