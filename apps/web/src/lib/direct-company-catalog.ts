@@ -3093,6 +3093,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "visium",
+    name: "Visium",
+    zurichGroup: "catalog",
+    careersUrl: "https://apply.workable.com/visium/",
+    logoSrc: "/company-logos/visium.svg",
+    logoAlt: "Visium initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

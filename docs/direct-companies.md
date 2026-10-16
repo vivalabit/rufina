@@ -332,6 +332,7 @@ vacancy-search API key.
 | Ventoo AG | [Careers](https://join.com/companies/ventoo) | JOIN vacancy catalog |
 | Vertec AG | [Careers](https://www.vertec.com/de-ch/karriere/) | Official vacancy listings and detailed job postings |
 | Viseca | [Careers](https://jobs.viseca.ch/stellenangebote.html) | Official vacancy listings and detailed job postings |
+| Visium | [Careers](https://apply.workable.com/visium/) | Workable vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

@@ -140,5 +140,6 @@
   {"id": "veeda_ai", "name": "Veeda AI", "url": "https://jobs.ashbyhq.com/veeda-ai", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/veeda-ai"}},
   {"id": "ventoo", "name": "Ventoo AG", "url": "https://join.com/companies/ventoo", "kind": "swiss", "options": {"platform": "join", "code": "ventoo"}},
   {"id": "vertec", "name": "Vertec AG", "url": "https://www.vertec.com/de-ch/karriere/", "kind": "pages", "options": {"match": "/de-ch/karriere/[^#?]", "swiss_only": true}},
-  {"id": "viseca", "name": "Viseca", "url": "https://jobs.viseca.ch/stellenangebote.html", "kind": "pages", "options": {"match": "-j\\d+\\.html"}}
+  {"id": "viseca", "name": "Viseca", "url": "https://jobs.viseca.ch/stellenangebote.html", "kind": "pages", "options": {"match": "-j\\d+\\.html"}},
+  {"id": "visium", "name": "Visium", "url": "https://apply.workable.com/visium/", "kind": "feeds", "options": {"provider": "workable", "feed_url": "https://apply.workable.com/api/v1/widget/accounts/visium"}}
 ]
