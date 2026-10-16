@@ -3053,6 +3053,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "veeda_ai",
+    name: "Veeda AI",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.ashbyhq.com/veeda-ai",
+    logoSrc: "/company-logos/veeda_ai.svg",
+    logoAlt: "Veeda AI initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
