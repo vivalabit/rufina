@@ -3083,6 +3083,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "viseca",
+    name: "Viseca",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.viseca.ch/stellenangebote.html",
+    logoSrc: "/company-logos/viseca.svg",
+    logoAlt: "Viseca initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
