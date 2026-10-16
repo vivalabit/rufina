@@ -3143,6 +3143,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "xebia_dach",
+    name: "Xebia DACH",
+    zurichGroup: "catalog",
+    careersUrl: "https://job-boards.greenhouse.io/xebiadach",
+    logoSrc: "/company-logos/xebia_dach.svg",
+    logoAlt: "Xebia DACH initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

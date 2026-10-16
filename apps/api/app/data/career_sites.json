@@ -145,5 +145,6 @@
   {"id": "vitodata", "name": "Vitodata AG", "url": "https://www.vitodata.ch/karriere/offene-stellen", "kind": "pages", "options": {"match": "/karriere/offene-stellen/[^#?]"}},
   {"id": "vz_vermoegenszentrum", "name": "VZ VermögensZentrum", "url": "https://jobs.vermoegenszentrum.ch/", "kind": "swiss", "options": {"platform": "prospective", "code": "1003550"}},
   {"id": "wavestone_schweiz", "name": "Wavestone Schweiz", "url": "https://switzerland-career.wavestone.com/", "kind": "extra", "options": {"provider": "softgarden", "feed_url": "https://switzerland-career.wavestone.com/jobs.feed.json"}},
-  {"id": "wsl", "name": "WSL", "url": "https://apply.refline.ch/273855/search.html?form.buttons.query=1&lang=de&workplace=birmensdorf", "kind": "swiss", "options": {"platform": "refline", "code": "273855"}}
+  {"id": "wsl", "name": "WSL", "url": "https://apply.refline.ch/273855/search.html?form.buttons.query=1&lang=de&workplace=birmensdorf", "kind": "swiss", "options": {"platform": "refline", "code": "273855"}},
+  {"id": "xebia_dach", "name": "Xebia DACH", "url": "https://job-boards.greenhouse.io/xebiadach", "kind": "feeds", "options": {"provider": "greenhouse", "feed_url": "https://boards-api.greenhouse.io/v1/boards/xebiadach/jobs"}}
 ]
