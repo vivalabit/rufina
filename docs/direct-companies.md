@@ -334,6 +334,7 @@ vacancy-search API key.
 | Viseca | [Careers](https://jobs.viseca.ch/stellenangebote.html) | Official vacancy listings and detailed job postings |
 | Visium | [Careers](https://apply.workable.com/visium/) | Workable vacancy catalog |
 | Vitodata AG | [Careers](https://www.vitodata.ch/karriere/offene-stellen) | Official vacancy listings and detailed job postings |
+| VZ VermögensZentrum | [Careers](https://jobs.vermoegenszentrum.ch/) | Prospective vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

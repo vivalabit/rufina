@@ -3113,6 +3113,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "vz_vermoegenszentrum",
+    name: "VZ VermögensZentrum",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.vermoegenszentrum.ch/",
+    logoSrc: "/company-logos/vz_vermoegenszentrum.svg",
+    logoAlt: "VZ VermögensZentrum initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
