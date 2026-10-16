@@ -3133,6 +3133,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "wsl",
+    name: "WSL",
+    zurichGroup: "catalog",
+    careersUrl: "https://apply.refline.ch/273855/search.html?form.buttons.query=1&lang=de&workplace=birmensdorf",
+    logoSrc: "/company-logos/wsl.svg",
+    logoAlt: "WSL initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
