@@ -3153,6 +3153,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "zurich_instruments",
+    name: "Zurich Instruments",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.lever.co/zurichinstruments",
+    logoSrc: "/company-logos/zurich_instruments.svg",
+    logoAlt: "Zurich Instruments initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

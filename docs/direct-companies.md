@@ -338,6 +338,7 @@ vacancy-search API key.
 | Wavestone Schweiz | [Careers](https://switzerland-career.wavestone.com/) | Softgarden vacancy catalog |
 | WSL | [Careers](https://apply.refline.ch/273855/search.html?form.buttons.query=1&lang=de&workplace=birmensdorf) | Refline vacancy catalog |
 | Xebia DACH | [Careers](https://job-boards.greenhouse.io/xebiadach) | Greenhouse vacancy catalog |
+| Zurich Instruments | [Careers](https://jobs.lever.co/zurichinstruments) | Lever vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
