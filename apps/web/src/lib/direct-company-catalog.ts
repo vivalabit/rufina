@@ -3123,6 +3123,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "wavestone_schweiz",
+    name: "Wavestone Schweiz",
+    zurichGroup: "catalog",
+    careersUrl: "https://switzerland-career.wavestone.com/",
+    logoSrc: "/company-logos/wavestone_schweiz.svg",
+    logoAlt: "Wavestone Schweiz initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

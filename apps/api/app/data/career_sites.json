@@ -143,5 +143,6 @@
   {"id": "viseca", "name": "Viseca", "url": "https://jobs.viseca.ch/stellenangebote.html", "kind": "pages", "options": {"match": "-j\\d+\\.html"}},
   {"id": "visium", "name": "Visium", "url": "https://apply.workable.com/visium/", "kind": "feeds", "options": {"provider": "workable", "feed_url": "https://apply.workable.com/api/v1/widget/accounts/visium"}},
   {"id": "vitodata", "name": "Vitodata AG", "url": "https://www.vitodata.ch/karriere/offene-stellen", "kind": "pages", "options": {"match": "/karriere/offene-stellen/[^#?]"}},
-  {"id": "vz_vermoegenszentrum", "name": "VZ VermögensZentrum", "url": "https://jobs.vermoegenszentrum.ch/", "kind": "swiss", "options": {"platform": "prospective", "code": "1003550"}}
+  {"id": "vz_vermoegenszentrum", "name": "VZ VermögensZentrum", "url": "https://jobs.vermoegenszentrum.ch/", "kind": "swiss", "options": {"platform": "prospective", "code": "1003550"}},
+  {"id": "wavestone_schweiz", "name": "Wavestone Schweiz", "url": "https://switzerland-career.wavestone.com/", "kind": "extra", "options": {"provider": "softgarden", "feed_url": "https://switzerland-career.wavestone.com/jobs.feed.json"}}
 ]
