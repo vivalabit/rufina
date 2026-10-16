@@ -141,5 +141,6 @@
   {"id": "ventoo", "name": "Ventoo AG", "url": "https://join.com/companies/ventoo", "kind": "swiss", "options": {"platform": "join", "code": "ventoo"}},
   {"id": "vertec", "name": "Vertec AG", "url": "https://www.vertec.com/de-ch/karriere/", "kind": "pages", "options": {"match": "/de-ch/karriere/[^#?]", "swiss_only": true}},
   {"id": "viseca", "name": "Viseca", "url": "https://jobs.viseca.ch/stellenangebote.html", "kind": "pages", "options": {"match": "-j\\d+\\.html"}},
-  {"id": "visium", "name": "Visium", "url": "https://apply.workable.com/visium/", "kind": "feeds", "options": {"provider": "workable", "feed_url": "https://apply.workable.com/api/v1/widget/accounts/visium"}}
+  {"id": "visium", "name": "Visium", "url": "https://apply.workable.com/visium/", "kind": "feeds", "options": {"provider": "workable", "feed_url": "https://apply.workable.com/api/v1/widget/accounts/visium"}},
+  {"id": "vitodata", "name": "Vitodata AG", "url": "https://www.vitodata.ch/karriere/offene-stellen", "kind": "pages", "options": {"match": "/karriere/offene-stellen/[^#?]"}}
 ]

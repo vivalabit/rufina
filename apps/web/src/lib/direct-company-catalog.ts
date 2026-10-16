@@ -3103,6 +3103,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "vitodata",
+    name: "Vitodata AG",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.vitodata.ch/karriere/offene-stellen",
+    logoSrc: "/company-logos/vitodata.svg",
+    logoAlt: "Vitodata AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
