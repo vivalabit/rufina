@@ -341,6 +341,7 @@ vacancy-search API key.
 | Zurich Instruments | [Careers](https://jobs.lever.co/zurichinstruments) | Lever vacancy catalog |
 | Ärztekasse Genossenschaft | [Careers](https://aerztekasse.ch/ueber-uns/karriere/offene-stellen/) | Official vacancy listings and detailed job postings |
 | CONVOTIS Schweiz | [Careers](https://www.convotis.ch/karriere/) | Official vacancy listings and detailed job postings |
+| copebit | [Careers](https://www.copebit.ch/jobs/) | Official vacancy listings and detailed job postings |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

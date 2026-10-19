@@ -3183,6 +3183,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "copebit",
+    name: "copebit",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.copebit.ch/jobs/",
+    logoSrc: "/company-logos/copebit.svg",
+    logoAlt: "copebit initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

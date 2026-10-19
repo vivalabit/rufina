@@ -149,5 +149,6 @@
   {"id": "xebia_dach", "name": "Xebia DACH", "url": "https://job-boards.greenhouse.io/xebiadach", "kind": "feeds", "options": {"provider": "greenhouse", "feed_url": "https://boards-api.greenhouse.io/v1/boards/xebiadach/jobs"}},
   {"id": "zurich_instruments", "name": "Zurich Instruments", "url": "https://jobs.lever.co/zurichinstruments", "kind": "feeds", "options": {"provider": "lever", "feed_url": "https://api.lever.co/v0/postings/zurichinstruments?mode=json"}},
   {"id": "aerztekasse", "name": "Ärztekasse Genossenschaft", "url": "https://aerztekasse.ch/ueber-uns/karriere/offene-stellen/", "kind": "pages", "options": {"match": "aerztekasse.ch/job/", "location_selector": "main div:has(> p.typo-info):last-child > p.typo-info", "location": "Switzerland", "location_pattern": "Arbeitsort (\\w+)"}},
-  {"id": "convotis_schweiz", "name": "CONVOTIS Schweiz", "url": "https://www.convotis.ch/karriere/", "kind": "pages", "options": {"match": "-j\\d+\\.html", "listing": "https://convotis-portal.rexx-systems.com/"}}
+  {"id": "convotis_schweiz", "name": "CONVOTIS Schweiz", "url": "https://www.convotis.ch/karriere/", "kind": "pages", "options": {"match": "-j\\d+\\.html", "listing": "https://convotis-portal.rexx-systems.com/"}},
+  {"id": "copebit", "name": "copebit", "url": "https://www.copebit.ch/jobs/", "kind": "pages", "options": {"match": "/jobs/[^?#]", "location": "Zürich"}}
 ]
