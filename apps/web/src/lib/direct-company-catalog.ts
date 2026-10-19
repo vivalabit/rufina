@@ -3203,6 +3203,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "epam_systems",
+    name: "EPAM Systems",
+    zurichGroup: "catalog",
+    careersUrl: "https://careers.epam.com/en/jobs",
+    logoSrc: "/company-logos/epam_systems.svg",
+    logoAlt: "EPAM Systems initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
