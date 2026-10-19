@@ -153,5 +153,6 @@
   {"id": "copebit", "name": "copebit", "url": "https://www.copebit.ch/jobs/", "kind": "pages", "options": {"match": "/jobs/[^?#]", "location": "Zürich"}},
   {"id": "data_purpose", "name": "Data Purpose", "url": "https://www.data-purpose.com/karriere/", "kind": "pages", "options": {"links": ".wp-block-post-title a", "title": "main h2", "location_pattern": " \\| (Zürich(?: · (?:Bern|Basel))*)", "location": "Zürich"}},
   {"id": "epam_systems", "name": "EPAM Systems", "url": "https://careers.epam.com/en/jobs", "kind": "extra", "options": {"provider": "epam"}},
-  {"id": "increo", "name": "Increo", "url": "https://increo.swiss/karriere", "kind": "pages", "options": {"structured": true, "empty": "Im Moment ist keine interne Stelle ausgeschrieben"}}
+  {"id": "increo", "name": "Increo", "url": "https://increo.swiss/karriere", "kind": "pages", "options": {"structured": true, "empty": "Im Moment ist keine interne Stelle ausgeschrieben"}},
+  {"id": "oepfelbaum_it_management", "name": "Oepfelbaum IT Management", "url": "https://oepfelbaum.com/arbeiten-bei-oepfelbaum/", "kind": "feeds", "options": {"provider": "recruitee", "feed_url": "https://oepfelbaum.recruitee.com/api/offers/"}}
 ]

@@ -3223,6 +3223,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "oepfelbaum_it_management",
+    name: "Oepfelbaum IT Management",
+    zurichGroup: "catalog",
+    careersUrl: "https://oepfelbaum.com/arbeiten-bei-oepfelbaum/",
+    logoSrc: "/company-logos/oepfelbaum_it_management.svg",
+    logoAlt: "Oepfelbaum IT Management initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
