@@ -3173,6 +3173,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "convotis_schweiz",
+    name: "CONVOTIS Schweiz",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.convotis.ch/karriere/",
+    logoSrc: "/company-logos/convotis_schweiz.svg",
+    logoAlt: "CONVOTIS Schweiz initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
