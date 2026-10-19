@@ -3213,6 +3213,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "increo",
+    name: "Increo",
+    zurichGroup: "watch",
+    careersUrl: "https://increo.swiss/karriere",
+    logoSrc: "/company-logos/increo.svg",
+    logoAlt: "Increo initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

@@ -344,6 +344,7 @@ vacancy-search API key.
 | copebit | [Careers](https://www.copebit.ch/jobs/) | Official vacancy listings and detailed job postings |
 | Data Purpose | [Careers](https://www.data-purpose.com/karriere/) | Official vacancy listings and detailed job postings |
 | EPAM Systems | [Careers](https://careers.epam.com/en/jobs) | Epam vacancy catalog |
+| Increo | [Careers](https://increo.swiss/karriere) | Confirmed empty board. Monitors for structured JobPosting data |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
