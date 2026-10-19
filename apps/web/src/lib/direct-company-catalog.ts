@@ -3163,6 +3163,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "aerztekasse",
+    name: "Ärztekasse Genossenschaft",
+    zurichGroup: "catalog",
+    careersUrl: "https://aerztekasse.ch/ueber-uns/karriere/offene-stellen/",
+    logoSrc: "/company-logos/aerztekasse.svg",
+    logoAlt: "Ärztekasse Genossenschaft initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
