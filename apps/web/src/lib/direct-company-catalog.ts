@@ -3193,6 +3193,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "data_purpose",
+    name: "Data Purpose",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.data-purpose.com/karriere/",
+    logoSrc: "/company-logos/data_purpose.svg",
+    logoAlt: "Data Purpose initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
