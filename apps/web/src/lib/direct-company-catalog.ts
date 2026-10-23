@@ -3413,6 +3413,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "rewoso",
+    name: "rewoso",
+    zurichGroup: "watch",
+    careersUrl: "https://rewoso.jobs.personio.com/",
+    logoSrc: "/company-logos/rewoso.svg",
+    logoAlt: "rewoso initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

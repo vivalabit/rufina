@@ -364,6 +364,7 @@ vacancy-search API key.
 | Luxoft (DXC) | [Careers](https://career.luxoft.com/jobs) | Luxoft vacancy catalog |
 | MongoDB | [Careers](https://www.mongodb.com/company/careers/teams) | Greenhouse vacancy catalog |
 | NTT DATA | [Careers](https://careers.nttdata.com/de/de/search-results) | Phenom vacancy catalog |
+| rewoso | [Careers](https://rewoso.jobs.personio.com/) | Personio HTML vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
