@@ -3233,6 +3233,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "vision_inside",
+    name: "Vision-Inside",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.vision-inside.ch/karriere",
+    logoSrc: "/company-logos/vision_inside.svg",
+    logoAlt: "Vision-Inside initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

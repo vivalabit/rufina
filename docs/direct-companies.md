@@ -346,6 +346,7 @@ vacancy-search API key.
 | EPAM Systems | [Careers](https://careers.epam.com/en/jobs) | Epam vacancy catalog |
 | Increo | [Careers](https://increo.swiss/karriere) | Confirmed empty board. Monitors for structured JobPosting data |
 | Oepfelbaum IT Management | [Careers](https://oepfelbaum.com/arbeiten-bei-oepfelbaum/) | Recruitee vacancy catalog |
+| Vision-Inside | [Careers](https://jobs.vision-inside.ch/karriere) | Official vacancy listings and detailed job postings |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
