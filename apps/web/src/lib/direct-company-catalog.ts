@@ -3263,6 +3263,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "check_point_software",
+    name: "Check Point Software",
+    zurichGroup: "catalog",
+    careersUrl: "https://careers.checkpoint.com/",
+    logoSrc: "/company-logos/check_point_software.svg",
+    logoAlt: "Check Point Software initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

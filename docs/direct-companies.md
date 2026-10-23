@@ -349,6 +349,7 @@ vacancy-search API key.
 | Vision-Inside | [Careers](https://jobs.vision-inside.ch/karriere) | Official vacancy listings and detailed job postings |
 | Air Apps | [Careers](https://jobs.ashbyhq.com/airapps) | Ashby vacancy catalog |
 | Athebio | [Careers](https://athebio.jobs.personio.com/) | Personio vacancy catalog |
+| Check Point Software | [Careers](https://careers.checkpoint.com/) | SmartRecruiters vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

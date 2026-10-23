@@ -157,5 +157,6 @@
   {"id": "oepfelbaum_it_management", "name": "Oepfelbaum IT Management", "url": "https://oepfelbaum.com/arbeiten-bei-oepfelbaum/", "kind": "feeds", "options": {"provider": "recruitee", "feed_url": "https://oepfelbaum.recruitee.com/api/offers/"}},
   {"id": "vision_inside", "name": "Vision-Inside", "url": "https://jobs.vision-inside.ch/karriere", "kind": "pages", "options": {"listing": "https://careers.jobeagle.io/de/companies/vision-inside", "match": "/companies/vision-inside/[a-f0-9-]{36}"}},
   {"id": "air_apps", "name": "Air Apps", "url": "https://jobs.ashbyhq.com/airapps", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/airapps"}},
-  {"id": "athebio", "name": "Athebio", "url": "https://athebio.jobs.personio.com/", "kind": "feeds", "options": {"provider": "personio", "feed_url": "https://athebio.jobs.personio.com/xml?language=en"}}
+  {"id": "athebio", "name": "Athebio", "url": "https://athebio.jobs.personio.com/", "kind": "feeds", "options": {"provider": "personio", "feed_url": "https://athebio.jobs.personio.com/xml?language=en"}},
+  {"id": "check_point_software", "name": "Check Point Software", "url": "https://careers.checkpoint.com/", "kind": "feeds", "options": {"provider": "smartrecruiters", "feed_url": "https://api.smartrecruiters.com/v1/companies/CheckPointSoftwareTechnologies2/postings?limit=100"}}
 ]
