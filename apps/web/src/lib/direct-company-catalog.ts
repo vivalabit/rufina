@@ -3253,6 +3253,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "athebio",
+    name: "Athebio",
+    zurichGroup: "catalog",
+    careersUrl: "https://athebio.jobs.personio.com/",
+    logoSrc: "/company-logos/athebio.svg",
+    logoAlt: "Athebio initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
