@@ -3373,6 +3373,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "loki_robotics",
+    name: "Loki Robotics",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.ashbyhq.com/loki",
+    logoSrc: "/company-logos/loki_robotics.svg",
+    logoAlt: "Loki Robotics initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
