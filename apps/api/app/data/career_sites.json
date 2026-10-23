@@ -170,5 +170,6 @@
   {"id": "hewlett_packard_enterprise", "name": "Hewlett Packard Enterprise", "url": "https://careers.hpe.com/us/en/search-results", "kind": "enterprise", "options": {"platform": "phenom"}},
   {"id": "lgt", "name": "LGT", "url": "https://www.lgt.com/global-en/career/jobs", "kind": "extra", "options": {"provider": "lgt", "feed_url": "https://www.lgt.com/global-en/career/jobs/34662!jobSearch"}},
   {"id": "loki_robotics", "name": "Loki Robotics", "url": "https://jobs.ashbyhq.com/loki", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/loki"}},
-  {"id": "luxoft_dxc", "name": "Luxoft (DXC)", "url": "https://career.luxoft.com/jobs", "kind": "extra", "options": {"provider": "luxoft", "feed_url": "https://career.luxoft.com/jobs?country=Switzerland"}}
+  {"id": "luxoft_dxc", "name": "Luxoft (DXC)", "url": "https://career.luxoft.com/jobs", "kind": "extra", "options": {"provider": "luxoft", "feed_url": "https://career.luxoft.com/jobs?country=Switzerland"}},
+  {"id": "mongodb", "name": "MongoDB", "url": "https://www.mongodb.com/company/careers/teams", "kind": "feeds", "options": {"provider": "greenhouse", "feed_url": "https://boards-api.greenhouse.io/v1/boards/mongodb/jobs"}}
 ]

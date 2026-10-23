@@ -362,6 +362,7 @@ vacancy-search API key.
 | LGT | [Careers](https://www.lgt.com/global-en/career/jobs) | Lgt vacancy catalog |
 | Loki Robotics | [Careers](https://jobs.ashbyhq.com/loki) | Ashby vacancy catalog |
 | Luxoft (DXC) | [Careers](https://career.luxoft.com/jobs) | Luxoft vacancy catalog |
+| MongoDB | [Careers](https://www.mongodb.com/company/careers/teams) | Greenhouse vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

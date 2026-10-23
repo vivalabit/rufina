@@ -3393,6 +3393,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "mongodb",
+    name: "MongoDB",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.mongodb.com/company/careers/teams",
+    logoSrc: "/company-logos/mongodb.svg",
+    logoAlt: "MongoDB initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
