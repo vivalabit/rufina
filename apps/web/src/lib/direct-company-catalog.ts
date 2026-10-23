@@ -3423,6 +3423,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "rai_institute",
+    name: "Robotics and AI Institute",
+    zurichGroup: "watch",
+    careersUrl: "https://rai-inst.com/careers/",
+    logoSrc: "/company-logos/rai_institute.svg",
+    logoAlt: "Robotics and AI Institute initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

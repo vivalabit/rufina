@@ -365,6 +365,7 @@ vacancy-search API key.
 | MongoDB | [Careers](https://www.mongodb.com/company/careers/teams) | Greenhouse vacancy catalog |
 | NTT DATA | [Careers](https://careers.nttdata.com/de/de/search-results) | Phenom vacancy catalog |
 | rewoso | [Careers](https://rewoso.jobs.personio.com/) | Personio HTML vacancy catalog |
+| Robotics and AI Institute | [Careers](https://rai-inst.com/careers/) | Lever vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
