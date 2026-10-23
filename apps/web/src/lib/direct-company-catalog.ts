@@ -3343,6 +3343,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "health_info_net_ag_hin",
+    name: "Health Info Net AG (HIN)",
+    zurichGroup: "watch",
+    careersUrl: "https://www.hin.ch/de/ueber-hin/unternehmen/jobs.cfm",
+    logoSrc: "/company-logos/health_info_net_ag_hin.svg",
+    logoAlt: "Health Info Net AG (HIN) initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
