@@ -3323,6 +3323,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "givaudan",
+    name: "Givaudan",
+    zurichGroup: "catalog",
+    careersUrl: "https://careers.givaudan.com/global/en/search-results",
+    logoSrc: "/company-logos/givaudan.svg",
+    logoAlt: "Givaudan initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
