@@ -3293,6 +3293,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "felfel",
+    name: "FELFEL",
+    zurichGroup: "catalog",
+    careersUrl: "https://felfel.jobs.personio.com/",
+    logoSrc: "/company-logos/felfel.svg",
+    logoAlt: "FELFEL initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

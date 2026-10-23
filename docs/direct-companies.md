@@ -352,6 +352,7 @@ vacancy-search API key.
 | Check Point Software | [Careers](https://careers.checkpoint.com/) | SmartRecruiters vacancy catalog |
 | Cisco / Splunk | [Careers](https://careers.cisco.com/global/en/search-results) | Phenom vacancy catalog |
 | Domera Labs | [Careers](https://jobs.ashbyhq.com/domera-labs) | Ashby vacancy catalog |
+| FELFEL | [Careers](https://felfel.jobs.personio.com/) | Personio vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
