@@ -3403,6 +3403,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "ntt_data",
+    name: "NTT DATA",
+    zurichGroup: "watch",
+    careersUrl: "https://careers.nttdata.com/de/de/search-results",
+    logoSrc: "/company-logos/ntt_data.svg",
+    logoAlt: "NTT DATA initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
