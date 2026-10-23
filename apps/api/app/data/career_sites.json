@@ -161,5 +161,6 @@
   {"id": "check_point_software", "name": "Check Point Software", "url": "https://careers.checkpoint.com/", "kind": "feeds", "options": {"provider": "smartrecruiters", "feed_url": "https://api.smartrecruiters.com/v1/companies/CheckPointSoftwareTechnologies2/postings?limit=100"}},
   {"id": "cisco", "name": "Cisco / Splunk", "url": "https://careers.cisco.com/global/en/search-results", "kind": "enterprise", "options": {"platform": "phenom"}},
   {"id": "domera_labs", "name": "Domera Labs", "url": "https://jobs.ashbyhq.com/domera-labs", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/domera-labs"}},
-  {"id": "felfel", "name": "FELFEL", "url": "https://felfel.jobs.personio.com/", "kind": "feeds", "options": {"provider": "personio", "feed_url": "https://felfel.jobs.personio.com/xml?language=en"}}
+  {"id": "felfel", "name": "FELFEL", "url": "https://felfel.jobs.personio.com/", "kind": "feeds", "options": {"provider": "personio", "feed_url": "https://felfel.jobs.personio.com/xml?language=en"}},
+  {"id": "finma", "name": "FINMA", "url": "https://jobs.finma.ch/?lang=en", "kind": "swiss", "options": {"platform": "prospective_html"}}
 ]

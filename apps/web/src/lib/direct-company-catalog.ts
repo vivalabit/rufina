@@ -3303,6 +3303,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "finma",
+    name: "FINMA",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.finma.ch/?lang=en",
+    logoSrc: "/company-logos/finma.svg",
+    logoAlt: "FINMA initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
