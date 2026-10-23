@@ -3353,6 +3353,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "hewlett_packard_enterprise",
+    name: "Hewlett Packard Enterprise",
+    zurichGroup: "catalog",
+    careersUrl: "https://careers.hpe.com/us/en/search-results",
+    logoSrc: "/company-logos/hewlett_packard_enterprise.svg",
+    logoAlt: "Hewlett Packard Enterprise initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

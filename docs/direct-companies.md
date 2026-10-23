@@ -358,6 +358,7 @@ vacancy-search API key.
 | Givaudan | [Careers](https://careers.givaudan.com/global/en/search-results) | Phenom vacancy catalog |
 | GZO Spital Wetzikon | [Careers](https://www.gzo.ch/karriere/offene-stellen) | Publicjobs vacancy catalog |
 | Health Info Net AG (HIN) | [Careers](https://www.hin.ch/de/ueber-hin/unternehmen/jobs.cfm) | Official vacancy listings and detailed job postings |
+| Hewlett Packard Enterprise | [Careers](https://careers.hpe.com/us/en/search-results) | Phenom vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
