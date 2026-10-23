@@ -3383,6 +3383,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "luxoft_dxc",
+    name: "Luxoft (DXC)",
+    zurichGroup: "catalog",
+    careersUrl: "https://career.luxoft.com/jobs",
+    logoSrc: "/company-logos/luxoft_dxc.svg",
+    logoAlt: "Luxoft (DXC) initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
