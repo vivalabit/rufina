@@ -3333,6 +3333,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "gzo_spital_wetzikon",
+    name: "GZO Spital Wetzikon",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.gzo.ch/karriere/offene-stellen",
+    logoSrc: "/company-logos/gzo_spital_wetzikon.svg",
+    logoAlt: "GZO Spital Wetzikon initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

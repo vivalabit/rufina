@@ -356,6 +356,7 @@ vacancy-search API key.
 | FINMA | [Careers](https://jobs.finma.ch/?lang=en) | Prospective html vacancy catalog |
 | Generali Schweiz | [Careers](https://jobs.generali.ch/?lang=de) | Prospective html vacancy catalog |
 | Givaudan | [Careers](https://careers.givaudan.com/global/en/search-results) | Phenom vacancy catalog |
+| GZO Spital Wetzikon | [Careers](https://www.gzo.ch/karriere/offene-stellen) | Publicjobs vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
