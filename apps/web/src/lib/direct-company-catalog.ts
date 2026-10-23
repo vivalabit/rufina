@@ -3273,6 +3273,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "cisco",
+    name: "Cisco / Splunk",
+    zurichGroup: "catalog",
+    careersUrl: "https://careers.cisco.com/global/en/search-results",
+    logoSrc: "/company-logos/cisco.svg",
+    logoAlt: "Cisco / Splunk initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
