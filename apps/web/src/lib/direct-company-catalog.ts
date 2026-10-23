@@ -3283,6 +3283,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "domera_labs",
+    name: "Domera Labs",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.ashbyhq.com/domera-labs",
+    logoSrc: "/company-logos/domera_labs.svg",
+    logoAlt: "Domera Labs initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
