@@ -3363,6 +3363,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "lgt",
+    name: "LGT",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.lgt.com/global-en/career/jobs",
+    logoSrc: "/company-logos/lgt.svg",
+    logoAlt: "LGT initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
