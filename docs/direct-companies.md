@@ -354,6 +354,7 @@ vacancy-search API key.
 | Domera Labs | [Careers](https://jobs.ashbyhq.com/domera-labs) | Ashby vacancy catalog |
 | FELFEL | [Careers](https://felfel.jobs.personio.com/) | Personio vacancy catalog |
 | FINMA | [Careers](https://jobs.finma.ch/?lang=en) | Prospective html vacancy catalog |
+| Generali Schweiz | [Careers](https://jobs.generali.ch/?lang=de) | Prospective html vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

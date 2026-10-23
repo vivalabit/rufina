@@ -3313,6 +3313,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "generali_schweiz",
+    name: "Generali Schweiz",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.generali.ch/?lang=de",
+    logoSrc: "/company-logos/generali_schweiz.svg",
+    logoAlt: "Generali Schweiz initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

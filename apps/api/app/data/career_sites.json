@@ -162,5 +162,6 @@
   {"id": "cisco", "name": "Cisco / Splunk", "url": "https://careers.cisco.com/global/en/search-results", "kind": "enterprise", "options": {"platform": "phenom"}},
   {"id": "domera_labs", "name": "Domera Labs", "url": "https://jobs.ashbyhq.com/domera-labs", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/domera-labs"}},
   {"id": "felfel", "name": "FELFEL", "url": "https://felfel.jobs.personio.com/", "kind": "feeds", "options": {"provider": "personio", "feed_url": "https://felfel.jobs.personio.com/xml?language=en"}},
-  {"id": "finma", "name": "FINMA", "url": "https://jobs.finma.ch/?lang=en", "kind": "swiss", "options": {"platform": "prospective_html"}}
+  {"id": "finma", "name": "FINMA", "url": "https://jobs.finma.ch/?lang=en", "kind": "swiss", "options": {"platform": "prospective_html"}},
+  {"id": "generali_schweiz", "name": "Generali Schweiz", "url": "https://jobs.generali.ch/?lang=de", "kind": "swiss", "options": {"platform": "prospective_html"}}
 ]
