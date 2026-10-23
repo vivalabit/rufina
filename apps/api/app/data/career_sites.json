@@ -155,5 +155,6 @@
   {"id": "epam_systems", "name": "EPAM Systems", "url": "https://careers.epam.com/en/jobs", "kind": "extra", "options": {"provider": "epam"}},
   {"id": "increo", "name": "Increo", "url": "https://increo.swiss/karriere", "kind": "pages", "options": {"structured": true, "empty": "Im Moment ist keine interne Stelle ausgeschrieben"}},
   {"id": "oepfelbaum_it_management", "name": "Oepfelbaum IT Management", "url": "https://oepfelbaum.com/arbeiten-bei-oepfelbaum/", "kind": "feeds", "options": {"provider": "recruitee", "feed_url": "https://oepfelbaum.recruitee.com/api/offers/"}},
-  {"id": "vision_inside", "name": "Vision-Inside", "url": "https://jobs.vision-inside.ch/karriere", "kind": "pages", "options": {"listing": "https://careers.jobeagle.io/de/companies/vision-inside", "match": "/companies/vision-inside/[a-f0-9-]{36}"}}
+  {"id": "vision_inside", "name": "Vision-Inside", "url": "https://jobs.vision-inside.ch/karriere", "kind": "pages", "options": {"listing": "https://careers.jobeagle.io/de/companies/vision-inside", "match": "/companies/vision-inside/[a-f0-9-]{36}"}},
+  {"id": "air_apps", "name": "Air Apps", "url": "https://jobs.ashbyhq.com/airapps", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/airapps"}}
 ]

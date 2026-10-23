@@ -3243,6 +3243,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "air_apps",
+    name: "Air Apps",
+    zurichGroup: "watch",
+    careersUrl: "https://jobs.ashbyhq.com/airapps",
+    logoSrc: "/company-logos/air_apps.svg",
+    logoAlt: "Air Apps initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
