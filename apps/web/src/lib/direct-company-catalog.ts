@@ -3543,6 +3543,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "abacus_research",
+    name: "Abacus Research / Business Solutions",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.abacus.ch/",
+    logoSrc: "/company-logos/abacus_research.svg",
+    logoAlt: "Abacus Research / Business Solutions initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

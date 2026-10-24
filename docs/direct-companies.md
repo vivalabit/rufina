@@ -377,6 +377,7 @@ vacancy-search API key.
 | Thoughtworks | [Careers](https://www.thoughtworks.com/careers/jobs) | Thoughtworks vacancy catalog |
 | uniqFEED | [Careers](https://uniqfeed-ag.jobs.personio.com/) | Personio HTML vacancy catalog |
 | A. Baggenstos & Co. | [Careers](https://www.baggenstos.ch/jobs) | Official vacancy listings and detailed job postings |
+| Abacus Research / Business Solutions | [Careers](https://jobs.abacus.ch/) | Abacus vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
