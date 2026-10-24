@@ -382,6 +382,7 @@ vacancy-search API key.
 | additiv | [Careers](https://additiv.com/careers/) | Personio vacancy catalog |
 | Adfinis | [Careers](https://www.adfinis.com/en/career) | JOIN vacancy catalog |
 | Advellence Solutions AG | [Careers](https://advellence.com/karriere) | Official vacancy listings and detailed job postings |
+| Alphasys AG | [Careers](https://alphasys.ch/jobs) | Confirmed empty board. Monitors for structured JobPosting data |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

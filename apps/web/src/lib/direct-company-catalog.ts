@@ -3593,6 +3593,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "alphasys",
+    name: "Alphasys AG",
+    zurichGroup: "watch",
+    careersUrl: "https://alphasys.ch/jobs",
+    logoSrc: "/company-logos/alphasys.svg",
+    logoAlt: "Alphasys AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
