@@ -184,5 +184,6 @@
   {"id": "swica", "name": "SWICA", "url": "https://jobs.swica.ch/", "kind": "swiss", "options": {"platform": "prospective_html"}},
   {"id": "tethys_robotics", "name": "Tethys Robotics", "url": "https://join.com/companies/tethys-roboticsch", "kind": "swiss", "options": {"platform": "join", "code": "tethys-roboticsch"}},
   {"id": "thoughtworks", "name": "Thoughtworks", "url": "https://www.thoughtworks.com/careers/jobs", "kind": "extra", "options": {"provider": "thoughtworks"}},
-  {"id": "uniqfeed", "name": "uniqFEED", "url": "https://uniqfeed-ag.jobs.personio.com/", "kind": "feeds", "options": {"provider": "personio_html"}}
+  {"id": "uniqfeed", "name": "uniqFEED", "url": "https://uniqfeed-ag.jobs.personio.com/", "kind": "feeds", "options": {"provider": "personio_html"}},
+  {"id": "a_baggenstos_co", "name": "A. Baggenstos & Co.", "url": "https://www.baggenstos.ch/jobs", "kind": "pages", "options": {"match": "^/jobs/[^?#]|baggenstos.ch/jobs/[^?#]", "location": "Wallisellen"}}
 ]

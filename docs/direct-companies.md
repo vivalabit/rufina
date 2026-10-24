@@ -376,6 +376,7 @@ vacancy-search API key.
 | Tethys Robotics | [Careers](https://join.com/companies/tethys-roboticsch) | JOIN vacancy catalog |
 | Thoughtworks | [Careers](https://www.thoughtworks.com/careers/jobs) | Thoughtworks vacancy catalog |
 | uniqFEED | [Careers](https://uniqfeed-ag.jobs.personio.com/) | Personio HTML vacancy catalog |
+| A. Baggenstos & Co. | [Careers](https://www.baggenstos.ch/jobs) | Official vacancy listings and detailed job postings |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

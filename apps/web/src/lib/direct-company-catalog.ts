@@ -3533,6 +3533,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "a_baggenstos_co",
+    name: "A. Baggenstos & Co.",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.baggenstos.ch/jobs",
+    logoSrc: "/company-logos/a_baggenstos_co.svg",
+    logoAlt: "A. Baggenstos & Co. initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
