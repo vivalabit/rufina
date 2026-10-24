@@ -372,6 +372,7 @@ vacancy-search API key.
 | Snap / Specs | [Careers](https://careers.snap.com/jobs?location=Zurich) | Workday vacancy catalog |
 | Speechify | [Careers](https://job-boards.greenhouse.io/speechify) | Greenhouse vacancy catalog |
 | Sunflower Labs | [Careers](https://join.com/companies/sunflower-labs) | JOIN vacancy catalog |
+| SWICA | [Careers](https://jobs.swica.ch/) | Prospective html vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

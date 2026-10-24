@@ -3493,6 +3493,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "swica",
+    name: "SWICA",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.swica.ch/",
+    logoSrc: "/company-logos/swica.svg",
+    logoAlt: "SWICA initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
