@@ -380,6 +380,7 @@ vacancy-search API key.
 | Abacus Research / Business Solutions | [Careers](https://jobs.abacus.ch/) | Abacus vacancy catalog |
 | Acodis | [Careers](https://www.acodis.io/company/careers) | JOIN vacancy catalog |
 | additiv | [Careers](https://additiv.com/careers/) | Personio vacancy catalog |
+| Adfinis | [Careers](https://www.adfinis.com/en/career) | JOIN vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

@@ -3573,6 +3573,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "adfinis",
+    name: "Adfinis",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.adfinis.com/en/career",
+    logoSrc: "/company-logos/adfinis.svg",
+    logoAlt: "Adfinis initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
