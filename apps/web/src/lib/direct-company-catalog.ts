@@ -3463,6 +3463,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "snap_specs",
+    name: "Snap / Specs",
+    zurichGroup: "catalog",
+    careersUrl: "https://careers.snap.com/jobs?location=Zurich",
+    logoSrc: "/company-logos/snap_specs.svg",
+    logoAlt: "Snap / Specs initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
