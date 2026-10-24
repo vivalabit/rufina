@@ -3453,6 +3453,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "szu",
+    name: "Sihltal Zürich Uetliberg Bahn (SZU)",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.szu.ch/de/ueber-uns/jobs/offene-stellen/",
+    logoSrc: "/company-logos/szu.svg",
+    logoAlt: "Sihltal Zürich Uetliberg Bahn (SZU) initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

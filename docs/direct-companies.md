@@ -368,6 +368,7 @@ vacancy-search API key.
 | Robotics and AI Institute | [Careers](https://rai-inst.com/careers/) | Lever vacancy catalog |
 | SAEKI | [Careers](https://saeki.jobs.personio.com/) | Personio vacancy catalog |
 | Sensirion | [Careers](https://sensirion.com/career/locations/switzerland) | Prospective vacancy catalog |
+| Sihltal Zürich Uetliberg Bahn (SZU) | [Careers](https://www.szu.ch/de/ueber-uns/jobs/offene-stellen/) | Abacus vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
