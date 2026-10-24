@@ -3443,6 +3443,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "sensirion",
+    name: "Sensirion",
+    zurichGroup: "catalog",
+    careersUrl: "https://sensirion.com/career/locations/switzerland",
+    logoSrc: "/company-logos/sensirion.svg",
+    logoAlt: "Sensirion initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

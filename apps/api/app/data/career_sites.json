@@ -175,5 +175,6 @@
   {"id": "ntt_data", "name": "NTT DATA", "url": "https://careers.nttdata.com/de/de/search-results", "kind": "extra", "options": {"provider": "phenom"}},
   {"id": "rewoso", "name": "rewoso", "url": "https://rewoso.jobs.personio.com/", "kind": "feeds", "options": {"provider": "personio_html"}},
   {"id": "rai_institute", "name": "Robotics and AI Institute", "url": "https://rai-inst.com/careers/", "kind": "feeds", "options": {"provider": "lever", "feed_url": "https://api.lever.co/v0/postings/rai?mode=json"}},
-  {"id": "saeki", "name": "SAEKI", "url": "https://saeki.jobs.personio.com/", "kind": "feeds", "options": {"provider": "personio", "feed_url": "https://saeki.jobs.personio.com/xml?language=en"}}
+  {"id": "saeki", "name": "SAEKI", "url": "https://saeki.jobs.personio.com/", "kind": "feeds", "options": {"provider": "personio", "feed_url": "https://saeki.jobs.personio.com/xml?language=en"}},
+  {"id": "sensirion", "name": "Sensirion", "url": "https://sensirion.com/career/locations/switzerland", "kind": "swiss", "options": {"platform": "prospective", "code": "1000982"}}
 ]
