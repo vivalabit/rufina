@@ -3513,6 +3513,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "thoughtworks",
+    name: "Thoughtworks",
+    zurichGroup: "watch",
+    careersUrl: "https://www.thoughtworks.com/careers/jobs",
+    logoSrc: "/company-logos/thoughtworks.svg",
+    logoAlt: "Thoughtworks initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

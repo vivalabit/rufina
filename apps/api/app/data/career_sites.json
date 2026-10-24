@@ -182,5 +182,6 @@
   {"id": "speechify", "name": "Speechify", "url": "https://job-boards.greenhouse.io/speechify", "kind": "feeds", "options": {"provider": "greenhouse", "feed_url": "https://boards-api.greenhouse.io/v1/boards/speechify/jobs"}},
   {"id": "sunflower_labs", "name": "Sunflower Labs", "url": "https://join.com/companies/sunflower-labs", "kind": "swiss", "options": {"platform": "join", "code": "sunflower-labs"}},
   {"id": "swica", "name": "SWICA", "url": "https://jobs.swica.ch/", "kind": "swiss", "options": {"platform": "prospective_html"}},
-  {"id": "tethys_robotics", "name": "Tethys Robotics", "url": "https://join.com/companies/tethys-roboticsch", "kind": "swiss", "options": {"platform": "join", "code": "tethys-roboticsch"}}
+  {"id": "tethys_robotics", "name": "Tethys Robotics", "url": "https://join.com/companies/tethys-roboticsch", "kind": "swiss", "options": {"platform": "join", "code": "tethys-roboticsch"}},
+  {"id": "thoughtworks", "name": "Thoughtworks", "url": "https://www.thoughtworks.com/careers/jobs", "kind": "extra", "options": {"provider": "thoughtworks"}}
 ]
