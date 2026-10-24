@@ -379,6 +379,7 @@ vacancy-search API key.
 | A. Baggenstos & Co. | [Careers](https://www.baggenstos.ch/jobs) | Official vacancy listings and detailed job postings |
 | Abacus Research / Business Solutions | [Careers](https://jobs.abacus.ch/) | Abacus vacancy catalog |
 | Acodis | [Careers](https://www.acodis.io/company/careers) | JOIN vacancy catalog |
+| additiv | [Careers](https://additiv.com/careers/) | Personio vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

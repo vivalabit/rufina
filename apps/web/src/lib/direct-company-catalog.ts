@@ -3563,6 +3563,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "additiv",
+    name: "additiv",
+    zurichGroup: "watch",
+    careersUrl: "https://additiv.com/careers/",
+    logoSrc: "/company-logos/additiv.svg",
+    logoAlt: "additiv initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
