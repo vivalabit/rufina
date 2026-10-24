@@ -3523,6 +3523,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "uniqfeed",
+    name: "uniqFEED",
+    zurichGroup: "catalog",
+    careersUrl: "https://uniqfeed-ag.jobs.personio.com/",
+    logoSrc: "/company-logos/uniqfeed.svg",
+    logoAlt: "uniqFEED initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

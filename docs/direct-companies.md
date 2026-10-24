@@ -375,6 +375,7 @@ vacancy-search API key.
 | SWICA | [Careers](https://jobs.swica.ch/) | Prospective html vacancy catalog |
 | Tethys Robotics | [Careers](https://join.com/companies/tethys-roboticsch) | JOIN vacancy catalog |
 | Thoughtworks | [Careers](https://www.thoughtworks.com/careers/jobs) | Thoughtworks vacancy catalog |
+| uniqFEED | [Careers](https://uniqfeed-ag.jobs.personio.com/) | Personio HTML vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

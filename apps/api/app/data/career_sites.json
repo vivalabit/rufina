@@ -183,5 +183,6 @@
   {"id": "sunflower_labs", "name": "Sunflower Labs", "url": "https://join.com/companies/sunflower-labs", "kind": "swiss", "options": {"platform": "join", "code": "sunflower-labs"}},
   {"id": "swica", "name": "SWICA", "url": "https://jobs.swica.ch/", "kind": "swiss", "options": {"platform": "prospective_html"}},
   {"id": "tethys_robotics", "name": "Tethys Robotics", "url": "https://join.com/companies/tethys-roboticsch", "kind": "swiss", "options": {"platform": "join", "code": "tethys-roboticsch"}},
-  {"id": "thoughtworks", "name": "Thoughtworks", "url": "https://www.thoughtworks.com/careers/jobs", "kind": "extra", "options": {"provider": "thoughtworks"}}
+  {"id": "thoughtworks", "name": "Thoughtworks", "url": "https://www.thoughtworks.com/careers/jobs", "kind": "extra", "options": {"provider": "thoughtworks"}},
+  {"id": "uniqfeed", "name": "uniqFEED", "url": "https://uniqfeed-ag.jobs.personio.com/", "kind": "feeds", "options": {"provider": "personio_html"}}
 ]
