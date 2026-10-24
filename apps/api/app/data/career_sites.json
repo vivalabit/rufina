@@ -179,5 +179,6 @@
   {"id": "sensirion", "name": "Sensirion", "url": "https://sensirion.com/career/locations/switzerland", "kind": "swiss", "options": {"platform": "prospective", "code": "1000982"}},
   {"id": "szu", "name": "Sihltal Zürich Uetliberg Bahn (SZU)", "url": "https://www.szu.ch/de/ueber-uns/jobs/offene-stellen/", "kind": "swiss", "options": {"platform": "abacus", "portal_id": "b4a6fe72-211a-4634-b2ba-2c8f8348daca"}},
   {"id": "snap_specs", "name": "Snap / Specs", "url": "https://careers.snap.com/jobs?location=Zurich", "kind": "enterprise", "options": {"platform": "workday", "board": "https://wd1.myworkdaysite.com/recruiting/snapchat/snap"}},
-  {"id": "speechify", "name": "Speechify", "url": "https://job-boards.greenhouse.io/speechify", "kind": "feeds", "options": {"provider": "greenhouse", "feed_url": "https://boards-api.greenhouse.io/v1/boards/speechify/jobs"}}
+  {"id": "speechify", "name": "Speechify", "url": "https://job-boards.greenhouse.io/speechify", "kind": "feeds", "options": {"provider": "greenhouse", "feed_url": "https://boards-api.greenhouse.io/v1/boards/speechify/jobs"}},
+  {"id": "sunflower_labs", "name": "Sunflower Labs", "url": "https://join.com/companies/sunflower-labs", "kind": "swiss", "options": {"platform": "join", "code": "sunflower-labs"}}
 ]

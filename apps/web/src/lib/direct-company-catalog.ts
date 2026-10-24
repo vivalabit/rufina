@@ -3483,6 +3483,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "sunflower_labs",
+    name: "Sunflower Labs",
+    zurichGroup: "catalog",
+    careersUrl: "https://join.com/companies/sunflower-labs",
+    logoSrc: "/company-logos/sunflower_labs.svg",
+    logoAlt: "Sunflower Labs initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
