@@ -3583,6 +3583,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "advellence_solutions",
+    name: "Advellence Solutions AG",
+    zurichGroup: "catalog",
+    careersUrl: "https://advellence.com/karriere",
+    logoSrc: "/company-logos/advellence_solutions.svg",
+    logoAlt: "Advellence Solutions AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

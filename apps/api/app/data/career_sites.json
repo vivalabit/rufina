@@ -189,5 +189,6 @@
   {"id": "abacus_research", "name": "Abacus Research / Business Solutions", "url": "https://jobs.abacus.ch/", "kind": "swiss", "options": {"platform": "abacus", "board": "https://join.abacus.ch/job-overview/abacusjobs/de"}},
   {"id": "acodis", "name": "Acodis", "url": "https://www.acodis.io/company/careers", "kind": "swiss", "options": {"platform": "join", "code": "acodis"}},
   {"id": "additiv", "name": "additiv", "url": "https://additiv.com/careers/", "kind": "feeds", "options": {"provider": "personio", "feed_url": "https://additiv.jobs.personio.com/xml?language=en"}},
-  {"id": "adfinis", "name": "Adfinis", "url": "https://www.adfinis.com/en/career", "kind": "swiss", "options": {"platform": "join", "code": "adfinis"}}
+  {"id": "adfinis", "name": "Adfinis", "url": "https://www.adfinis.com/en/career", "kind": "swiss", "options": {"platform": "join", "code": "adfinis"}},
+  {"id": "advellence_solutions", "name": "Advellence Solutions AG", "url": "https://advellence.com/karriere", "kind": "pages", "options": {"match": "/jobs/[^?#]", "up": 2, "card_place": "[fs-list-field=\"ort\"]", "swiss_only": true}}
 ]
