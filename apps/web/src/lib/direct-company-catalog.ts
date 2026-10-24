@@ -3503,6 +3503,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "tethys_robotics",
+    name: "Tethys Robotics",
+    zurichGroup: "catalog",
+    careersUrl: "https://join.com/companies/tethys-roboticsch",
+    logoSrc: "/company-logos/tethys_robotics.svg",
+    logoAlt: "Tethys Robotics initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

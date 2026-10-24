@@ -373,6 +373,7 @@ vacancy-search API key.
 | Speechify | [Careers](https://job-boards.greenhouse.io/speechify) | Greenhouse vacancy catalog |
 | Sunflower Labs | [Careers](https://join.com/companies/sunflower-labs) | JOIN vacancy catalog |
 | SWICA | [Careers](https://jobs.swica.ch/) | Prospective html vacancy catalog |
+| Tethys Robotics | [Careers](https://join.com/companies/tethys-roboticsch) | JOIN vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
