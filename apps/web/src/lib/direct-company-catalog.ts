@@ -3553,6 +3553,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "acodis",
+    name: "Acodis",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.acodis.io/company/careers",
+    logoSrc: "/company-logos/acodis.svg",
+    logoAlt: "Acodis initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
