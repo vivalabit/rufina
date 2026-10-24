@@ -370,6 +370,7 @@ vacancy-search API key.
 | Sensirion | [Careers](https://sensirion.com/career/locations/switzerland) | Prospective vacancy catalog |
 | Sihltal Zürich Uetliberg Bahn (SZU) | [Careers](https://www.szu.ch/de/ueber-uns/jobs/offene-stellen/) | Abacus vacancy catalog |
 | Snap / Specs | [Careers](https://careers.snap.com/jobs?location=Zurich) | Workday vacancy catalog |
+| Speechify | [Careers](https://job-boards.greenhouse.io/speechify) | Greenhouse vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

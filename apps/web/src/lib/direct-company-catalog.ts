@@ -3473,6 +3473,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "speechify",
+    name: "Speechify",
+    zurichGroup: "watch",
+    careersUrl: "https://job-boards.greenhouse.io/speechify",
+    logoSrc: "/company-logos/speechify.svg",
+    logoAlt: "Speechify initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
