@@ -3433,6 +3433,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "saeki",
+    name: "SAEKI",
+    zurichGroup: "watch",
+    careersUrl: "https://saeki.jobs.personio.com/",
+    logoSrc: "/company-logos/saeki.svg",
+    logoAlt: "SAEKI initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

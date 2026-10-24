@@ -366,6 +366,7 @@ vacancy-search API key.
 | NTT DATA | [Careers](https://careers.nttdata.com/de/de/search-results) | Phenom vacancy catalog |
 | rewoso | [Careers](https://rewoso.jobs.personio.com/) | Personio HTML vacancy catalog |
 | Robotics and AI Institute | [Careers](https://rai-inst.com/careers/) | Lever vacancy catalog |
+| SAEKI | [Careers](https://saeki.jobs.personio.com/) | Personio vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
