@@ -15,6 +15,7 @@ from scrapling import Selector
 
 from app.models.parsers import LinkedInSearchRequest, ParsedJob, ParserSearchResponse
 from app.services.parsers.companies.base import DirectCompanyRequestError
+from app.services.parsers.scrapling_client import ScraplingClient
 
 MANOR_CAREERS_URL = "https://careers.manor.ch/de/offene-stellen/offene-stellen"
 MANOR_FEED_URL = "https://live.solique.ch/manor/de/jobs/"
@@ -89,7 +90,7 @@ class ManorJobsParser:
 
     def search(self, request: LinkedInSearchRequest) -> ParserSearchResponse:
         try:
-            with httpx.Client(
+            with ScraplingClient(
                 headers={**MANOR_HEADERS, "Referer": self.base_url},
                 timeout=self.timeout_seconds,
                 follow_redirects=True,
