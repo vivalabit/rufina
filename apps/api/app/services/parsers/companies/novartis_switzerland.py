@@ -15,6 +15,7 @@ from scrapling import Selector
 
 from app.models.parsers import LinkedInSearchRequest, ParsedJob, ParserSearchResponse
 from app.services.parsers.companies.base import DirectCompanyRequestError
+from app.services.parsers.scrapling_client import ScraplingClient
 
 NOVARTIS_SWITZERLAND_JOBS_URL = (
     "https://www.novartis.com/careers/career-search?search_api_fulltext="
@@ -73,10 +74,11 @@ class NovartisSwitzerlandJobsParser:
 
     def search(self, request: LinkedInSearchRequest) -> ParserSearchResponse:
         try:
-            with httpx.Client(
+            with ScraplingClient(
                 headers={**NOVARTIS_HEADERS, "Referer": self.base_url},
                 timeout=self.timeout_seconds,
                 follow_redirects=True,
+                scrapling_defaults=True,
                 transport=self.transport,
             ) as client:
                 records, pages_fetched, catalog_passes = self.collect_listing_records(client)
@@ -208,7 +210,8 @@ class NovartisSwitzerlandJobsParser:
             location=optional_text(detail.get("location")) or optional_text(record.get("location")),
             url=public_url,
             apply_url=optional_text(detail.get("apply_url")) or public_url,
-            posted_at=optional_text(detail.get("posted_at")) or optional_text(record.get("posted_at")),
+            posted_at=optional_text(detail.get("posted_at"))
+            or optional_text(record.get("posted_at")),
             employment_type=optional_text(record.get("employment_type")),
             seniority=extract_seniority(title),
             description=optional_multiline_text(detail.get("description")),
@@ -250,9 +253,7 @@ def parse_listing_html(
     expected_pages = max(1, math.ceil(total / PAGE_SIZE))
 
     active_title = optional_text(
-        page.css(
-            "nav[aria-label='pagination-heading'] li.active [title]::attr(title)"
-        ).get()
+        page.css("nav[aria-label='pagination-heading'] li.active [title]::attr(title)").get()
     )
     pagination_match = PAGINATION_PATTERN.search(active_title or "")
     if not pagination_match:
@@ -264,7 +265,9 @@ def parse_listing_html(
         )
 
     rows = page.css(".view-id-career_search table.views-table tbody tr")
-    expected_rows = PAGE_SIZE if expected_page < total_pages else total - PAGE_SIZE * (total_pages - 1)
+    expected_rows = (
+        PAGE_SIZE if expected_page < total_pages else total - PAGE_SIZE * (total_pages - 1)
+    )
     if len(rows) != expected_rows:
         raise NovartisSwitzerlandParseError("Novartis listing is missing vacancy rows")
 
@@ -276,7 +279,9 @@ def parse_listing_html(
         job_id = extract_job_id(detail_url)
         title = selector_text(row, ".views-field-field-job-title a")
         title_cell = selector_text(row, ".views-field-field-job-title")
-        employment_type = optional_text(title_cell.removeprefix(title).strip()) if title and title_cell else None
+        employment_type = (
+            optional_text(title_cell.removeprefix(title).strip()) if title and title_cell else None
+        )
         business = selector_text(row, ".views-field-field-job-business-unit")
         country = optional_text(row.css(".views-field-field-job-country::text").get())
         alternative = selector_text(row, ".views-field-field-job-country .alternative-locations")
@@ -346,9 +351,7 @@ def parse_detail_html(
         or identifier != expected_id
         or not valid_apply_url(apply_url, expected_id=expected_id)
     ):
-        raise NovartisSwitzerlandParseError(
-            "Novartis detail page is missing required vacancy data"
-        )
+        raise NovartisSwitzerlandParseError("Novartis detail page is missing required vacancy data")
 
     primary_country = selector_text(
         page, ".job_details_content_bottom .field_job_country div.element_items"
@@ -376,9 +379,7 @@ def parse_detail_html(
     if not description:
         raise NovartisSwitzerlandParseError("Novartis detail page is missing its description")
 
-    salary = selector_text(
-        page, ".job_details_content_bottom .field_pay_range div.element_items"
-    )
+    salary = selector_text(page, ".job_details_content_bottom .field_pay_range div.element_items")
     salary_data = parse_salary(salary)
     return {
         "title": title,
@@ -438,7 +439,9 @@ def parse_salary(value: Any) -> dict[str, Any]:
     match = SALARY_PATTERN.search(text or "")
     if not match:
         return {}
-    minimum, maximum = (float(number.replace(",", "").replace("'", "")) for number in match.groups())
+    minimum, maximum = (
+        float(number.replace(",", "").replace("'", "")) for number in match.groups()
+    )
     return {
         "salary": text,
         "salary_min": minimum,
@@ -461,7 +464,9 @@ def valid_apply_url(value: Any, *, expected_id: str) -> bool:
     if not text:
         return False
     parts = urlsplit(text)
-    return parts.hostname == "novartis.wd3.myworkdayjobs.com" and expected_id in parts.path.casefold()
+    return (
+        parts.hostname == "novartis.wd3.myworkdayjobs.com" and expected_id in parts.path.casefold()
+    )
 
 
 def deduplicate_novartis_jobs(jobs: Iterable[ParsedJob]) -> list[ParsedJob]:
