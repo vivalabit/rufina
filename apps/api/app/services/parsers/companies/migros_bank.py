@@ -11,6 +11,7 @@ from app.services.parsers.companies.galaxus import (
     deduplicate_galaxus_jobs,
     parse_listing_html,
 )
+from app.services.parsers.scrapling_client import ScraplingClient
 
 MIGROS_BANK_CAREERS_URL = (
     "https://jobs.migros.ch/de/unsere-unternehmen/migros-bank"
@@ -40,7 +41,7 @@ class MigrosBankJobsParser(GalaxusJobsParser):
 
     def search(self, request: LinkedInSearchRequest) -> ParserSearchResponse:
         try:
-            with httpx.Client(
+            with ScraplingClient(
                 headers=GALAXUS_HEADERS,
                 timeout=self.timeout_seconds,
                 follow_redirects=True,
