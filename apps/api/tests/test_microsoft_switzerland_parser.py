@@ -246,3 +246,45 @@ def test_microsoft_switzerland_jobs_render_as_direct_company_imports() -> None:
     assert stored["logo"] == "company"
     assert stored["department"] == "Microsoft Switzerland import"
     assert stored["id"] == "microsoft_switzerland-1000"
+
+
+def test_microsoft_uses_official_portal_on_limited_api(monkeypatch):
+    from types import SimpleNamespace
+
+    record = vacancy(101, "Software Engineer")
+
+    class Portal:
+        def __init__(self, **kwargs):
+            assert "position_details" in kwargs["capture_xhr"]
+
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *exc):
+            pass
+
+        def fetch(self, url, **kwargs):
+            assert "pid=" not in url
+            return SimpleNamespace(
+                status=200,
+                captured_xhr=[
+                    SimpleNamespace(
+                        status=200,
+                        url="https://apply.careers.microsoft.com/api/pcsx/search?start=0",
+                        json=lambda: listing_response([record], 1),
+                    ),
+                    SimpleNamespace(
+                        status=200,
+                        url="https://apply.careers.microsoft.com/api/pcsx/position_details?position_id=101",
+                        json=lambda: detail_response(record),
+                    ),
+                ],
+            )
+
+    monkeypatch.setattr("scrapling.fetchers.DynamicSession", Portal)
+    parser = MicrosoftSwitzerlandJobsParser(
+        transport=httpx.MockTransport(lambda req: httpx.Response(429))
+    )
+    result = parser.search(LinkedInSearchRequest())
+    assert len(result.jobs) == 1
+    assert "Build reliable cloud systems" in result.jobs[0].description

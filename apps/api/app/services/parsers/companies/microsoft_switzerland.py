@@ -13,6 +13,7 @@ import httpx
 
 from app.models.parsers import LinkedInSearchRequest, ParsedJob, ParserSearchResponse
 from app.services.parsers.companies.base import DirectCompanyRequestError
+from app.services.parsers.scrapling_client import ScraplingClient
 
 MICROSOFT_SWITZERLAND_JOBS_BASE_URL = (
     "https://apply.careers.microsoft.com/careers?start=0&"
@@ -68,14 +69,23 @@ class MicrosoftSwitzerlandJobsParser:
 
     def search(self, request: LinkedInSearchRequest) -> ParserSearchResponse:
         try:
-            with httpx.Client(
+            with ScraplingClient(
                 headers={**MICROSOFT_HEADERS, "Referer": self.base_url},
                 timeout=self.timeout_seconds,
                 follow_redirects=True,
                 transport=self.transport,
             ) as client:
-                records, pages_fetched, total = self.collect_listing_records(client)
-                self.enrich_records(client, records)
+                try:
+                    records, pages_fetched, total = self.collect_listing_records(client)
+                except httpx.HTTPStatusError as exc:
+                    if (
+                        exc.response.status_code != 429
+                        or self.api_url != MICROSOFT_SWITZERLAND_JOBS_API_URL
+                    ):
+                        raise
+                    records, pages_fetched, total = self.collect_portal()
+                else:
+                    self.enrich_records(client, records)
         except MicrosoftSwitzerlandParseError:
             raise
         except httpx.HTTPError as exc:
@@ -97,6 +107,70 @@ class MicrosoftSwitzerlandJobsParser:
                 f"{pages_fetched} API {page_label} ({total} listed)"
             ),
         )
+
+    def collect_portal(self) -> tuple[list[dict[str, Any]], int, int]:
+        """Read the official website's search responses in a Scrapling browser."""
+        from scrapling.fetchers import DynamicSession
+
+        board = httpx.URL(self.base_url).copy_remove_param("pid")
+        details = {}
+        records = {}
+        total = None
+        with DynamicSession(
+            capture_xhr=r"^https://apply\.careers\.microsoft\.com/api/pcsx/(?:search|position_details)\?",
+            headless=True,
+            google_search=False,
+            timeout=int(self.timeout_seconds * 1000),
+            disable_resources=True,
+            retries=1,
+        ) as browser:
+
+            def read(url: str):
+                page = browser.fetch(url, network_idle=True)
+                if page.status != 200:
+                    raise MicrosoftSwitzerlandParseError(f"Microsoft portal returned {page.status}")
+                result = None
+                for row in page.captured_xhr:
+                    if row.status != 200:
+                        continue
+                    if httpx.URL(row.url).path.endswith("/search"):
+                        result = parse_listing_payload(row.json())
+                    else:
+                        data = row.json()
+                        job_id = extract_job_id(parse_api_data(data, context="detail"))
+                        if job_id:
+                            details[job_id] = parse_detail_payload(data, expected_job_id=job_id)
+                return result
+
+            for number in range(1, self.max_pages + 1):
+                snapshot = read(str(board.copy_set_param("start", len(records))))
+                if snapshot is None:
+                    raise MicrosoftSwitzerlandParseError("Microsoft career search did not load")
+                count, rows = snapshot
+                if total is not None and count != total:
+                    raise MicrosoftSwitzerlandParseError("Microsoft catalog changed during search")
+                total = count
+                before = len(records)
+                for row in rows:
+                    records[extract_job_id(row)] = {
+                        **row,
+                        "listing_page": number,
+                        "total_available": total,
+                    }
+                if len(records) == total:
+                    break
+                if len(records) > total or len(records) == before:
+                    raise MicrosoftSwitzerlandParseError("Incomplete Microsoft portal catalog")
+            else:
+                raise MicrosoftSwitzerlandParseError("Microsoft portal page limit reached")
+            for job_id, record in records.items():
+                if job_id not in details:
+                    read(str(board.copy_set_param("pid", job_id)))
+                if job_id in details:
+                    record["detail"] = details[job_id]
+                else:
+                    record["detail_error"] = "Microsoft did not return the selected job details"
+        return list(records.values()), number, total
 
     def listing_params(self, *, offset: int) -> dict[str, str | int]:
         return {
