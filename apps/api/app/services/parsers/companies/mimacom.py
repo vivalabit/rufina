@@ -12,6 +12,7 @@ from scrapling import Selector
 
 from app.models.parsers import LinkedInSearchRequest, ParsedJob, ParserSearchResponse
 from app.services.parsers.companies.base import DirectCompanyRequestError
+from app.services.parsers.scrapling_client import ScraplingClient
 
 MIMACOM_JOBS_BASE_URL = "https://www.mimacom.com/jobs"
 MIMACOM_HEADERS = {
@@ -58,7 +59,7 @@ class MimacomJobsParser:
 
     def search(self, request: LinkedInSearchRequest) -> ParserSearchResponse:
         try:
-            with httpx.Client(
+            with ScraplingClient(
                 headers=MIMACOM_HEADERS,
                 timeout=self.timeout_seconds,
                 follow_redirects=True,
