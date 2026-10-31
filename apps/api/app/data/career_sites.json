@@ -194,5 +194,6 @@
   {"id": "alphasys", "name": "Alphasys AG", "url": "https://alphasys.ch/jobs", "kind": "pages", "options": {"structured": true, "empty": "keine Vakanz"}},
   {"id": "amnis", "name": "amnis", "url": "https://amnis-europe-ag.jobs.personio.com/", "kind": "feeds", "options": {"provider": "personio_html"}},
   {"id": "apm_consulting_schweiz", "name": "apm consulting (schweiz) ag", "url": "https://apmconsulting.ch/karriere-jetzt-bewerben-apm-consulting/", "kind": "swiss", "options": {"platform": "join", "code": "apmconsulting"}},
-  {"id": "arcplace", "name": "Arcplace", "url": "https://career.arcplace.ch/", "kind": "swiss", "options": {"platform": "softgarden"}}
+  {"id": "arcplace", "name": "Arcplace", "url": "https://career.arcplace.ch/", "kind": "swiss", "options": {"platform": "softgarden"}},
+  {"id": "ase", "name": "ASE", "url": "https://ase.ch/about-ase/jobs/", "kind": "swiss", "options": {"platform": "join", "code": "aseag"}}
 ]

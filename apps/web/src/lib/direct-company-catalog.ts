@@ -3633,6 +3633,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "ase",
+    name: "ASE",
+    zurichGroup: "watch",
+    careersUrl: "https://ase.ch/about-ase/jobs/",
+    logoSrc: "/company-logos/ase.svg",
+    logoAlt: "ASE initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
