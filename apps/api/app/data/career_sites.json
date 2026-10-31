@@ -192,5 +192,6 @@
   {"id": "adfinis", "name": "Adfinis", "url": "https://www.adfinis.com/en/career", "kind": "swiss", "options": {"platform": "join", "code": "adfinis"}},
   {"id": "advellence_solutions", "name": "Advellence Solutions AG", "url": "https://advellence.com/karriere", "kind": "pages", "options": {"match": "/jobs/[^?#]", "up": 2, "card_place": "[fs-list-field=\"ort\"]", "swiss_only": true}},
   {"id": "alphasys", "name": "Alphasys AG", "url": "https://alphasys.ch/jobs", "kind": "pages", "options": {"structured": true, "empty": "keine Vakanz"}},
-  {"id": "amnis", "name": "amnis", "url": "https://amnis-europe-ag.jobs.personio.com/", "kind": "feeds", "options": {"provider": "personio_html"}}
+  {"id": "amnis", "name": "amnis", "url": "https://amnis-europe-ag.jobs.personio.com/", "kind": "feeds", "options": {"provider": "personio_html"}},
+  {"id": "apm_consulting_schweiz", "name": "apm consulting (schweiz) ag", "url": "https://apmconsulting.ch/karriere-jetzt-bewerben-apm-consulting/", "kind": "swiss", "options": {"platform": "join", "code": "apmconsulting"}}
 ]

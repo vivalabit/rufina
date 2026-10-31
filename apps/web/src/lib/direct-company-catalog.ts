@@ -3613,6 +3613,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "apm_consulting_schweiz",
+    name: "apm consulting (schweiz) ag",
+    zurichGroup: "watch",
+    careersUrl: "https://apmconsulting.ch/karriere-jetzt-bewerben-apm-consulting/",
+    logoSrc: "/company-logos/apm_consulting_schweiz.svg",
+    logoAlt: "apm consulting (schweiz) ag initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
