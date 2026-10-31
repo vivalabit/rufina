@@ -3663,6 +3663,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "auterion",
+    name: "Auterion",
+    zurichGroup: "catalog",
+    careersUrl: "https://auterion.com/company/careers/",
+    logoSrc: "/company-logos/auterion.svg",
+    logoAlt: "Auterion initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
