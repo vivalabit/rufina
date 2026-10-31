@@ -385,6 +385,7 @@ vacancy-search API key.
 | Alphasys AG | [Careers](https://alphasys.ch/jobs) | Confirmed empty board. Monitors for structured JobPosting data |
 | amnis | [Careers](https://amnis-europe-ag.jobs.personio.com/) | Personio HTML vacancy catalog |
 | apm consulting (schweiz) ag | [Careers](https://apmconsulting.ch/karriere-jetzt-bewerben-apm-consulting/) | JOIN vacancy catalog |
+| Arcplace | [Careers](https://career.arcplace.ch/) | Softgarden vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

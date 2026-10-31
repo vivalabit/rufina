@@ -3623,6 +3623,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "arcplace",
+    name: "Arcplace",
+    zurichGroup: "catalog",
+    careersUrl: "https://career.arcplace.ch/",
+    logoSrc: "/company-logos/arcplace.svg",
+    logoAlt: "Arcplace initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
