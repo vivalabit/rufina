@@ -388,6 +388,7 @@ vacancy-search API key.
 | Arcplace | [Careers](https://career.arcplace.ch/) | Softgarden vacancy catalog |
 | ASE | [Careers](https://ase.ch/about-ase/jobs/) | JOIN vacancy catalog |
 | ATEGRA AG | [Careers](https://ategra.ch/jobs/) | Official vacancy listings and detailed job postings |
+| Audi Revolut F1 Team | [Careers](https://www.audif1.com/en/careers) | Personio vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

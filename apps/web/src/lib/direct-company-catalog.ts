@@ -3653,6 +3653,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "audi_revolut_f1_team",
+    name: "Audi Revolut F1 Team",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.audif1.com/en/careers",
+    logoSrc: "/company-logos/audi_revolut_f1_team.svg",
+    logoAlt: "Audi Revolut F1 Team initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
