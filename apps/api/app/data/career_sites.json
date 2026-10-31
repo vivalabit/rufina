@@ -191,5 +191,6 @@
   {"id": "additiv", "name": "additiv", "url": "https://additiv.com/careers/", "kind": "feeds", "options": {"provider": "personio", "feed_url": "https://additiv.jobs.personio.com/xml?language=en"}},
   {"id": "adfinis", "name": "Adfinis", "url": "https://www.adfinis.com/en/career", "kind": "swiss", "options": {"platform": "join", "code": "adfinis"}},
   {"id": "advellence_solutions", "name": "Advellence Solutions AG", "url": "https://advellence.com/karriere", "kind": "pages", "options": {"match": "/jobs/[^?#]", "up": 2, "card_place": "[fs-list-field=\"ort\"]", "swiss_only": true}},
-  {"id": "alphasys", "name": "Alphasys AG", "url": "https://alphasys.ch/jobs", "kind": "pages", "options": {"structured": true, "empty": "keine Vakanz"}}
+  {"id": "alphasys", "name": "Alphasys AG", "url": "https://alphasys.ch/jobs", "kind": "pages", "options": {"structured": true, "empty": "keine Vakanz"}},
+  {"id": "amnis", "name": "amnis", "url": "https://amnis-europe-ag.jobs.personio.com/", "kind": "feeds", "options": {"provider": "personio_html"}}
 ]

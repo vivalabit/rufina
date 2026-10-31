@@ -3603,6 +3603,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "amnis",
+    name: "amnis",
+    zurichGroup: "catalog",
+    careersUrl: "https://amnis-europe-ag.jobs.personio.com/",
+    logoSrc: "/company-logos/amnis.svg",
+    logoAlt: "amnis initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
