@@ -387,6 +387,7 @@ vacancy-search API key.
 | apm consulting (schweiz) ag | [Careers](https://apmconsulting.ch/karriere-jetzt-bewerben-apm-consulting/) | JOIN vacancy catalog |
 | Arcplace | [Careers](https://career.arcplace.ch/) | Softgarden vacancy catalog |
 | ASE | [Careers](https://ase.ch/about-ase/jobs/) | JOIN vacancy catalog |
+| ATEGRA AG | [Careers](https://ategra.ch/jobs/) | Official vacancy listings and detailed job postings |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

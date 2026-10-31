@@ -3643,6 +3643,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "ategra",
+    name: "ATEGRA AG",
+    zurichGroup: "catalog",
+    careersUrl: "https://ategra.ch/jobs/",
+    logoSrc: "/company-logos/ategra.svg",
+    logoAlt: "ATEGRA AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
