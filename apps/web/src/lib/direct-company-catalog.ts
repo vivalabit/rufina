@@ -3793,6 +3793,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "camptocamp",
+    name: "Camptocamp",
+    zurichGroup: "catalog",
+    careersUrl: "https://camptocamp.com/en/company/career#openpositions",
+    logoSrc: "/company-logos/camptocamp.svg",
+    logoAlt: "Camptocamp initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
