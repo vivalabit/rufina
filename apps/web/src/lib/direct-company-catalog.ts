@@ -3753,6 +3753,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "bmw_schweiz",
+    name: "BMW Schweiz",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.bmwgroup.jobs/ch/de/jobs.html",
+    logoSrc: "/company-logos/bmw_schweiz.svg",
+    logoAlt: "BMW Schweiz initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

@@ -206,5 +206,6 @@
   {"id": "barry_callebaut", "name": "Barry Callebaut", "url": "https://jobs.barry-callebaut.com/", "kind": "enterprise", "options": {"platform": "successfactors", "country": "CH"}},
   {"id": "bbv_software_services", "name": "bbv Software Services", "url": "https://bbv.ch/career/jobs/", "kind": "pages", "options": {"match": "/job/\\d+/", "exclude": "talentpool", "empty": "Talentpool Bewerbung"}},
   {"id": "bechtle_schweiz", "name": "Bechtle Schweiz", "url": "https://jobs.bechtle.com/search/", "kind": "enterprise", "options": {"platform": "successfactors", "locales": ["de_DE", "fr_FR", "en_US", "it_IT"]}},
-  {"id": "blackrock", "name": "BlackRock", "url": "https://careers.blackrock.com/en/search-jobs", "kind": "pages", "options": {"listing": "https://careers.blackrock.com/en/search-jobs/Zurich", "pages": "talentbrew", "match": "^/en/job/", "location_selector": ".additional-locations .text-clip", "location": "Zurich", "swiss_only": true}}
+  {"id": "blackrock", "name": "BlackRock", "url": "https://careers.blackrock.com/en/search-jobs", "kind": "pages", "options": {"listing": "https://careers.blackrock.com/en/search-jobs/Zurich", "pages": "talentbrew", "match": "^/en/job/", "location_selector": ".additional-locations .text-clip", "location": "Zurich", "swiss_only": true}},
+  {"id": "bmw_schweiz", "name": "BMW Schweiz", "url": "https://www.bmwgroup.jobs/ch/de/jobs.html", "kind": "extra", "options": {"provider": "bmw"}}
 ]
