@@ -3673,6 +3673,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "autoneum",
+    name: "Autoneum",
+    zurichGroup: "catalog",
+    careersUrl: "https://careers.autoneum.com/",
+    logoSrc: "/company-logos/autoneum.svg",
+    logoAlt: "Autoneum initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
