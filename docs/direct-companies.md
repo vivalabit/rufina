@@ -391,6 +391,7 @@ vacancy-search API key.
 | Audi Revolut F1 Team | [Careers](https://www.audif1.com/en/careers) | Personio vacancy catalog |
 | Auterion | [Careers](https://auterion.com/company/careers/) | Greenhouse vacancy catalog |
 | Autoneum | [Careers](https://careers.autoneum.com/) | SuccessFactors vacancy catalog |
+| b-rayZ AG | [Careers](https://b-rayz.com/careers/) | Employer XML sitemap and vacancy pages |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

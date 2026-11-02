@@ -3683,6 +3683,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "b_rayz",
+    name: "b-rayZ AG",
+    zurichGroup: "catalog",
+    careersUrl: "https://b-rayz.com/careers/",
+    logoSrc: "/company-logos/b_rayz.svg",
+    logoAlt: "b-rayZ AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
