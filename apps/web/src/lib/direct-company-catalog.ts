@@ -3693,6 +3693,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "b_telligent",
+    name: "b.telligent",
+    zurichGroup: "watch",
+    careersUrl: "https://www.btelligent.com/karriere/stellenangebote",
+    logoSrc: "/company-logos/b_telligent.svg",
+    logoAlt: "b.telligent initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

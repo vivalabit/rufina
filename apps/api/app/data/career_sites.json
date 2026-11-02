@@ -200,5 +200,6 @@
   {"id": "audi_revolut_f1_team", "name": "Audi Revolut F1 Team", "url": "https://www.audif1.com/en/careers", "kind": "feeds", "options": {"provider": "personio", "feed_url": "https://audif1.jobs.personio.de/xml?language=en"}},
   {"id": "auterion", "name": "Auterion", "url": "https://auterion.com/company/careers/", "kind": "feeds", "options": {"provider": "greenhouse", "feed_url": "https://boards-api.greenhouse.io/v1/boards/auterion/jobs"}},
   {"id": "autoneum", "name": "Autoneum", "url": "https://careers.autoneum.com/", "kind": "enterprise", "options": {"platform": "successfactors", "locales": ["en_US", "de_DE"]}},
-  {"id": "b_rayz", "name": "b-rayZ AG", "url": "https://b-rayz.com/careers/", "kind": "pages", "options": {"match": "^/job/[^/?]+", "listing": "https://b-rayz.com/job-sitemap.xml", "sitemap": true, "location": "Zürich"}}
+  {"id": "b_rayz", "name": "b-rayZ AG", "url": "https://b-rayz.com/careers/", "kind": "pages", "options": {"match": "^/job/[^/?]+", "listing": "https://b-rayz.com/job-sitemap.xml", "sitemap": true, "location": "Zürich"}},
+  {"id": "b_telligent", "name": "b.telligent", "url": "https://www.btelligent.com/karriere/stellenangebote", "kind": "pages", "options": {"match": "^/jobs/[^?#]", "swiss_only": true}}
 ]
