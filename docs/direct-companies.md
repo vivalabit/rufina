@@ -406,6 +406,7 @@ vacancy-search API key.
 | Cembra Money Bank | [Careers](https://careers.cembra.ch/) | Softgarden vacancy catalog |
 | Chili Digital AG | [Careers](https://www.chili.ch/about-us/jobs) | Official vacancy listings and detailed job postings |
 | CISTEC AG | [Careers](https://www.cistec.com/jobs/) | Abacus vacancy catalog |
+| Clienia Schlössli AG | [Careers](https://www.clienia.ch/de/jobs-karriere/jobs/) | Official vacancy listings and detailed job postings |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

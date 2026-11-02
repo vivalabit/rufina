@@ -3833,6 +3833,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "clienia_schloessli",
+    name: "Clienia Schlössli AG",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.clienia.ch/de/jobs-karriere/jobs/",
+    logoSrc: "/company-logos/clienia_schloessli.svg",
+    logoAlt: "Clienia Schlössli AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

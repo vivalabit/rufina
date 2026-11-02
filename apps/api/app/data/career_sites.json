@@ -214,5 +214,6 @@
   {"id": "camptocamp", "name": "Camptocamp", "url": "https://camptocamp.com/en/company/career#openpositions", "kind": "pages", "options": {"match": "/en/open-positions/", "location_after": " - ", "swiss_only": true}},
   {"id": "cembra_money_bank", "name": "Cembra Money Bank", "url": "https://careers.cembra.ch/", "kind": "swiss", "options": {"platform": "softgarden"}},
   {"id": "chili_digital", "name": "Chili Digital AG", "url": "https://www.chili.ch/about-us/jobs", "kind": "pages", "options": {"match": "/about-us/jobs/[0-9]", "location": "Zürich"}},
-  {"id": "cistec", "name": "CISTEC AG", "url": "https://www.cistec.com/jobs/", "kind": "swiss", "options": {"platform": "abacus", "code": "cistec"}}
+  {"id": "cistec", "name": "CISTEC AG", "url": "https://www.cistec.com/jobs/", "kind": "swiss", "options": {"platform": "abacus", "code": "cistec"}},
+  {"id": "clienia_schloessli", "name": "Clienia Schlössli AG", "url": "https://www.clienia.ch/de/jobs-karriere/jobs/", "kind": "pages", "options": {"match": "/de/jobs-karriere/jobs/[^#?]", "location_selector": "span.jet-listing-dynamic-terms__link"}}
 ]
