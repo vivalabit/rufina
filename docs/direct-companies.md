@@ -401,6 +401,7 @@ vacancy-search API key.
 | BMW Schweiz | [Careers](https://www.bmwgroup.jobs/ch/de/jobs.html) | Bmw vacancy catalog |
 | braintec | [Careers](https://braintec.com/en/jobs) | Official vacancy listings and detailed job postings |
 | Bring! Labs | [Careers](https://www.bringlabs.com/karriere) | Personio vacancy catalog |
+| Burckhardt Compression | [Careers](https://careers.burckhardtcompression.com/) | SuccessFactors vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

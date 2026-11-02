@@ -3783,6 +3783,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "burckhardt_compression",
+    name: "Burckhardt Compression",
+    zurichGroup: "catalog",
+    careersUrl: "https://careers.burckhardtcompression.com/",
+    logoSrc: "/company-logos/burckhardt_compression.svg",
+    logoAlt: "Burckhardt Compression initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

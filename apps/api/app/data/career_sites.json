@@ -209,5 +209,6 @@
   {"id": "blackrock", "name": "BlackRock", "url": "https://careers.blackrock.com/en/search-jobs", "kind": "pages", "options": {"listing": "https://careers.blackrock.com/en/search-jobs/Zurich", "pages": "talentbrew", "match": "^/en/job/", "location_selector": ".additional-locations .text-clip", "location": "Zurich", "swiss_only": true}},
   {"id": "bmw_schweiz", "name": "BMW Schweiz", "url": "https://www.bmwgroup.jobs/ch/de/jobs.html", "kind": "extra", "options": {"provider": "bmw"}},
   {"id": "braintec", "name": "braintec", "url": "https://braintec.com/en/jobs", "kind": "pages", "options": {"match": "/en/jobs/detail/", "exclude": "standortaufbau|senior-consultant-business-developer"}},
-  {"id": "bring_labs", "name": "Bring! Labs", "url": "https://www.bringlabs.com/karriere", "kind": "feeds", "options": {"provider": "personio", "feed_url": "https://bring-labs.jobs.personio.de/xml?language=de"}}
+  {"id": "bring_labs", "name": "Bring! Labs", "url": "https://www.bringlabs.com/karriere", "kind": "feeds", "options": {"provider": "personio", "feed_url": "https://bring-labs.jobs.personio.de/xml?language=de"}},
+  {"id": "burckhardt_compression", "name": "Burckhardt Compression", "url": "https://careers.burckhardtcompression.com/", "kind": "enterprise", "options": {"platform": "successfactors", "country": "CH"}}
 ]
