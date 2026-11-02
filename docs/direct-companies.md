@@ -400,6 +400,7 @@ vacancy-search API key.
 | BlackRock | [Careers](https://careers.blackrock.com/en/search-jobs) | Official vacancy listings and detailed job postings |
 | BMW Schweiz | [Careers](https://www.bmwgroup.jobs/ch/de/jobs.html) | Bmw vacancy catalog |
 | braintec | [Careers](https://braintec.com/en/jobs) | Official vacancy listings and detailed job postings |
+| Bring! Labs | [Careers](https://www.bringlabs.com/karriere) | Personio vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

@@ -3773,6 +3773,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "bring_labs",
+    name: "Bring! Labs",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.bringlabs.com/karriere",
+    logoSrc: "/company-logos/bring_labs.svg",
+    logoAlt: "Bring! Labs initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
