@@ -397,6 +397,7 @@ vacancy-search API key.
 | Barry Callebaut | [Careers](https://jobs.barry-callebaut.com/) | SuccessFactors vacancy catalog |
 | bbv Software Services | [Careers](https://bbv.ch/career/jobs/) | Official vacancy listings and detailed job postings |
 | Bechtle Schweiz | [Careers](https://jobs.bechtle.com/search/) | SuccessFactors vacancy catalog |
+| BlackRock | [Careers](https://careers.blackrock.com/en/search-jobs) | Official vacancy listings and detailed job postings |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

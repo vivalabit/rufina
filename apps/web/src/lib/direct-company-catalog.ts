@@ -3743,6 +3743,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "blackrock",
+    name: "BlackRock",
+    zurichGroup: "catalog",
+    careersUrl: "https://careers.blackrock.com/en/search-jobs",
+    logoSrc: "/company-logos/blackrock.svg",
+    logoAlt: "BlackRock initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
