@@ -3813,6 +3813,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "chili_digital",
+    name: "Chili Digital AG",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.chili.ch/about-us/jobs",
+    logoSrc: "/company-logos/chili_digital.svg",
+    logoAlt: "Chili Digital AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

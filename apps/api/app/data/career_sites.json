@@ -212,5 +212,6 @@
   {"id": "bring_labs", "name": "Bring! Labs", "url": "https://www.bringlabs.com/karriere", "kind": "feeds", "options": {"provider": "personio", "feed_url": "https://bring-labs.jobs.personio.de/xml?language=de"}},
   {"id": "burckhardt_compression", "name": "Burckhardt Compression", "url": "https://careers.burckhardtcompression.com/", "kind": "enterprise", "options": {"platform": "successfactors", "country": "CH"}},
   {"id": "camptocamp", "name": "Camptocamp", "url": "https://camptocamp.com/en/company/career#openpositions", "kind": "pages", "options": {"match": "/en/open-positions/", "location_after": " - ", "swiss_only": true}},
-  {"id": "cembra_money_bank", "name": "Cembra Money Bank", "url": "https://careers.cembra.ch/", "kind": "swiss", "options": {"platform": "softgarden"}}
+  {"id": "cembra_money_bank", "name": "Cembra Money Bank", "url": "https://careers.cembra.ch/", "kind": "swiss", "options": {"platform": "softgarden"}},
+  {"id": "chili_digital", "name": "Chili Digital AG", "url": "https://www.chili.ch/about-us/jobs", "kind": "pages", "options": {"match": "/about-us/jobs/[0-9]", "location": "Zürich"}}
 ]
