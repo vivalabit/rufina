@@ -399,6 +399,7 @@ vacancy-search API key.
 | Bechtle Schweiz | [Careers](https://jobs.bechtle.com/search/) | SuccessFactors vacancy catalog |
 | BlackRock | [Careers](https://careers.blackrock.com/en/search-jobs) | Official vacancy listings and detailed job postings |
 | BMW Schweiz | [Careers](https://www.bmwgroup.jobs/ch/de/jobs.html) | Bmw vacancy catalog |
+| braintec | [Careers](https://braintec.com/en/jobs) | Official vacancy listings and detailed job postings |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

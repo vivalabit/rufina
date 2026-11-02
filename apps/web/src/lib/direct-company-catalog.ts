@@ -3763,6 +3763,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "braintec",
+    name: "braintec",
+    zurichGroup: "catalog",
+    careersUrl: "https://braintec.com/en/jobs",
+    logoSrc: "/company-logos/braintec.svg",
+    logoAlt: "braintec initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
