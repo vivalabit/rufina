@@ -3703,6 +3703,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "bank_zweiplus",
+    name: "bank zweiplus",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.bankzweiplus.ch/de/ueber-uns/karriere/stellenangebote/overview.html",
+    logoSrc: "/company-logos/bank_zweiplus.svg",
+    logoAlt: "bank zweiplus initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

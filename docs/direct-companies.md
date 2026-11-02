@@ -393,6 +393,7 @@ vacancy-search API key.
 | Autoneum | [Careers](https://careers.autoneum.com/) | SuccessFactors vacancy catalog |
 | b-rayZ AG | [Careers](https://b-rayz.com/careers/) | Employer XML sitemap and vacancy pages |
 | b.telligent | [Careers](https://www.btelligent.com/karriere/stellenangebote) | Official vacancy listings and detailed job postings |
+| bank zweiplus | [Careers](https://www.bankzweiplus.ch/de/ueber-uns/karriere/stellenangebote/overview.html) | Embedded vacancy cards with individual text links |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
