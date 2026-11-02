@@ -3823,6 +3823,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "cistec",
+    name: "CISTEC AG",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.cistec.com/jobs/",
+    logoSrc: "/company-logos/cistec.svg",
+    logoAlt: "CISTEC AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

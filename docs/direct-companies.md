@@ -405,6 +405,7 @@ vacancy-search API key.
 | Camptocamp | [Careers](https://camptocamp.com/en/company/career#openpositions) | Official vacancy listings and detailed job postings |
 | Cembra Money Bank | [Careers](https://careers.cembra.ch/) | Softgarden vacancy catalog |
 | Chili Digital AG | [Careers](https://www.chili.ch/about-us/jobs) | Official vacancy listings and detailed job postings |
+| CISTEC AG | [Careers](https://www.cistec.com/jobs/) | Abacus vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
