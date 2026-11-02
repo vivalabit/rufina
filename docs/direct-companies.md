@@ -395,6 +395,7 @@ vacancy-search API key.
 | b.telligent | [Careers](https://www.btelligent.com/karriere/stellenangebote) | Official vacancy listings and detailed job postings |
 | bank zweiplus | [Careers](https://www.bankzweiplus.ch/de/ueber-uns/karriere/stellenangebote/overview.html) | Embedded vacancy cards with individual text links |
 | Barry Callebaut | [Careers](https://jobs.barry-callebaut.com/) | SuccessFactors vacancy catalog |
+| bbv Software Services | [Careers](https://bbv.ch/career/jobs/) | Official vacancy listings and detailed job postings |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

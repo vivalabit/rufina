@@ -3723,6 +3723,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "bbv_software_services",
+    name: "bbv Software Services",
+    zurichGroup: "watch",
+    careersUrl: "https://bbv.ch/career/jobs/",
+    logoSrc: "/company-logos/bbv_software_services.svg",
+    logoAlt: "bbv Software Services initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
