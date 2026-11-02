@@ -407,6 +407,7 @@ vacancy-search API key.
 | Chili Digital AG | [Careers](https://www.chili.ch/about-us/jobs) | Official vacancy listings and detailed job postings |
 | CISTEC AG | [Careers](https://www.cistec.com/jobs/) | Abacus vacancy catalog |
 | Clienia Schlössli AG | [Careers](https://www.clienia.ch/de/jobs-karriere/jobs/) | Official vacancy listings and detailed job postings |
+| cloudscale.ch AG | [Careers](https://www.cloudscale.ch/de/jobs) | Embedded vacancy cards with individual text links |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

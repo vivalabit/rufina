@@ -215,5 +215,6 @@
   {"id": "cembra_money_bank", "name": "Cembra Money Bank", "url": "https://careers.cembra.ch/", "kind": "swiss", "options": {"platform": "softgarden"}},
   {"id": "chili_digital", "name": "Chili Digital AG", "url": "https://www.chili.ch/about-us/jobs", "kind": "pages", "options": {"match": "/about-us/jobs/[0-9]", "location": "Zürich"}},
   {"id": "cistec", "name": "CISTEC AG", "url": "https://www.cistec.com/jobs/", "kind": "swiss", "options": {"platform": "abacus", "code": "cistec"}},
-  {"id": "clienia_schloessli", "name": "Clienia Schlössli AG", "url": "https://www.clienia.ch/de/jobs-karriere/jobs/", "kind": "pages", "options": {"match": "/de/jobs-karriere/jobs/[^#?]", "location_selector": "span.jet-listing-dynamic-terms__link"}}
+  {"id": "clienia_schloessli", "name": "Clienia Schlössli AG", "url": "https://www.clienia.ch/de/jobs-karriere/jobs/", "kind": "pages", "options": {"match": "/de/jobs-karriere/jobs/[^#?]", "location_selector": "span.jet-listing-dynamic-terms__link"}},
+  {"id": "cloudscale_ch", "name": "cloudscale.ch AG", "url": "https://www.cloudscale.ch/de/jobs", "kind": "pages", "options": {"cards": "div[class*=\"grid_row__\"]", "title": "h3", "label": "\\d ?%", "location": "Switzerland"}}
 ]

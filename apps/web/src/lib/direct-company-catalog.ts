@@ -3843,6 +3843,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "cloudscale_ch",
+    name: "cloudscale.ch AG",
+    zurichGroup: "watch",
+    careersUrl: "https://www.cloudscale.ch/de/jobs",
+    logoSrc: "/company-logos/cloudscale_ch.svg",
+    logoAlt: "cloudscale.ch AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
