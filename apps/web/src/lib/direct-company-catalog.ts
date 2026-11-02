@@ -3733,6 +3733,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "bechtle_schweiz",
+    name: "Bechtle Schweiz",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.bechtle.com/search/",
+    logoSrc: "/company-logos/bechtle_schweiz.svg",
+    logoAlt: "Bechtle Schweiz initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

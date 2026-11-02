@@ -204,5 +204,6 @@
   {"id": "b_telligent", "name": "b.telligent", "url": "https://www.btelligent.com/karriere/stellenangebote", "kind": "pages", "options": {"match": "^/jobs/[^?#]", "swiss_only": true}},
   {"id": "bank_zweiplus", "name": "bank zweiplus", "url": "https://www.bankzweiplus.ch/de/ueber-uns/karriere/stellenangebote/overview.html", "kind": "pages", "options": {"cards": ".cmp-text:has(h2)", "title": "h2", "label": "\\d ?%", "location": "Zürich"}},
   {"id": "barry_callebaut", "name": "Barry Callebaut", "url": "https://jobs.barry-callebaut.com/", "kind": "enterprise", "options": {"platform": "successfactors", "country": "CH"}},
-  {"id": "bbv_software_services", "name": "bbv Software Services", "url": "https://bbv.ch/career/jobs/", "kind": "pages", "options": {"match": "/job/\\d+/", "exclude": "talentpool", "empty": "Talentpool Bewerbung"}}
+  {"id": "bbv_software_services", "name": "bbv Software Services", "url": "https://bbv.ch/career/jobs/", "kind": "pages", "options": {"match": "/job/\\d+/", "exclude": "talentpool", "empty": "Talentpool Bewerbung"}},
+  {"id": "bechtle_schweiz", "name": "Bechtle Schweiz", "url": "https://jobs.bechtle.com/search/", "kind": "enterprise", "options": {"platform": "successfactors", "locales": ["de_DE", "fr_FR", "en_US", "it_IT"]}}
 ]
