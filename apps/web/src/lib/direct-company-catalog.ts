@@ -3803,6 +3803,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "cembra_money_bank",
+    name: "Cembra Money Bank",
+    zurichGroup: "catalog",
+    careersUrl: "https://careers.cembra.ch/",
+    logoSrc: "/company-logos/cembra_money_bank.svg",
+    logoAlt: "Cembra Money Bank initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

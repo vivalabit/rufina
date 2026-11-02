@@ -403,6 +403,7 @@ vacancy-search API key.
 | Bring! Labs | [Careers](https://www.bringlabs.com/karriere) | Personio vacancy catalog |
 | Burckhardt Compression | [Careers](https://careers.burckhardtcompression.com/) | SuccessFactors vacancy catalog |
 | Camptocamp | [Careers](https://camptocamp.com/en/company/career#openpositions) | Official vacancy listings and detailed job postings |
+| Cembra Money Bank | [Careers](https://careers.cembra.ch/) | Softgarden vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
