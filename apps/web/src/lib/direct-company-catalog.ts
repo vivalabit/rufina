@@ -3713,6 +3713,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "barry_callebaut",
+    name: "Barry Callebaut",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.barry-callebaut.com/",
+    logoSrc: "/company-logos/barry_callebaut.svg",
+    logoAlt: "Barry Callebaut initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
