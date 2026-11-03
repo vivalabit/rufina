@@ -365,3 +365,18 @@ def test_rdm_reads_complete_public_catalog_without_browser() -> None:
     assert result.jobs[0].title == "Swiss Role"
     assert result.jobs[0].raw["detail_error"]
     assert len(requests) == 4
+
+
+def test_rdm_switches_to_verified_swiss_filter_when_global_cards_are_paginated():
+    import httpx
+
+    def handler(request):
+        if request.url.query:
+            assert str(request.url) == RDM_SWITZERLAND_JOBS_URL
+            return httpx.Response(200, text=listing_html([], filtered_total=0, global_total=16))
+        return httpx.Response(
+            200, text=listing_html(official_cards(), filtered_total=16, global_total=16)
+        )
+
+    parser = RdmSwitzerlandJobsParser(transport=httpx.MockTransport(handler))
+    assert parser.search(LinkedInSearchRequest()).jobs == []
