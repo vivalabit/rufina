@@ -11,6 +11,7 @@ import httpx
 
 from app.models.parsers import LinkedInSearchRequest, ParsedJob, ParserSearchResponse
 from app.services.parsers.companies.base import DirectCompanyRequestError
+from app.services.parsers.scrapling_client import ScraplingClient
 
 ORACLE_SWITZERLAND_JOBS_BASE_URL = (
     "https://careers.oracle.com/en/sites/jobsearch/jobs?"
@@ -64,7 +65,7 @@ class OracleSwitzerlandJobsParser:
 
     def search(self, request: LinkedInSearchRequest) -> ParserSearchResponse:
         try:
-            with httpx.Client(
+            with ScraplingClient(
                 headers={**ORACLE_HEADERS, "Referer": self.base_url},
                 timeout=self.timeout_seconds,
                 follow_redirects=True,
