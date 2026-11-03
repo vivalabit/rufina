@@ -13,6 +13,7 @@ from scrapling import Selector
 from app.models.parsers import LinkedInSearchRequest, ParsedJob, ParserSearchResponse
 from app.services.parsers.companies.base import DirectCompanyRequestError
 from app.services.parsers.jobs_ch import JobsChParser, extract_job_posting_schema
+from app.services.parsers.scrapling_client import ScraplingClient
 
 RINGIER_JOBS_BASE_URL = "https://career.ringier.ch/en/career"
 RINGIER_JOBS_API_URL = "https://career.ringier.ch/api/jobs-ringier-en.json"
@@ -57,7 +58,7 @@ class RingierJobsParser:
 
     def search(self, request: LinkedInSearchRequest) -> ParserSearchResponse:
         try:
-            with httpx.Client(
+            with ScraplingClient(
                 headers={
                     **RINGIER_HEADERS,
                     "Origin": origin(self.base_url),
