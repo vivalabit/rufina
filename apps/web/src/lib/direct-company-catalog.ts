@@ -3963,6 +3963,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "digicomp",
+    name: "Digicomp",
+    zurichGroup: "catalog",
+    careersUrl: "https://digicomp.ch/ueber-digicomp/jobs",
+    logoSrc: "/company-logos/digicomp.svg",
+    logoAlt: "Digicomp initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
