@@ -414,6 +414,7 @@ vacancy-search API key.
 | Communardo (bitvoodoo) | [Careers](https://www.communardo.com/career/) | Personio vacancy catalog |
 | Compass Security | [Careers](https://www.compass-security.com/en/company/jobs) | Official vacancy listings and detailed job postings |
 | Computacenter | [Careers](https://jobs.computacenter.com/) | SuccessFactors vacancy catalog |
+| Consor AG | [Careers](https://consor.ch/jobs/) | Personio vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

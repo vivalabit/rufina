@@ -3913,6 +3913,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "consor",
+    name: "Consor AG",
+    zurichGroup: "watch",
+    careersUrl: "https://consor.ch/jobs/",
+    logoSrc: "/company-logos/consor.svg",
+    logoAlt: "Consor AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
