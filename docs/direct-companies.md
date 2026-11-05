@@ -416,6 +416,7 @@ vacancy-search API key.
 | Computacenter | [Careers](https://jobs.computacenter.com/) | SuccessFactors vacancy catalog |
 | Consor AG | [Careers](https://consor.ch/jobs/) | Personio vacancy catalog |
 | CouponPlus AG | [Careers](https://www.couponplus.ch/jobs) | Official vacancy listings and detailed job postings |
+| Datascale GmbH | [Careers](https://datascale.ch/jobs) | Confirmed empty board. Monitors for structured JobPosting data |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

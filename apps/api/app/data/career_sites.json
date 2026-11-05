@@ -224,5 +224,6 @@
   {"id": "compass_security", "name": "Compass Security", "url": "https://www.compass-security.com/en/company/jobs", "kind": "pages", "options": {"match": "/en/company/jobs/", "empty": "fully staffed at the moment"}},
   {"id": "computacenter", "name": "Computacenter", "url": "https://jobs.computacenter.com/", "kind": "enterprise", "options": {"platform": "successfactors", "country": "CH"}},
   {"id": "consor", "name": "Consor AG", "url": "https://consor.ch/jobs/", "kind": "feeds", "options": {"provider": "personio", "feed_url": "https://consor-ag.jobs.personio.de/xml?language=de"}},
-  {"id": "couponplus", "name": "CouponPlus AG", "url": "https://www.couponplus.ch/jobs", "kind": "pages", "options": {"match": "/jobs/[^#?]", "location": "Zürich"}}
+  {"id": "couponplus", "name": "CouponPlus AG", "url": "https://www.couponplus.ch/jobs", "kind": "pages", "options": {"match": "/jobs/[^#?]", "location": "Zürich"}},
+  {"id": "datascale", "name": "Datascale GmbH", "url": "https://datascale.ch/jobs", "kind": "pages", "options": {"structured": true, "empty": "Momentan sind keine Einträge vorhanden"}}
 ]

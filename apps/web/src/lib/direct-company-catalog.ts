@@ -3933,6 +3933,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "datascale",
+    name: "Datascale GmbH",
+    zurichGroup: "watch",
+    careersUrl: "https://datascale.ch/jobs",
+    logoSrc: "/company-logos/datascale.svg",
+    logoAlt: "Datascale GmbH initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
