@@ -3853,6 +3853,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "cloudweb",
+    name: "cloudWEB GmbH",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.cloudweb.ch/jobs/",
+    logoSrc: "/company-logos/cloudweb.svg",
+    logoAlt: "cloudWEB GmbH initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
