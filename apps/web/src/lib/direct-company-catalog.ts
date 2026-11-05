@@ -3943,6 +3943,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "dept",
+    name: "DEPT",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.dept.global/de-dach/careers/",
+    logoSrc: "/company-logos/dept.svg",
+    logoAlt: "DEPT initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
