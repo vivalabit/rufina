@@ -3903,6 +3903,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "computacenter",
+    name: "Computacenter",
+    zurichGroup: "watch",
+    careersUrl: "https://jobs.computacenter.com/",
+    logoSrc: "/company-logos/computacenter.svg",
+    logoAlt: "Computacenter initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

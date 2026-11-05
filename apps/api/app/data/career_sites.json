@@ -221,5 +221,6 @@
   {"id": "comdat", "name": "COMDAT", "url": "https://www.comdat.ch/unternehmen/#jobs", "kind": "pages", "options": {"structured": true, "empty": "keine Stellen"}},
   {"id": "comitas", "name": "Comitas AG", "url": "https://www.comitas.com/uber-uns/#career", "kind": "pages", "options": {"links": "a.elementor-button", "label": "Jetzt bewerben", "location": "Schlieren"}},
   {"id": "communardo_bitvoodoo", "name": "Communardo (bitvoodoo)", "url": "https://www.communardo.com/career/", "kind": "feeds", "options": {"provider": "personio", "feed_url": "https://communardo.jobs.personio.com/xml?language=de"}},
-  {"id": "compass_security", "name": "Compass Security", "url": "https://www.compass-security.com/en/company/jobs", "kind": "pages", "options": {"match": "/en/company/jobs/", "empty": "fully staffed at the moment"}}
+  {"id": "compass_security", "name": "Compass Security", "url": "https://www.compass-security.com/en/company/jobs", "kind": "pages", "options": {"match": "/en/company/jobs/", "empty": "fully staffed at the moment"}},
+  {"id": "computacenter", "name": "Computacenter", "url": "https://jobs.computacenter.com/", "kind": "enterprise", "options": {"platform": "successfactors", "country": "CH"}}
 ]

@@ -413,6 +413,7 @@ vacancy-search API key.
 | Comitas AG | [Careers](https://www.comitas.com/uber-uns/#career) | Official vacancy listings and detailed job postings |
 | Communardo (bitvoodoo) | [Careers](https://www.communardo.com/career/) | Personio vacancy catalog |
 | Compass Security | [Careers](https://www.compass-security.com/en/company/jobs) | Official vacancy listings and detailed job postings |
+| Computacenter | [Careers](https://jobs.computacenter.com/) | SuccessFactors vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
