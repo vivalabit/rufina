@@ -3953,6 +3953,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "devoteam",
+    name: "Devoteam",
+    zurichGroup: "watch",
+    careersUrl: "https://careers.smartrecruiters.com/Devoteam",
+    logoSrc: "/company-logos/devoteam.svg",
+    logoAlt: "Devoteam initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
