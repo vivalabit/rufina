@@ -3863,6 +3863,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "comdat",
+    name: "COMDAT",
+    zurichGroup: "watch",
+    careersUrl: "https://www.comdat.ch/unternehmen/#jobs",
+    logoSrc: "/company-logos/comdat.svg",
+    logoAlt: "COMDAT initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

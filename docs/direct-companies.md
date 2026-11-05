@@ -409,6 +409,7 @@ vacancy-search API key.
 | Clienia Schlössli AG | [Careers](https://www.clienia.ch/de/jobs-karriere/jobs/) | Official vacancy listings and detailed job postings |
 | cloudscale.ch AG | [Careers](https://www.cloudscale.ch/de/jobs) | Embedded vacancy cards with individual text links |
 | cloudWEB GmbH | [Careers](https://www.cloudweb.ch/jobs/) | Official vacancy listings and detailed job postings |
+| COMDAT | [Careers](https://www.comdat.ch/unternehmen/#jobs) | Confirmed empty board. Monitors for structured JobPosting data |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
