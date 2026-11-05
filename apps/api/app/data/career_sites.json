@@ -220,5 +220,6 @@
   {"id": "cloudweb", "name": "cloudWEB GmbH", "url": "https://www.cloudweb.ch/jobs/", "kind": "pages", "options": {"links": ".entry-content p a[href]", "label": "m/w/d", "location": "Winterthur"}},
   {"id": "comdat", "name": "COMDAT", "url": "https://www.comdat.ch/unternehmen/#jobs", "kind": "pages", "options": {"structured": true, "empty": "keine Stellen"}},
   {"id": "comitas", "name": "Comitas AG", "url": "https://www.comitas.com/uber-uns/#career", "kind": "pages", "options": {"links": "a.elementor-button", "label": "Jetzt bewerben", "location": "Schlieren"}},
-  {"id": "communardo_bitvoodoo", "name": "Communardo (bitvoodoo)", "url": "https://www.communardo.com/career/", "kind": "feeds", "options": {"provider": "personio", "feed_url": "https://communardo.jobs.personio.com/xml?language=de"}}
+  {"id": "communardo_bitvoodoo", "name": "Communardo (bitvoodoo)", "url": "https://www.communardo.com/career/", "kind": "feeds", "options": {"provider": "personio", "feed_url": "https://communardo.jobs.personio.com/xml?language=de"}},
+  {"id": "compass_security", "name": "Compass Security", "url": "https://www.compass-security.com/en/company/jobs", "kind": "pages", "options": {"match": "/en/company/jobs/", "empty": "fully staffed at the moment"}}
 ]

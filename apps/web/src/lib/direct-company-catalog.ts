@@ -3893,6 +3893,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "compass_security",
+    name: "Compass Security",
+    zurichGroup: "watch",
+    careersUrl: "https://www.compass-security.com/en/company/jobs",
+    logoSrc: "/company-logos/compass_security.svg",
+    logoAlt: "Compass Security initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
