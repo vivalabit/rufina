@@ -3873,6 +3873,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "comitas",
+    name: "Comitas AG",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.comitas.com/uber-uns/#career",
+    logoSrc: "/company-logos/comitas.svg",
+    logoAlt: "Comitas AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
