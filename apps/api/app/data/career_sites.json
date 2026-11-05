@@ -223,5 +223,6 @@
   {"id": "communardo_bitvoodoo", "name": "Communardo (bitvoodoo)", "url": "https://www.communardo.com/career/", "kind": "feeds", "options": {"provider": "personio", "feed_url": "https://communardo.jobs.personio.com/xml?language=de"}},
   {"id": "compass_security", "name": "Compass Security", "url": "https://www.compass-security.com/en/company/jobs", "kind": "pages", "options": {"match": "/en/company/jobs/", "empty": "fully staffed at the moment"}},
   {"id": "computacenter", "name": "Computacenter", "url": "https://jobs.computacenter.com/", "kind": "enterprise", "options": {"platform": "successfactors", "country": "CH"}},
-  {"id": "consor", "name": "Consor AG", "url": "https://consor.ch/jobs/", "kind": "feeds", "options": {"provider": "personio", "feed_url": "https://consor-ag.jobs.personio.de/xml?language=de"}}
+  {"id": "consor", "name": "Consor AG", "url": "https://consor.ch/jobs/", "kind": "feeds", "options": {"provider": "personio", "feed_url": "https://consor-ag.jobs.personio.de/xml?language=de"}},
+  {"id": "couponplus", "name": "CouponPlus AG", "url": "https://www.couponplus.ch/jobs", "kind": "pages", "options": {"match": "/jobs/[^#?]", "location": "Zürich"}}
 ]

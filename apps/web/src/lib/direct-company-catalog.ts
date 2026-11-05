@@ -3923,6 +3923,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "couponplus",
+    name: "CouponPlus AG",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.couponplus.ch/jobs",
+    logoSrc: "/company-logos/couponplus.svg",
+    logoAlt: "CouponPlus AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
