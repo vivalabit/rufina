@@ -421,6 +421,7 @@ vacancy-search API key.
 | Devoteam | [Careers](https://careers.smartrecruiters.com/Devoteam) | SmartRecruiters vacancy catalog |
 | Digicomp | [Careers](https://digicomp.ch/ueber-digicomp/jobs) | Digicomp vacancy catalog |
 | Digio AG | [Careers](https://www.digio.swiss/karriere) | Official vacancy listings and detailed job postings |
+| Digital Asset | [Careers](https://www.digitalasset.com/careers) | Greenhouse vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

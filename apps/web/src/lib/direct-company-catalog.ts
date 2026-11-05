@@ -3983,6 +3983,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "digital_asset",
+    name: "Digital Asset",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.digitalasset.com/careers",
+    logoSrc: "/company-logos/digital_asset.svg",
+    logoAlt: "Digital Asset initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
