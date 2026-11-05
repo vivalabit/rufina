@@ -411,6 +411,7 @@ vacancy-search API key.
 | cloudWEB GmbH | [Careers](https://www.cloudweb.ch/jobs/) | Official vacancy listings and detailed job postings |
 | COMDAT | [Careers](https://www.comdat.ch/unternehmen/#jobs) | Confirmed empty board. Monitors for structured JobPosting data |
 | Comitas AG | [Careers](https://www.comitas.com/uber-uns/#career) | Official vacancy listings and detailed job postings |
+| Communardo (bitvoodoo) | [Careers](https://www.communardo.com/career/) | Personio vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

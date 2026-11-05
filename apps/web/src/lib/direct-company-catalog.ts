@@ -3883,6 +3883,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "communardo_bitvoodoo",
+    name: "Communardo (bitvoodoo)",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.communardo.com/career/",
+    logoSrc: "/company-logos/communardo_bitvoodoo.svg",
+    logoAlt: "Communardo (bitvoodoo) initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
