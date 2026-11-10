@@ -233,5 +233,6 @@
   {"id": "digital_asset", "name": "Digital Asset", "url": "https://www.digitalasset.com/careers", "kind": "feeds", "options": {"provider": "greenhouse", "feed_url": "https://boards-api.greenhouse.io/v1/boards/digitalassetcorp/jobs"}},
   {"id": "digt", "name": "Digt AG", "url": "https://digt.ch/jobs/", "kind": "pages", "options": {"match": "digt\\.ch/jobs/[^?#]", "location": "Dällikon"}},
   {"id": "dinotronic", "name": "Dinotronic", "url": "https://dinotronic.ch/karriere", "kind": "pages", "options": {"structured": true, "empty": "Aktuell keine offenen Stellen"}},
-  {"id": "disney_research_studios", "name": "Disney Research Studios", "url": "https://studios.disneyresearch.com/internship-program/", "kind": "pages", "options": {"cards": "article", "title": "h1", "location": "Zurich, Switzerland"}}
+  {"id": "disney_research_studios", "name": "Disney Research Studios", "url": "https://studios.disneyresearch.com/internship-program/", "kind": "pages", "options": {"cards": "article", "title": "h1", "location": "Zurich, Switzerland"}},
+  {"id": "dksh", "name": "DKSH", "url": "https://jobs.dksh.com/", "kind": "enterprise", "options": {"platform": "successfactors", "country": "CH"}}
 ]

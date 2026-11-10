@@ -4023,6 +4023,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "dksh",
+    name: "DKSH",
+    zurichGroup: "watch",
+    careersUrl: "https://jobs.dksh.com/",
+    logoSrc: "/company-logos/dksh.svg",
+    logoAlt: "DKSH initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

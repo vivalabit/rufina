@@ -425,6 +425,7 @@ vacancy-search API key.
 | Digt AG | [Careers](https://digt.ch/jobs/) | Official vacancy listings and detailed job postings |
 | Dinotronic | [Careers](https://dinotronic.ch/karriere) | Confirmed empty board. Monitors for structured JobPosting data |
 | Disney Research Studios | [Careers](https://studios.disneyresearch.com/internship-program/) | Embedded vacancy cards with individual text links |
+| DKSH | [Careers](https://jobs.dksh.com/) | SuccessFactors vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
