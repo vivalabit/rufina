@@ -4053,6 +4053,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "dq_solutions",
+    name: "DQ Solutions",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.dq-solutions.ch/de/unternehmen/stellenangebote/dq-als-arbeitgeber",
+    logoSrc: "/company-logos/dq_solutions.svg",
+    logoAlt: "DQ Solutions initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
