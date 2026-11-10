@@ -4033,6 +4033,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "dnata_switzerland",
+    name: "dnata Switzerland",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.dnata.ch/de",
+    logoSrc: "/company-logos/dnata_switzerland.svg",
+    logoAlt: "dnata Switzerland initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
