@@ -4013,6 +4013,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "disney_research_studios",
+    name: "Disney Research Studios",
+    zurichGroup: "catalog",
+    careersUrl: "https://studios.disneyresearch.com/internship-program/",
+    logoSrc: "/company-logos/disney_research_studios.svg",
+    logoAlt: "Disney Research Studios initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
