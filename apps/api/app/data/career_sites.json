@@ -230,5 +230,6 @@
   {"id": "devoteam", "name": "Devoteam", "url": "https://careers.smartrecruiters.com/Devoteam", "kind": "feeds", "options": {"provider": "smartrecruiters", "feed_url": "https://api.smartrecruiters.com/v1/companies/Devoteam/postings?limit=100"}},
   {"id": "digicomp", "name": "Digicomp", "url": "https://digicomp.ch/ueber-digicomp/jobs", "kind": "swiss", "options": {"platform": "digicomp", "board": "https://digicomp.ch/ueber-digicomp/jobs/jobs-fuer-mitarbeitende"}},
   {"id": "digio", "name": "Digio AG", "url": "https://www.digio.swiss/karriere", "kind": "pages", "options": {"match": "/karriere/[^#?]", "location": "Zürich"}},
-  {"id": "digital_asset", "name": "Digital Asset", "url": "https://www.digitalasset.com/careers", "kind": "feeds", "options": {"provider": "greenhouse", "feed_url": "https://boards-api.greenhouse.io/v1/boards/digitalassetcorp/jobs"}}
+  {"id": "digital_asset", "name": "Digital Asset", "url": "https://www.digitalasset.com/careers", "kind": "feeds", "options": {"provider": "greenhouse", "feed_url": "https://boards-api.greenhouse.io/v1/boards/digitalassetcorp/jobs"}},
+  {"id": "digt", "name": "Digt AG", "url": "https://digt.ch/jobs/", "kind": "pages", "options": {"match": "digt\\.ch/jobs/[^?#]", "location": "Dällikon"}}
 ]

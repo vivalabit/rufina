@@ -3993,6 +3993,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "digt",
+    name: "Digt AG",
+    zurichGroup: "catalog",
+    careersUrl: "https://digt.ch/jobs/",
+    logoSrc: "/company-logos/digt.svg",
+    logoAlt: "Digt AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
