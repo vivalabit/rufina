@@ -238,5 +238,6 @@
   {"id": "dnata_switzerland", "name": "dnata Switzerland", "url": "https://jobs.dnata.ch/de", "kind": "pages", "options": {"match": "-j\\d+\\.html"}},
   {"id": "doodle", "name": "Doodle", "url": "https://careers.doodle.com/", "kind": "feeds", "options": {"provider": "teamtailor", "feed_url": "https://careers.doodle.com/jobs.json"}},
   {"id": "dq_solutions", "name": "DQ Solutions", "url": "https://www.dq-solutions.ch/de/unternehmen/stellenangebote/dq-als-arbeitgeber", "kind": "swiss", "options": {"platform": "abacus", "portal_id": "e02b1376-9e42-4202-b5f7-e3161d5a9014"}},
-  {"id": "dxc_technology", "name": "DXC Technology", "url": "https://careers.dxc.com/", "kind": "enterprise", "options": {"platform": "dxc"}}
+  {"id": "dxc_technology", "name": "DXC Technology", "url": "https://careers.dxc.com/", "kind": "enterprise", "options": {"platform": "dxc"}},
+  {"id": "ef_education_first", "name": "EF Education First", "url": "https://careers.ef.com/locations/europe/zurich/", "kind": "enterprise", "options": {"platform": "oracle", "board": "https://fa-evad-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ef/jobs"}}
 ]

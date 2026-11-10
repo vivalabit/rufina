@@ -4073,6 +4073,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "ef_education_first",
+    name: "EF Education First",
+    zurichGroup: "catalog",
+    careersUrl: "https://careers.ef.com/locations/europe/zurich/",
+    logoSrc: "/company-logos/ef_education_first.svg",
+    logoAlt: "EF Education First initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
