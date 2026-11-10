@@ -427,6 +427,7 @@ vacancy-search API key.
 | Disney Research Studios | [Careers](https://studios.disneyresearch.com/internship-program/) | Embedded vacancy cards with individual text links |
 | DKSH | [Careers](https://jobs.dksh.com/) | SuccessFactors vacancy catalog |
 | dnata Switzerland | [Careers](https://jobs.dnata.ch/de) | Official vacancy listings and detailed job postings |
+| Doodle | [Careers](https://careers.doodle.com/) | Teamtailor vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

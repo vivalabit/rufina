@@ -4043,6 +4043,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "doodle",
+    name: "Doodle",
+    zurichGroup: "watch",
+    careersUrl: "https://careers.doodle.com/",
+    logoSrc: "/company-logos/doodle.svg",
+    logoAlt: "Doodle initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

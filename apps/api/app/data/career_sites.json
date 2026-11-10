@@ -235,5 +235,6 @@
   {"id": "dinotronic", "name": "Dinotronic", "url": "https://dinotronic.ch/karriere", "kind": "pages", "options": {"structured": true, "empty": "Aktuell keine offenen Stellen"}},
   {"id": "disney_research_studios", "name": "Disney Research Studios", "url": "https://studios.disneyresearch.com/internship-program/", "kind": "pages", "options": {"cards": "article", "title": "h1", "location": "Zurich, Switzerland"}},
   {"id": "dksh", "name": "DKSH", "url": "https://jobs.dksh.com/", "kind": "enterprise", "options": {"platform": "successfactors", "country": "CH"}},
-  {"id": "dnata_switzerland", "name": "dnata Switzerland", "url": "https://jobs.dnata.ch/de", "kind": "pages", "options": {"match": "-j\\d+\\.html"}}
+  {"id": "dnata_switzerland", "name": "dnata Switzerland", "url": "https://jobs.dnata.ch/de", "kind": "pages", "options": {"match": "-j\\d+\\.html"}},
+  {"id": "doodle", "name": "Doodle", "url": "https://careers.doodle.com/", "kind": "feeds", "options": {"provider": "teamtailor", "feed_url": "https://careers.doodle.com/jobs.json"}}
 ]
