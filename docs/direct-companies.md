@@ -429,6 +429,7 @@ vacancy-search API key.
 | dnata Switzerland | [Careers](https://jobs.dnata.ch/de) | Official vacancy listings and detailed job postings |
 | Doodle | [Careers](https://careers.doodle.com/) | Teamtailor vacancy catalog |
 | DQ Solutions | [Careers](https://www.dq-solutions.ch/de/unternehmen/stellenangebote/dq-als-arbeitgeber) | Abacus vacancy catalog |
+| DXC Technology | [Careers](https://careers.dxc.com/) | Dxc vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

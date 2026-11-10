@@ -237,5 +237,6 @@
   {"id": "dksh", "name": "DKSH", "url": "https://jobs.dksh.com/", "kind": "enterprise", "options": {"platform": "successfactors", "country": "CH"}},
   {"id": "dnata_switzerland", "name": "dnata Switzerland", "url": "https://jobs.dnata.ch/de", "kind": "pages", "options": {"match": "-j\\d+\\.html"}},
   {"id": "doodle", "name": "Doodle", "url": "https://careers.doodle.com/", "kind": "feeds", "options": {"provider": "teamtailor", "feed_url": "https://careers.doodle.com/jobs.json"}},
-  {"id": "dq_solutions", "name": "DQ Solutions", "url": "https://www.dq-solutions.ch/de/unternehmen/stellenangebote/dq-als-arbeitgeber", "kind": "swiss", "options": {"platform": "abacus", "portal_id": "e02b1376-9e42-4202-b5f7-e3161d5a9014"}}
+  {"id": "dq_solutions", "name": "DQ Solutions", "url": "https://www.dq-solutions.ch/de/unternehmen/stellenangebote/dq-als-arbeitgeber", "kind": "swiss", "options": {"platform": "abacus", "portal_id": "e02b1376-9e42-4202-b5f7-e3161d5a9014"}},
+  {"id": "dxc_technology", "name": "DXC Technology", "url": "https://careers.dxc.com/", "kind": "enterprise", "options": {"platform": "dxc"}}
 ]

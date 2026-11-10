@@ -4063,6 +4063,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "dxc_technology",
+    name: "DXC Technology",
+    zurichGroup: "catalog",
+    careersUrl: "https://careers.dxc.com/",
+    logoSrc: "/company-logos/dxc_technology.svg",
+    logoAlt: "DXC Technology initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
