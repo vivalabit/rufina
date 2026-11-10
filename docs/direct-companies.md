@@ -423,6 +423,7 @@ vacancy-search API key.
 | Digio AG | [Careers](https://www.digio.swiss/karriere) | Official vacancy listings and detailed job postings |
 | Digital Asset | [Careers](https://www.digitalasset.com/careers) | Greenhouse vacancy catalog |
 | Digt AG | [Careers](https://digt.ch/jobs/) | Official vacancy listings and detailed job postings |
+| Dinotronic | [Careers](https://dinotronic.ch/karriere) | Confirmed empty board. Monitors for structured JobPosting data |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

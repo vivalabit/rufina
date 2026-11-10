@@ -4003,6 +4003,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "dinotronic",
+    name: "Dinotronic",
+    zurichGroup: "watch",
+    careersUrl: "https://dinotronic.ch/karriere",
+    logoSrc: "/company-logos/dinotronic.svg",
+    logoAlt: "Dinotronic initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
