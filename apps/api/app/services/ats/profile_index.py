@@ -21,6 +21,7 @@ from app.services.ats.skill_dictionary import (
 
 _LIST_MARKER = re.compile(r"(?m)^[ \t]*(?:[•●▪◦‣⁃*\-]|\d+[.)])[ \t]+")
 _NUMBER = re.compile(r"\d")
+_LINE_ENDINGS = (".", "!", "?", ":", ";")
 _MONTHS = {
     name: month
     for month, names in enumerate(
@@ -162,10 +163,18 @@ def split_statement_texts(text: str) -> list[str]:
     """
     parts: list[str] = []
     for chunk in _LIST_MARKER.split(text):
+        lines: list[str] = []
         for line in chunk.splitlines():
             cleaned = " ".join(line.split())
             if not cleaned:
                 continue
+            # A line that starts in lower case after an unfinished one is the same
+            # sentence wrapped by the editor ("... domains and IP\naddresses and ...").
+            if lines and cleaned[0].islower() and not lines[-1].endswith(_LINE_ENDINGS):
+                lines[-1] = f"{lines[-1]} {cleaned}"
+            else:
+                lines.append(cleaned)
+        for cleaned in lines:
             sentences = _SENTENCE_END.split(cleaned)
             if len(cleaned) > LONG_PARAGRAPH_CHARS and len(sentences) >= 3:
                 parts.extend(sentence.strip() for sentence in sentences if sentence.strip())

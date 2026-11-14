@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "2026-11-09.1",
+  "version": "2026-11-14.1",
   "description": "Curated seed dictionary of technology skills with EN/DE/FR aliases. Aliases match case-insensitively; caseSensitiveAliases match exact case; ambiguousAliases match exact case and only inside explicit skill phrases, never in free text.",
   "skills": [
     {
@@ -2071,7 +2071,11 @@
           "LLM",
           "LLMs",
           "Generative AI",
-          "GenAI"
+          "GenAI",
+          "LLM API",
+          "LLM APIs",
+          "OpenAI API",
+          "OpenAI APIs"
         ],
         "de": [
           "generative KI"

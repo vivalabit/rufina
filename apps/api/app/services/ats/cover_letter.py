@@ -11,6 +11,7 @@ import json
 import re
 from collections.abc import Sequence
 from dataclasses import dataclass
+from datetime import date
 
 from pydantic import BaseModel, ValidationError
 
@@ -31,10 +32,13 @@ from app.services.ats.wording import (
     MAX_PREFERENCES_CHARS,
     WordingModel,
     check_free_text,
+    education_context,
+    education_facts,
     german_spelling_rule,
+    headline_role,
+    stated_years,
     swiss_spelling,
     uses_swiss_spelling,
-    years_of_experience,
 )
 
 MAX_LETTER_STATEMENTS = 8
@@ -65,6 +69,7 @@ _CLOSING = {
     "fr": "Meilleures salutations,",
 }
 _SWISS_GERMAN_CLOSING = "Freundliche Grüsse"
+_METRIC_TOKEN = re.compile(r"\d[\d.,'’]*(?:\s?(?:%|\+))?")
 _PERSON_NAME = re.compile(r"[^\W\d_][^\W\d_'’.-]*(?: [^\W\d_][^\W\d_'’.-]*){1,3}")
 
 
@@ -105,6 +110,7 @@ def build_cover_letter_prompt(
     user_preferences: str = "",
     retry_issues: dict[int, Sequence[str]] | None = None,
     swiss: bool = False,
+    today: date | None = None,
 ) -> str:
     roles = {experience.id: experience for experience in master.experiences}
     statements = [
@@ -118,22 +124,22 @@ def build_cover_letter_prompt(
         }
         for planned in letter_statements(plan)
     ]
-    years = years_of_experience(index)
     candidate = {
-        "headline": plan.headline,
-        "yearsOfExperience": years if years >= 1 else None,
-        "currentRole": (
+        "role": headline_role(plan.headline),
+        "yearsOfExperience": stated_years(index),
+        # "current" only for a role that has not ended, so the letter never says
+        # "I currently work as ..." about a finished internship.
+        "latestRole": (
             f"{master.experiences[0].title}, {master.experiences[0].company}"
             if master.experiences
             else ""
         ),
-        "education": [
-            " ".join(part for part in (item.credential, item.field_of_study) if part)
-            for item in master.education[:2]
-        ],
+        "latestRoleIsCurrent": bool(master.experiences and master.experiences[0].is_current),
+        "education": education_facts(master, today),
     }
     vacancy = {
         "title": target.title,
+        "level": target.seniority,
         "company": company,
         "mainTasks": list(target.responsibilities[:6]),
         "requiredSkills": [skill.surface_form for skill in target.required_skills],
@@ -159,9 +165,13 @@ def build_cover_letter_prompt(
             f"characters, at most {MAX_LETTER_CHARS - 200} characters in total."
         ),
         (
-            "2. First paragraph: why this role, tied to the vacancy's main tasks. Middle "
-            "paragraphs: the two or three strongest matches, each with a concrete result "
-            "from a statement. Last paragraph: one sentence inviting a conversation."
+            "2. First paragraph: why this role, tied to the vacancy's main tasks. When "
+            "vacancy.level is intern, junior or unknown and a Candidate education status "
+            "says studying, the first paragraph also says once, in plain words, what the "
+            "candidate studies (its subject) and when the studies end. Middle paragraphs: "
+            "the two or three strongest matches, each "
+            "with a concrete result from a statement. Last paragraph: one sentence inviting "
+            "a conversation."
         ),
         (
             "3. statement_ids lists the statements a paragraph relies on. A paragraph with "
@@ -169,11 +179,17 @@ def build_cover_letter_prompt(
         ),
         (
             "4. Keep numbers, product names and technology names exactly as written. Never "
-            "add a number, technology, employer, degree or outcome that the cited statements "
-            "do not contain. Do not mention skills from skillsTheCandidateLacks."
+            "add a number, technology, employer, degree or outcome that neither the cited "
+            "statements nor Candidate contain. Do not mention skills from "
+            "skillsTheCandidateLacks."
         ),
         (
-            "5. contact_name: the full name of the contact person if the vacancy text names "
+            "5. Name the employer of every achievement from its statement's role. Never "
+            "place an achievement after another employer's name: write \"At A, ... At B, "
+            "...\" or name no employer."
+        ),
+        (
+            "6. contact_name: the full name of the contact person if the vacancy text names "
             'one, otherwise "". Do not write a salutation, subject, closing or signature.'
         ),
     ]
@@ -221,6 +237,72 @@ def parse_letter_draft(data: object) -> LetterDraft:
         raise ValueError("Cover letter response has an invalid structure") from exc
 
 
+def _employer_key(company: str) -> str:
+    """The part of an employer name a letter is likely to write: before any comma."""
+    return " ".join(company.split(",")[0].split())
+
+
+def names_employer(text: str, company: str) -> bool:
+    folded = " ".join(text.split()).casefold()
+    for name in {" ".join(company.split()), _employer_key(company)}:
+        if len(name) >= 2 and re.search(
+            rf"(?<![\w]){re.escape(name.casefold())}(?![\w])", folded
+        ):
+            return True
+    return False
+
+
+def misattributed_employers(
+    text: str,
+    cited: Sequence[object],
+    employers: dict[str, str],
+) -> list[str]:
+    """Achievements a paragraph uses while naming only some other employer.
+
+    "At WTL, I ... I also cut triage time by 80%" reads as WTL work even when
+    the 80% came from another role. A cited statement counts as used when one
+    of its numbers appears in the paragraph; statements cited but not used are
+    ignored, so over-citing alone is not an error.
+    """
+    named = {
+        experience_id
+        for experience_id, company in employers.items()
+        if company and names_employer(text, company)
+    }
+    if not named:
+        return []
+    named_companies = {employers[item] for item in named}
+
+    def metrics(statement: object) -> set[str]:
+        return {
+            token.strip(" .,")
+            for token in _METRIC_TOKEN.findall(getattr(statement, "text", ""))
+            if len(token.strip(" .,")) >= 2
+        }
+
+    # A number the named employer's own statements also contain proves nothing.
+    own = {
+        metric
+        for statement in cited
+        if getattr(statement, "experience_id", "") in named
+        for metric in metrics(statement)
+    }
+    problems: list[str] = []
+    for statement in cited:
+        experience_id = getattr(statement, "experience_id", "")
+        company = employers.get(experience_id, "")
+        if not company or experience_id in named or company in named_companies:
+            continue
+        if names_employer(text, company):
+            continue
+        if any(metric in text for metric in metrics(statement) - own):
+            problems.append(
+                f"a result from {company} appears next to "
+                + ", ".join(sorted(named_companies))
+            )
+    return list(dict.fromkeys(problems))
+
+
 def letter_subject(title: str, language: DocumentLanguage) -> str:
     cleaned = clean_title(title)[:MAX_SUBJECT_TITLE_CHARS].strip() or "the open position"
     return _SUBJECT[language].format(title=cleaned)
@@ -257,13 +339,17 @@ def evaluate_cover_letter(
     company: str,
     location: str,
     vacancy_text: str,
+    today: date | None = None,
 ) -> LetterEvaluation:
     statements = {planned.statement.id: planned.statement for planned in plan.statements}
-    years = years_of_experience(index)
+    years = stated_years(index)
+    employers = {experience.id: experience.company for experience in master.experiences}
     profile_context = "\n".join(
         [
             plan.headline,
-            str(years) if years >= 1 else "",
+            str(years) if years else "",
+            *education_context(master),
+            *(fact["status"] for fact in education_facts(master, today)),
             *(experience.title for experience in master.experiences),
             *(experience.company for experience in master.experiences),
             *(
@@ -315,6 +401,12 @@ def evaluate_cover_letter(
         ]
         if gap_terms:
             reasons.append(f"claims skills the profile lacks: {', '.join(gap_terms)}")
+        if misplaced := misattributed_employers(text, cited, employers):
+            reasons.append(
+                "puts an achievement after the wrong employer: "
+                + "; ".join(misplaced)
+                + ". Name the employer of each achievement."
+            )
         if reasons:
             issues[number] = tuple(reasons)
         total += len(text)
@@ -356,5 +448,7 @@ __all__ = [
     "letter_salutation",
     "letter_statements",
     "letter_subject",
+    "misattributed_employers",
+    "names_employer",
     "parse_letter_draft",
 ]
