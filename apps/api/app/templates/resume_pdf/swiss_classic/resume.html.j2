@@ -46,7 +46,7 @@
     {% for education in resume.education %}
     <article class="resume-item education-item">
       <div class="item-heading">
-        <h3>{{ education.credential }}{% if education.field_of_study %} in {{ education.field_of_study }}{% endif %}</h3>
+        <h3>{{ education.credential }}{% if education.field_of_study and (education.field_of_study | lower) not in (education.credential | lower) %}{% if (' in ' in (' ' ~ education.credential ~ ' ')) or (' im ' in (' ' ~ education.credential ~ ' ')) %}, {% else %} in {% endif %}{{ education.field_of_study }}{% endif %}</h3>
         <p class="item-period">{{ education.start_date }}{% if education.start_date and education.end_date %} – {% endif %}{{ education.end_date }}</p>
       </div>
       <div class="item-subheading-row">

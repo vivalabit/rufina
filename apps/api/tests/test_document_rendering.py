@@ -12,6 +12,7 @@ from app.services.document_docx import build_cover_letter_docx, build_resume_doc
 from app.services.document_rendering import (
     DEFAULT_DOCUMENT_TEMPLATE_ID,
     DocumentRenderError,
+    _short_url,
     droppable_item_ids,
     droppable_statement_ids,
     extract_pdf_text,
@@ -27,6 +28,7 @@ from app.services.document_rendering import (
 from app.services.resume_emphasis import emphasis_segments, valid_emphasis
 from app.services.resume_pdf_renderer import (
     ChromiumPdfSession,
+    render_final_resume_html,
     resume_view_model,
     skill_group_view,
 )
@@ -324,3 +326,24 @@ def test_core_skill_groups_are_labeled_in_the_resume_language() -> None:
     assert labels[:2] == ["Programmiersprachen", "Frameworks"]
     assert "Datenbanken" in labels
     assert skill_group_view(final_resume())[0]["category"] == "Languages"
+
+
+def test_letter_header_shows_profile_links_without_query_strings() -> None:
+    assert _short_url("https://www.linkedin.com/in/eduard-ishchenko/?locale=en") == (
+        "linkedin.com/in/eduard-ishchenko"
+    )
+    assert _short_url("http://example.com/page#top") == "example.com/page"
+
+
+def test_swiss_classic_education_heading_reads_naturally() -> None:
+    resume = final_resume()
+    payload = resume.model_dump(mode="json", by_alias=True)
+    payload["education"][0]["credential"] = "B.S. in Software Engineering"
+    for template_id in ("swiss_classic", "swiss_local_german"):
+        html, _ = render_final_resume_html(payload, template_id=template_id)
+        assert "B.S. in Software Engineering, Computer Science" in html
+        assert "Engineering in Computer Science" not in html
+    plain, _ = render_final_resume_html(
+        final_resume().model_dump(mode="json", by_alias=True), template_id="swiss_classic"
+    )
+    assert "BSc in Computer Science" in plain
