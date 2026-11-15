@@ -14,6 +14,7 @@ from scrapling.fetchers import Fetcher
 
 from app.models.parsers import LinkedInSearchRequest, ParsedJob, ParserSearchResponse
 from app.services.parsers.companies.base import DirectCompanyRequestError
+from app.services.parsers.scrapling_client import ScraplingClient
 
 SHARP_SWITZERLAND_JOBS_URL = "https://www.sharp.ch/de/jobs-bei-sharp"
 SHARP_COMPANY = "Sharp Electronics (Schweiz) AG"
@@ -71,7 +72,7 @@ class SharpSwitzerlandJobsParser:
                 )
                 self.enrich_live_records(records)
             else:
-                with httpx.Client(
+                with ScraplingClient(
                     headers=SHARP_HEADERS,
                     timeout=self.timeout_seconds,
                     follow_redirects=True,
@@ -237,12 +238,18 @@ def parse_listing_html(
 
     catalogs = [
         node
-        for node in page.css("main .shp-full-width-text, main section.paragraph--text")
+        for node in page.css(
+            "main .shp-full-width-text, main section.paragraph--text, "
+            "main section.paragraph--image-text"
+        )
         if selector_text(node, "h2, h3") == "Karriere bei Sharp"
     ]
     if len(catalogs) != 1:
         raise SharpSwitzerlandParseError("Sharp careers page is missing its vacancy catalog")
-    bodies = catalogs[0].css(":scope .shp-content-wysiwyg, :scope .section-inner > .text")
+    bodies = catalogs[0].css(
+        ":scope .shp-content-wysiwyg, :scope .section-inner > .text, "
+        ":scope .media-text__text > .text"
+    )
     if len(bodies) != 1:
         raise SharpSwitzerlandParseError("Sharp careers page has an invalid vacancy catalog")
     employer_bodies = [
@@ -331,11 +338,7 @@ def parse_detail_html(
     og_titles = unique_attribute_values(page, 'meta[property="og:title"]', "content")
     dcterms_titles = unique_attribute_values(page, 'meta[name="dcterms.title"]', "content")
     heroes = page.css("main .shp-hero__content, main .media__content")
-    if (
-        canonical != canonical_url(page_url)
-        or len(og_titles) != 1
-        or og_titles != dcterms_titles
-    ):
+    if canonical != canonical_url(page_url) or len(og_titles) != 1 or og_titles != dcterms_titles:
         raise SharpSwitzerlandParseError("Sharp detail page has invalid vacancy metadata")
     if len(heroes) != 1:
         raise SharpSwitzerlandParseError("Sharp detail page is missing its vacancy header")

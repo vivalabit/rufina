@@ -326,6 +326,38 @@ def test_sharp_reads_current_catalog_and_nested_job_slug() -> None:
     assert records[0]["url"].endswith("/account-manager/unterwallis-100")
 
 
+def test_sharp_image_text_intro_precedes_separate_employer_columns() -> None:
+    from app.services.parsers.companies.sharp_switzerland import parse_listing_html
+
+    page = f"""
+    <html lang="de-ch"><head>
+      <link rel="canonical" href="{JOBS_URL}" />
+      <meta property="og:title" content="Jobs bei Sharp" />
+    </head><body><main><h1>Jobs bei Sharp</h1>
+      <section class="paragraph paragraph--image-text">
+        <div class="section-inner"><div class="media-text__text">
+          <div class="text"><h2>Karriere bei Sharp</h2><p>Über uns</p></div>
+        </div></div>
+      </section>
+      <section class="paragraph paragraph--two-columns">
+        <div class="text"><h2>Jobs bei Sharp Electronics (Schweiz) AG</h2>
+          {vacancy_link("account-manager", "Account Manager")}
+          <a href="mailto:hr.sez@sharp.eu">HR</a>
+        </div>
+        <div class="text"><h2>Jobs bei Sharp DX (Schweiz) AG</h2>
+          {vacancy_link("uber-uns-karriere-jobs/teamleader", "Teamleader Storage")}
+          <a href="mailto:bewerbung@sharp.ch">HR</a>
+        </div>
+      </section>
+    </main></body></html>
+    """
+    records = parse_listing_html(page, page_url=JOBS_URL, expected_url=JOBS_URL, max_jobs=100)
+    assert [(item["title"], item["apply_url"]) for item in records] == [
+        ("Account Manager", "mailto:hr.sez@sharp.eu"),
+        ("Teamleader Storage", "mailto:bewerbung@sharp.ch"),
+    ]
+
+
 def test_sharp_collects_both_swiss_employers_and_uses_detail_email() -> None:
     page = listing_html("")
     sections = """
