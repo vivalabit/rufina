@@ -4263,6 +4263,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "gotom",
+    name: "goTom AG",
+    zurichGroup: "watch",
+    careersUrl: "https://gotom.io/about-us/career-opportunities/",
+    logoSrc: "/company-logos/gotom.svg",
+    logoAlt: "goTom AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
