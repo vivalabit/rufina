@@ -4113,6 +4113,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "ergonomics",
+    name: "Ergonomics AG",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.ergonomics.ch/front-page/home/jobs/",
+    logoSrc: "/company-logos/ergonomics.svg",
+    logoAlt: "Ergonomics AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
