@@ -4123,6 +4123,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "escola",
+    name: "Escola GmbH",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.escola.ch/jobs",
+    logoSrc: "/company-logos/escola.svg",
+    logoAlt: "Escola GmbH initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

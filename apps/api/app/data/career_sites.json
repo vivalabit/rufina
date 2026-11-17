@@ -243,5 +243,6 @@
   {"id": "efg_international", "name": "EFG International", "url": "https://fa-eqai-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs?location=Switzerland&locationId=300000000425282&locationLevel=country&mode=location", "kind": "enterprise", "options": {"platform": "oracle"}},
   {"id": "energie_360", "name": "Energie 360°", "url": "https://www.energie360.ch/de/arbeiten-bei-energie-360/jobs/", "kind": "pages", "options": {"links": "u-job-card[href]", "match": "/jobs/\\d+", "body": "article", "location": "Zürich"}},
   {"id": "eqipe", "name": "eqipe GmbH", "url": "https://eqipe.ch/de/jobs/", "kind": "pages", "options": {"structured": true, "empty": "keine Stellen"}},
-  {"id": "ergonomics", "name": "Ergonomics AG", "url": "https://www.ergonomics.ch/front-page/home/jobs/", "kind": "pages", "options": {"match": "/front-page/home/jobs/[^?#]", "location": "Zürich"}}
+  {"id": "ergonomics", "name": "Ergonomics AG", "url": "https://www.ergonomics.ch/front-page/home/jobs/", "kind": "pages", "options": {"match": "/front-page/home/jobs/[^?#]", "location": "Zürich"}},
+  {"id": "escola", "name": "Escola GmbH", "url": "https://www.escola.ch/jobs", "kind": "swiss", "options": {"platform": "join", "code": "escola"}}
 ]

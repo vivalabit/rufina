@@ -435,6 +435,7 @@ vacancy-search API key.
 | Energie 360° | [Careers](https://www.energie360.ch/de/arbeiten-bei-energie-360/jobs/) | Official vacancy listings and detailed job postings |
 | eqipe GmbH | [Careers](https://eqipe.ch/de/jobs/) | Confirmed empty board. Monitors for structured JobPosting data |
 | Ergonomics AG | [Careers](https://www.ergonomics.ch/front-page/home/jobs/) | Official vacancy listings and detailed job postings |
+| Escola GmbH | [Careers](https://www.escola.ch/jobs) | JOIN vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
