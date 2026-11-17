@@ -4243,6 +4243,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "gobugfree",
+    name: "GObugfree AG",
+    zurichGroup: "catalog",
+    careersUrl: "https://gobugfree.com/jobs",
+    logoSrc: "/company-logos/gobugfree.svg",
+    logoAlt: "GObugfree AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
