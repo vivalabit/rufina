@@ -4223,6 +4223,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "gemeinde_horgen",
+    name: "Gemeinde Horgen",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.horgen.ch/stellenangebote.html",
+    logoSrc: "/company-logos/gemeinde_horgen.svg",
+    logoAlt: "Gemeinde Horgen initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

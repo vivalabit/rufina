@@ -445,6 +445,7 @@ vacancy-search API key.
 | FireStorm ISP GmbH | [Careers](https://www.firestorm.ch/offene-stellen/) | Embedded vacancy cards with individual text links |
 | Futurae Technologies | [Careers](https://www.futurae.com/careers/) | Confirmed empty board. Monitors for structured JobPosting data |
 | gategroup | [Careers](https://www.gategroup.com/careers/) | Workday vacancy catalog |
+| Gemeinde Horgen | [Careers](https://jobs.horgen.ch/stellenangebote.html) | Official vacancy listings and detailed job postings |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
