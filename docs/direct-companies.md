@@ -448,6 +448,7 @@ vacancy-search API key.
 | Gemeinde Horgen | [Careers](https://jobs.horgen.ch/stellenangebote.html) | Official vacancy listings and detailed job postings |
 | Glattwerk AG | [Careers](https://www.glattwerk.ch/ueber-uns/jobs) | Official vacancy listings and detailed job postings |
 | GObugfree AG | [Careers](https://gobugfree.com/jobs) | Official vacancy listings and detailed job postings |
+| Goldbach | [Careers](https://jobs.goldbach.com/) | Teamtailor vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

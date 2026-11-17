@@ -256,5 +256,6 @@
   {"id": "gategroup", "name": "gategroup", "url": "https://www.gategroup.com/careers/", "kind": "enterprise", "options": {"platform": "workday", "board": "https://gategroup.wd3.myworkdayjobs.com/GateGroup_External_Careers"}},
   {"id": "gemeinde_horgen", "name": "Gemeinde Horgen", "url": "https://jobs.horgen.ch/stellenangebote.html", "kind": "pages", "options": {"match": "-j\\d+\\.html"}},
   {"id": "glattwerk", "name": "Glattwerk AG", "url": "https://www.glattwerk.ch/ueber-uns/jobs", "kind": "pages", "options": {"match": "/docs/.*\\.pdf", "use_label": true, "location": "Dübendorf"}},
-  {"id": "gobugfree", "name": "GObugfree AG", "url": "https://gobugfree.com/jobs", "kind": "pages", "options": {"match": "/open-position-", "location": "Zürich"}}
+  {"id": "gobugfree", "name": "GObugfree AG", "url": "https://gobugfree.com/jobs", "kind": "pages", "options": {"match": "/open-position-", "location": "Zürich"}},
+  {"id": "goldbach", "name": "Goldbach", "url": "https://jobs.goldbach.com/", "kind": "feeds", "options": {"provider": "teamtailor", "feed_url": "https://jobs.goldbach.com/jobs.json"}}
 ]

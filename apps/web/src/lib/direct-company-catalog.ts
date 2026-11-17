@@ -4253,6 +4253,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "goldbach",
+    name: "Goldbach",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.goldbach.com/",
+    logoSrc: "/company-logos/goldbach.svg",
+    logoAlt: "Goldbach initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
