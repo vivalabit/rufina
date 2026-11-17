@@ -4083,6 +4083,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "efg_international",
+    name: "EFG International",
+    zurichGroup: "catalog",
+    careersUrl: "https://fa-eqai-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs?location=Switzerland&locationId=300000000425282&locationLevel=country&mode=location",
+    logoSrc: "/company-logos/efg_international.svg",
+    logoAlt: "EFG International initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
