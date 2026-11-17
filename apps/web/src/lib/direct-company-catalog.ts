@@ -4163,6 +4163,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "farner",
+    name: "Farner",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.farner.ch/de/jobs/",
+    logoSrc: "/company-logos/farner.svg",
+    logoAlt: "Farner initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
