@@ -432,6 +432,7 @@ vacancy-search API key.
 | DXC Technology | [Careers](https://careers.dxc.com/) | Dxc vacancy catalog |
 | EF Education First | [Careers](https://careers.ef.com/locations/europe/zurich/) | Oracle vacancy catalog |
 | EFG International | [Careers](https://fa-eqai-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs?location=Switzerland&locationId=300000000425282&locationLevel=country&mode=location) | Oracle vacancy catalog |
+| Energie 360° | [Careers](https://www.energie360.ch/de/arbeiten-bei-energie-360/jobs/) | Official vacancy listings and detailed job postings |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

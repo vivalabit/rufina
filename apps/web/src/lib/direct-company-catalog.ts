@@ -4093,6 +4093,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "energie_360",
+    name: "Energie 360°",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.energie360.ch/de/arbeiten-bei-energie-360/jobs/",
+    logoSrc: "/company-logos/energie_360.svg",
+    logoAlt: "Energie 360° initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

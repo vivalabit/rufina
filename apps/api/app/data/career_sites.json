@@ -240,5 +240,6 @@
   {"id": "dq_solutions", "name": "DQ Solutions", "url": "https://www.dq-solutions.ch/de/unternehmen/stellenangebote/dq-als-arbeitgeber", "kind": "swiss", "options": {"platform": "abacus", "portal_id": "e02b1376-9e42-4202-b5f7-e3161d5a9014"}},
   {"id": "dxc_technology", "name": "DXC Technology", "url": "https://careers.dxc.com/", "kind": "enterprise", "options": {"platform": "dxc"}},
   {"id": "ef_education_first", "name": "EF Education First", "url": "https://careers.ef.com/locations/europe/zurich/", "kind": "enterprise", "options": {"platform": "oracle", "board": "https://fa-evad-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ef/jobs"}},
-  {"id": "efg_international", "name": "EFG International", "url": "https://fa-eqai-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs?location=Switzerland&locationId=300000000425282&locationLevel=country&mode=location", "kind": "enterprise", "options": {"platform": "oracle"}}
+  {"id": "efg_international", "name": "EFG International", "url": "https://fa-eqai-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs?location=Switzerland&locationId=300000000425282&locationLevel=country&mode=location", "kind": "enterprise", "options": {"platform": "oracle"}},
+  {"id": "energie_360", "name": "Energie 360°", "url": "https://www.energie360.ch/de/arbeiten-bei-energie-360/jobs/", "kind": "pages", "options": {"links": "u-job-card[href]", "match": "/jobs/\\d+", "body": "article", "location": "Zürich"}}
 ]
