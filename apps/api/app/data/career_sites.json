@@ -258,5 +258,6 @@
   {"id": "glattwerk", "name": "Glattwerk AG", "url": "https://www.glattwerk.ch/ueber-uns/jobs", "kind": "pages", "options": {"match": "/docs/.*\\.pdf", "use_label": true, "location": "Dübendorf"}},
   {"id": "gobugfree", "name": "GObugfree AG", "url": "https://gobugfree.com/jobs", "kind": "pages", "options": {"match": "/open-position-", "location": "Zürich"}},
   {"id": "goldbach", "name": "Goldbach", "url": "https://jobs.goldbach.com/", "kind": "feeds", "options": {"provider": "teamtailor", "feed_url": "https://jobs.goldbach.com/jobs.json"}},
-  {"id": "gotom", "name": "goTom AG", "url": "https://gotom.io/about-us/career-opportunities/", "kind": "swiss", "options": {"platform": "join", "code": "gotom"}}
+  {"id": "gotom", "name": "goTom AG", "url": "https://gotom.io/about-us/career-opportunities/", "kind": "swiss", "options": {"platform": "join", "code": "gotom"}},
+  {"id": "helmedica_ag_rockethealth", "name": "helmedica AG / Rockethealth", "url": "https://helmedica.com/ueber-uns/jobs/", "kind": "pages", "options": {"structured": true, "empty": "keine offenen Stellen"}}
 ]

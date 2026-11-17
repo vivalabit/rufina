@@ -450,6 +450,7 @@ vacancy-search API key.
 | GObugfree AG | [Careers](https://gobugfree.com/jobs) | Official vacancy listings and detailed job postings |
 | Goldbach | [Careers](https://jobs.goldbach.com/) | Teamtailor vacancy catalog |
 | goTom AG | [Careers](https://gotom.io/about-us/career-opportunities/) | JOIN vacancy catalog |
+| helmedica AG / Rockethealth | [Careers](https://helmedica.com/ueber-uns/jobs/) | Confirmed empty board. Monitors for structured JobPosting data |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

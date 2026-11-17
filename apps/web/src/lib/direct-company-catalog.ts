@@ -4273,6 +4273,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "helmedica_ag_rockethealth",
+    name: "helmedica AG / Rockethealth",
+    zurichGroup: "watch",
+    careersUrl: "https://helmedica.com/ueber-uns/jobs/",
+    logoSrc: "/company-logos/helmedica_ag_rockethealth.svg",
+    logoAlt: "helmedica AG / Rockethealth initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
