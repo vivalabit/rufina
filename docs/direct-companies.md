@@ -433,6 +433,7 @@ vacancy-search API key.
 | EF Education First | [Careers](https://careers.ef.com/locations/europe/zurich/) | Oracle vacancy catalog |
 | EFG International | [Careers](https://fa-eqai-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs?location=Switzerland&locationId=300000000425282&locationLevel=country&mode=location) | Oracle vacancy catalog |
 | Energie 360° | [Careers](https://www.energie360.ch/de/arbeiten-bei-energie-360/jobs/) | Official vacancy listings and detailed job postings |
+| eqipe GmbH | [Careers](https://eqipe.ch/de/jobs/) | Confirmed empty board. Monitors for structured JobPosting data |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

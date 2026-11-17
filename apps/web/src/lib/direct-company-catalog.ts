@@ -4103,6 +4103,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "eqipe",
+    name: "eqipe GmbH",
+    zurichGroup: "watch",
+    careersUrl: "https://eqipe.ch/de/jobs/",
+    logoSrc: "/company-logos/eqipe.svg",
+    logoAlt: "eqipe GmbH initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
