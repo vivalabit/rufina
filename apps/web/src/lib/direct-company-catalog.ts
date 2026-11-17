@@ -4173,6 +4173,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "fenaco",
+    name: "fenaco",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.fenaco.com/karriere/offene-stellen",
+    logoSrc: "/company-logos/fenaco.svg",
+    logoAlt: "fenaco initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
