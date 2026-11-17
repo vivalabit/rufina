@@ -4133,6 +4133,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "evenito",
+    name: "evenito AG",
+    zurichGroup: "watch",
+    careersUrl: "https://evenito.com/unternehmen/karriere",
+    logoSrc: "/company-logos/evenito.svg",
+    logoAlt: "evenito AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
