@@ -4213,6 +4213,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "gategroup",
+    name: "gategroup",
+    zurichGroup: "watch",
+    careersUrl: "https://www.gategroup.com/careers/",
+    logoSrc: "/company-logos/gategroup.svg",
+    logoAlt: "gategroup initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
