@@ -249,5 +249,6 @@
   {"id": "exeon_analytics", "name": "Exeon Analytics AG", "url": "https://exeon.com/careers/", "kind": "feeds", "options": {"provider": "recruitee", "feed_url": "https://exeon.recruitee.com/api/offers/"}},
   {"id": "eyevip_cloud", "name": "eyevip cloud AG", "url": "https://eyevip.com/de/jobs", "kind": "pages", "options": {"match": "^/jobs/[^/?]+", "listing": "https://eyevip.com/sitemap.xml", "sitemap": true, "location": "Zürich"}},
   {"id": "farner", "name": "Farner", "url": "https://www.farner.ch/de/jobs/", "kind": "pages", "options": {"match": "/de/jobs/[^?#]", "location_pattern": "(?:Farner|BlueGlass Interactive) (Basel|Zürich|Bern|Genève|Lausanne|St. Gallen)", "location": "Switzerland"}},
-  {"id": "fenaco", "name": "fenaco", "url": "https://www.fenaco.com/karriere/offene-stellen", "kind": "swiss", "options": {"platform": "prospective", "code": "1001859", "region_field": "20"}}
+  {"id": "fenaco", "name": "fenaco", "url": "https://www.fenaco.com/karriere/offene-stellen", "kind": "swiss", "options": {"platform": "prospective", "code": "1001859", "region_field": "20"}},
+  {"id": "ferag", "name": "Ferag", "url": "https://www.ferag.com/company/career/", "kind": "swiss", "options": {"platform": "umantis", "board": "https://recruitingapp-2970.umantis.com/Jobs/1?lang=ger&CompanyID=1&DesignID=00", "location": "Hinwil"}}
 ]

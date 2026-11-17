@@ -4183,6 +4183,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "ferag",
+    name: "Ferag",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.ferag.com/company/career/",
+    logoSrc: "/company-logos/ferag.svg",
+    logoAlt: "Ferag initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

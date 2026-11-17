@@ -441,6 +441,7 @@ vacancy-search API key.
 | eyevip cloud AG | [Careers](https://eyevip.com/de/jobs) | Employer XML sitemap and vacancy pages |
 | Farner | [Careers](https://www.farner.ch/de/jobs/) | Official vacancy listings and detailed job postings |
 | fenaco | [Careers](https://www.fenaco.com/karriere/offene-stellen) | Prospective vacancy catalog |
+| Ferag | [Careers](https://www.ferag.com/company/career/) | Umantis vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
