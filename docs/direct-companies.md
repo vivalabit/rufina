@@ -442,6 +442,7 @@ vacancy-search API key.
 | Farner | [Careers](https://www.farner.ch/de/jobs/) | Official vacancy listings and detailed job postings |
 | fenaco | [Careers](https://www.fenaco.com/karriere/offene-stellen) | Prospective vacancy catalog |
 | Ferag | [Careers](https://www.ferag.com/company/career/) | Umantis vacancy catalog |
+| FireStorm ISP GmbH | [Careers](https://www.firestorm.ch/offene-stellen/) | Embedded vacancy cards with individual text links |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

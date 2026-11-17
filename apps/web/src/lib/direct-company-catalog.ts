@@ -4193,6 +4193,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "firestorm_isp",
+    name: "FireStorm ISP GmbH",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.firestorm.ch/offene-stellen/",
+    logoSrc: "/company-logos/firestorm_isp.svg",
+    logoAlt: "FireStorm ISP GmbH initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
