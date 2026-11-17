@@ -251,5 +251,6 @@
   {"id": "farner", "name": "Farner", "url": "https://www.farner.ch/de/jobs/", "kind": "pages", "options": {"match": "/de/jobs/[^?#]", "location_pattern": "(?:Farner|BlueGlass Interactive) (Basel|Zürich|Bern|Genève|Lausanne|St. Gallen)", "location": "Switzerland"}},
   {"id": "fenaco", "name": "fenaco", "url": "https://www.fenaco.com/karriere/offene-stellen", "kind": "swiss", "options": {"platform": "prospective", "code": "1001859", "region_field": "20"}},
   {"id": "ferag", "name": "Ferag", "url": "https://www.ferag.com/company/career/", "kind": "swiss", "options": {"platform": "umantis", "board": "https://recruitingapp-2970.umantis.com/Jobs/1?lang=ger&CompanyID=1&DesignID=00", "location": "Hinwil"}},
-  {"id": "firestorm_isp", "name": "FireStorm ISP GmbH", "url": "https://www.firestorm.ch/offene-stellen/", "kind": "pages", "options": {"cards": ".entry-content > .vc_row", "title": "h2", "label": "EFZ", "location": "Tann"}}
+  {"id": "firestorm_isp", "name": "FireStorm ISP GmbH", "url": "https://www.firestorm.ch/offene-stellen/", "kind": "pages", "options": {"cards": ".entry-content > .vc_row", "title": "h2", "label": "EFZ", "location": "Tann"}},
+  {"id": "futurae_technologies", "name": "Futurae Technologies", "url": "https://www.futurae.com/careers/", "kind": "pages", "options": {"structured": true, "empty": "No open positions at the moment", "listing": "https://jobs.leapsome.com/futurae-technologies"}}
 ]

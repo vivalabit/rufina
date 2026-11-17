@@ -4203,6 +4203,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "futurae_technologies",
+    name: "Futurae Technologies",
+    zurichGroup: "watch",
+    careersUrl: "https://www.futurae.com/careers/",
+    logoSrc: "/company-logos/futurae_technologies.svg",
+    logoAlt: "Futurae Technologies initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
