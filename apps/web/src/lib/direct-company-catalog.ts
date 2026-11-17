@@ -4233,6 +4233,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "glattwerk",
+    name: "Glattwerk AG",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.glattwerk.ch/ueber-uns/jobs",
+    logoSrc: "/company-logos/glattwerk.svg",
+    logoAlt: "Glattwerk AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

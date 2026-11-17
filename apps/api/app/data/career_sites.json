@@ -254,5 +254,6 @@
   {"id": "firestorm_isp", "name": "FireStorm ISP GmbH", "url": "https://www.firestorm.ch/offene-stellen/", "kind": "pages", "options": {"cards": ".entry-content > .vc_row", "title": "h2", "label": "EFZ", "location": "Tann"}},
   {"id": "futurae_technologies", "name": "Futurae Technologies", "url": "https://www.futurae.com/careers/", "kind": "pages", "options": {"structured": true, "empty": "No open positions at the moment", "listing": "https://jobs.leapsome.com/futurae-technologies"}},
   {"id": "gategroup", "name": "gategroup", "url": "https://www.gategroup.com/careers/", "kind": "enterprise", "options": {"platform": "workday", "board": "https://gategroup.wd3.myworkdayjobs.com/GateGroup_External_Careers"}},
-  {"id": "gemeinde_horgen", "name": "Gemeinde Horgen", "url": "https://jobs.horgen.ch/stellenangebote.html", "kind": "pages", "options": {"match": "-j\\d+\\.html"}}
+  {"id": "gemeinde_horgen", "name": "Gemeinde Horgen", "url": "https://jobs.horgen.ch/stellenangebote.html", "kind": "pages", "options": {"match": "-j\\d+\\.html"}},
+  {"id": "glattwerk", "name": "Glattwerk AG", "url": "https://www.glattwerk.ch/ueber-uns/jobs", "kind": "pages", "options": {"match": "/docs/.*\\.pdf", "use_label": true, "location": "Dübendorf"}}
 ]
