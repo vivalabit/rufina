@@ -437,6 +437,7 @@ vacancy-search API key.
 | Ergonomics AG | [Careers](https://www.ergonomics.ch/front-page/home/jobs/) | Official vacancy listings and detailed job postings |
 | Escola GmbH | [Careers](https://www.escola.ch/jobs) | JOIN vacancy catalog |
 | evenito AG | [Careers](https://evenito.com/unternehmen/karriere) | JOIN vacancy catalog |
+| Exeon Analytics AG | [Careers](https://exeon.com/careers/) | Recruitee vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

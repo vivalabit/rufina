@@ -4143,6 +4143,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "exeon_analytics",
+    name: "Exeon Analytics AG",
+    zurichGroup: "catalog",
+    careersUrl: "https://exeon.com/careers/",
+    logoSrc: "/company-logos/exeon_analytics.svg",
+    logoAlt: "Exeon Analytics AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
