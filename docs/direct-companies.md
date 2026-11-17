@@ -438,6 +438,7 @@ vacancy-search API key.
 | Escola GmbH | [Careers](https://www.escola.ch/jobs) | JOIN vacancy catalog |
 | evenito AG | [Careers](https://evenito.com/unternehmen/karriere) | JOIN vacancy catalog |
 | Exeon Analytics AG | [Careers](https://exeon.com/careers/) | Recruitee vacancy catalog |
+| eyevip cloud AG | [Careers](https://eyevip.com/de/jobs) | Employer XML sitemap and vacancy pages |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

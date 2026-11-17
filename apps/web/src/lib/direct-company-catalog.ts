@@ -4153,6 +4153,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "eyevip_cloud",
+    name: "eyevip cloud AG",
+    zurichGroup: "catalog",
+    careersUrl: "https://eyevip.com/de/jobs",
+    logoSrc: "/company-logos/eyevip_cloud.svg",
+    logoAlt: "eyevip cloud AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
