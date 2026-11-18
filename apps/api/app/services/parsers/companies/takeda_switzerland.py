@@ -14,6 +14,7 @@ from scrapling import Selector
 
 from app.models.parsers import LinkedInSearchRequest, ParsedJob, ParserSearchResponse
 from app.services.parsers.companies.base import DirectCompanyRequestError
+from app.services.parsers.scrapling_client import ScraplingClient
 
 TAKEDA_SWITZERLAND_JOBS_BASE_URL = "https://jobs.takeda.com/search-jobs"
 TAKEDA_ORGANIZATION_ID = "1113"
@@ -72,7 +73,7 @@ class TakedaSwitzerlandJobsParser:
 
     def search(self, request: LinkedInSearchRequest) -> ParserSearchResponse:
         try:
-            with httpx.Client(
+            with ScraplingClient(
                 headers={
                     **TAKEDA_HEADERS,
                     "Origin": self.site_origin,
