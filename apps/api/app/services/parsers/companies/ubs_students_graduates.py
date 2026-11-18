@@ -15,6 +15,7 @@ from scrapling import Selector
 
 from app.models.parsers import LinkedInSearchRequest, ParsedJob, ParserSearchResponse
 from app.services.parsers.companies.base import DirectCompanyRequestError
+from app.services.parsers.scrapling_client import ScraplingClient
 
 UBS_STUDENTS_GRADUATES_BASE_URL = (
     "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?"
@@ -70,7 +71,7 @@ class UbsStudentsGraduatesJobsParser:
     def search(self, request: LinkedInSearchRequest) -> ParserSearchResponse:
         request_url = self.base_url.split("#", maxsplit=1)[0]
         try:
-            with httpx.Client(
+            with ScraplingClient(
                 headers=UBS_HEADERS,
                 timeout=self.timeout_seconds,
                 follow_redirects=True,
