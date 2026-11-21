@@ -4383,6 +4383,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "ivaris",
+    name: "Ivaris AG",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.ivaris.ch/ueber-uns/stellenangebote/",
+    logoSrc: "/company-logos/ivaris.svg",
+    logoAlt: "Ivaris AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
