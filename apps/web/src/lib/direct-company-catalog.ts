@@ -4283,6 +4283,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "hosttech",
+    name: "hosttech GmbH",
+    zurichGroup: "watch",
+    careersUrl: "https://www.hosttech.ch/unternehmen/jobs/",
+    logoSrc: "/company-logos/hosttech.svg",
+    logoAlt: "hosttech GmbH initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
