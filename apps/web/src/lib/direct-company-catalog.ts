@@ -4333,6 +4333,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "hfh",
+    name: "Interkantonale Hochschule für Heilpädagogik (HfH)",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.hfh.ch/ueber-uns/teil-der-hfh-werden",
+    logoSrc: "/company-logos/hfh.svg",
+    logoAlt: "Interkantonale Hochschule für Heilpädagogik (HfH) initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
