@@ -4353,6 +4353,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "inware",
+    name: "Inware AG",
+    zurichGroup: "watch",
+    careersUrl: "https://www.inware.ch/de/talentsuche",
+    logoSrc: "/company-logos/inware.svg",
+    logoAlt: "Inware AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
