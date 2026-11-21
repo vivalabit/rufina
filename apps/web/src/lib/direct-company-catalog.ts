@@ -4403,6 +4403,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "j_p_morgan",
+    name: "J.P. Morgan",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.jpmorganchase.com/careers/explore-opportunities",
+    logoSrc: "/company-logos/j_p_morgan.svg",
+    logoAlt: "J.P. Morgan initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
