@@ -457,6 +457,7 @@ vacancy-search API key.
 | inaffect AG | [Careers](https://www.inaffect.net/de/jobs) | Official vacancy listings and detailed job postings |
 | Infosys Consulting Europe | [Careers](https://apply.workable.com/infosys-consulting-europe/) | Workable vacancy catalog |
 | Interkantonale Hochschule für Heilpädagogik (HfH) | [Careers](https://www.hfh.ch/ueber-uns/teil-der-hfh-werden) | Refline vacancy catalog |
+| Inventage | [Careers](https://inventage.com/menschen/bewerberinfos) | Official vacancy listings and detailed job postings |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

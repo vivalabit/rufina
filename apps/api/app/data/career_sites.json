@@ -265,5 +265,6 @@
   {"id": "igeeks", "name": "igeeks AG", "url": "https://www.igeeks.ch/karriere/", "kind": "boards", "options": {"platform": "zoho", "board": "https://igeeks.zohorecruit.eu/jobs/Careers"}},
   {"id": "inaffect", "name": "inaffect AG", "url": "https://www.inaffect.net/de/jobs", "kind": "pages", "options": {"match": "/docs/jobs/.*technische.*\\.pdf", "line": 1, "location": "Zürich"}},
   {"id": "infosys_consulting_europe", "name": "Infosys Consulting Europe", "url": "https://apply.workable.com/infosys-consulting-europe/", "kind": "feeds", "options": {"provider": "workable", "feed_url": "https://apply.workable.com/api/v1/widget/accounts/infosys-consulting-europe"}},
-  {"id": "hfh", "name": "Interkantonale Hochschule für Heilpädagogik (HfH)", "url": "https://www.hfh.ch/ueber-uns/teil-der-hfh-werden", "kind": "swiss", "options": {"platform": "refline", "code": "551842"}}
+  {"id": "hfh", "name": "Interkantonale Hochschule für Heilpädagogik (HfH)", "url": "https://www.hfh.ch/ueber-uns/teil-der-hfh-werden", "kind": "swiss", "options": {"platform": "refline", "code": "551842"}},
+  {"id": "inventage", "name": "Inventage", "url": "https://inventage.com/menschen/bewerberinfos", "kind": "pages", "options": {"match": "/menschen/bewerberinfos/[^?#]", "location": "Zürich"}}
 ]

@@ -4343,6 +4343,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "inventage",
+    name: "Inventage",
+    zurichGroup: "catalog",
+    careersUrl: "https://inventage.com/menschen/bewerberinfos",
+    logoSrc: "/company-logos/inventage.svg",
+    logoAlt: "Inventage initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
