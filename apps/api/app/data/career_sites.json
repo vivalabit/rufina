@@ -272,5 +272,6 @@
   {"id": "it_logix", "name": "IT-Logix", "url": "https://www.it-logix.ch/de/karriere/jobs", "kind": "pages", "options": {"match": "/karriere/jobs/[^/]+", "empty": "Leider haben wir aktuell keine Stelle zu besetzen"}},
   {"id": "ivaris", "name": "Ivaris AG", "url": "https://www.ivaris.ch/ueber-uns/stellenangebote/", "kind": "pages", "options": {"match": "/stellenangebote/[^?#]", "location": "Wallisellen"}},
   {"id": "iway", "name": "iWay AG", "url": "https://www.iway.ch/ueber-iway/offene-stellen/", "kind": "boards", "options": {"platform": "ostendis", "job_host": "jobs.iway.ch"}},
-  {"id": "j_p_morgan", "name": "J.P. Morgan", "url": "https://www.jpmorganchase.com/careers/explore-opportunities", "kind": "enterprise", "options": {"platform": "oracle", "board": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs"}}
+  {"id": "j_p_morgan", "name": "J.P. Morgan", "url": "https://www.jpmorganchase.com/careers/explore-opportunities", "kind": "enterprise", "options": {"platform": "oracle", "board": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs"}},
+  {"id": "jamtech", "name": "JAMTech GmbH", "url": "https://jamtech.ch/careers/", "kind": "pages", "options": {"structured": true, "empty": "pas de poste à pourvoir"}}
 ]

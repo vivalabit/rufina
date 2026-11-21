@@ -4413,6 +4413,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "jamtech",
+    name: "JAMTech GmbH",
+    zurichGroup: "watch",
+    careersUrl: "https://jamtech.ch/careers/",
+    logoSrc: "/company-logos/jamtech.svg",
+    logoAlt: "JAMTech GmbH initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
