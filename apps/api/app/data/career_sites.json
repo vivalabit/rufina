@@ -263,5 +263,6 @@
   {"id": "hosttech", "name": "hosttech GmbH", "url": "https://www.hosttech.ch/unternehmen/jobs/", "kind": "pages", "options": {"structured": true, "empty": "keine Stellenangebote offen"}},
   {"id": "houzy_swiss_digital_home", "name": "Houzy / swiss digital home", "url": "https://join.com/companies/houzy", "kind": "swiss", "options": {"platform": "join", "code": "houzy"}},
   {"id": "igeeks", "name": "igeeks AG", "url": "https://www.igeeks.ch/karriere/", "kind": "boards", "options": {"platform": "zoho", "board": "https://igeeks.zohorecruit.eu/jobs/Careers"}},
-  {"id": "inaffect", "name": "inaffect AG", "url": "https://www.inaffect.net/de/jobs", "kind": "pages", "options": {"match": "/docs/jobs/.*technische.*\\.pdf", "line": 1, "location": "Zürich"}}
+  {"id": "inaffect", "name": "inaffect AG", "url": "https://www.inaffect.net/de/jobs", "kind": "pages", "options": {"match": "/docs/jobs/.*technische.*\\.pdf", "line": 1, "location": "Zürich"}},
+  {"id": "infosys_consulting_europe", "name": "Infosys Consulting Europe", "url": "https://apply.workable.com/infosys-consulting-europe/", "kind": "feeds", "options": {"provider": "workable", "feed_url": "https://apply.workable.com/api/v1/widget/accounts/infosys-consulting-europe"}}
 ]

@@ -4323,6 +4323,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "infosys_consulting_europe",
+    name: "Infosys Consulting Europe",
+    zurichGroup: "watch",
+    careersUrl: "https://apply.workable.com/infosys-consulting-europe/",
+    logoSrc: "/company-logos/infosys_consulting_europe.svg",
+    logoAlt: "Infosys Consulting Europe initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

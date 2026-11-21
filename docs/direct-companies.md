@@ -455,6 +455,7 @@ vacancy-search API key.
 | Houzy / swiss digital home | [Careers](https://join.com/companies/houzy) | JOIN vacancy catalog |
 | igeeks AG | [Careers](https://www.igeeks.ch/karriere/) | Zoho vacancy catalog |
 | inaffect AG | [Careers](https://www.inaffect.net/de/jobs) | Official vacancy listings and detailed job postings |
+| Infosys Consulting Europe | [Careers](https://apply.workable.com/infosys-consulting-europe/) | Workable vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
