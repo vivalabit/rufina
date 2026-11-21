@@ -459,6 +459,7 @@ vacancy-search API key.
 | Interkantonale Hochschule für Heilpädagogik (HfH) | [Careers](https://www.hfh.ch/ueber-uns/teil-der-hfh-werden) | Refline vacancy catalog |
 | Inventage | [Careers](https://inventage.com/menschen/bewerberinfos) | Official vacancy listings and detailed job postings |
 | Inware AG | [Careers](https://www.inware.ch/de/talentsuche) | Confirmed empty board. Monitors for structured JobPosting data |
+| iSource | [Careers](https://isource.ch/jobs/) | Official vacancy listings and detailed job postings |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

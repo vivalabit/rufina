@@ -4363,6 +4363,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "isource",
+    name: "iSource",
+    zurichGroup: "watch",
+    careersUrl: "https://isource.ch/jobs/",
+    logoSrc: "/company-logos/isource.svg",
+    logoAlt: "iSource initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

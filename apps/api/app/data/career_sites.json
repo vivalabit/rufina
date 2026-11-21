@@ -267,5 +267,6 @@
   {"id": "infosys_consulting_europe", "name": "Infosys Consulting Europe", "url": "https://apply.workable.com/infosys-consulting-europe/", "kind": "feeds", "options": {"provider": "workable", "feed_url": "https://apply.workable.com/api/v1/widget/accounts/infosys-consulting-europe"}},
   {"id": "hfh", "name": "Interkantonale Hochschule für Heilpädagogik (HfH)", "url": "https://www.hfh.ch/ueber-uns/teil-der-hfh-werden", "kind": "swiss", "options": {"platform": "refline", "code": "551842"}},
   {"id": "inventage", "name": "Inventage", "url": "https://inventage.com/menschen/bewerberinfos", "kind": "pages", "options": {"match": "/menschen/bewerberinfos/[^?#]", "location": "Zürich"}},
-  {"id": "inware", "name": "Inware AG", "url": "https://www.inware.ch/de/talentsuche", "kind": "pages", "options": {"structured": true, "empty": "alle (?:unsere )?Stellen besetzt"}}
+  {"id": "inware", "name": "Inware AG", "url": "https://www.inware.ch/de/talentsuche", "kind": "pages", "options": {"structured": true, "empty": "alle (?:unsere )?Stellen besetzt"}},
+  {"id": "isource", "name": "iSource", "url": "https://isource.ch/jobs/", "kind": "pages", "options": {"links": "a.b-sht-jobs__entry", "empty": "Jobprofil Spontanbewerbung", "location": "Switzerland"}}
 ]
