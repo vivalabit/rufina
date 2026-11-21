@@ -4293,6 +4293,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "houzy_swiss_digital_home",
+    name: "Houzy / swiss digital home",
+    zurichGroup: "catalog",
+    careersUrl: "https://join.com/companies/houzy",
+    logoSrc: "/company-logos/houzy_swiss_digital_home.svg",
+    logoAlt: "Houzy / swiss digital home initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
