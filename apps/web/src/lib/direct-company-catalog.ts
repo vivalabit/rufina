@@ -4313,6 +4313,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "inaffect",
+    name: "inaffect AG",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.inaffect.net/de/jobs",
+    logoSrc: "/company-logos/inaffect.svg",
+    logoAlt: "inaffect AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

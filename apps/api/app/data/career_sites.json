@@ -262,5 +262,6 @@
   {"id": "helmedica_ag_rockethealth", "name": "helmedica AG / Rockethealth", "url": "https://helmedica.com/ueber-uns/jobs/", "kind": "pages", "options": {"structured": true, "empty": "keine offenen Stellen"}},
   {"id": "hosttech", "name": "hosttech GmbH", "url": "https://www.hosttech.ch/unternehmen/jobs/", "kind": "pages", "options": {"structured": true, "empty": "keine Stellenangebote offen"}},
   {"id": "houzy_swiss_digital_home", "name": "Houzy / swiss digital home", "url": "https://join.com/companies/houzy", "kind": "swiss", "options": {"platform": "join", "code": "houzy"}},
-  {"id": "igeeks", "name": "igeeks AG", "url": "https://www.igeeks.ch/karriere/", "kind": "boards", "options": {"platform": "zoho", "board": "https://igeeks.zohorecruit.eu/jobs/Careers"}}
+  {"id": "igeeks", "name": "igeeks AG", "url": "https://www.igeeks.ch/karriere/", "kind": "boards", "options": {"platform": "zoho", "board": "https://igeeks.zohorecruit.eu/jobs/Careers"}},
+  {"id": "inaffect", "name": "inaffect AG", "url": "https://www.inaffect.net/de/jobs", "kind": "pages", "options": {"match": "/docs/jobs/.*technische.*\\.pdf", "line": 1, "location": "Zürich"}}
 ]

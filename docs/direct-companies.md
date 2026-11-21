@@ -454,6 +454,7 @@ vacancy-search API key.
 | hosttech GmbH | [Careers](https://www.hosttech.ch/unternehmen/jobs/) | Confirmed empty board. Monitors for structured JobPosting data |
 | Houzy / swiss digital home | [Careers](https://join.com/companies/houzy) | JOIN vacancy catalog |
 | igeeks AG | [Careers](https://www.igeeks.ch/karriere/) | Zoho vacancy catalog |
+| inaffect AG | [Careers](https://www.inaffect.net/de/jobs) | Official vacancy listings and detailed job postings |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
