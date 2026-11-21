@@ -4303,6 +4303,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "igeeks",
+    name: "igeeks AG",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.igeeks.ch/karriere/",
+    logoSrc: "/company-logos/igeeks.svg",
+    logoAlt: "igeeks AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
