@@ -4393,6 +4393,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "iway",
+    name: "iWay AG",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.iway.ch/ueber-iway/offene-stellen/",
+    logoSrc: "/company-logos/iway.svg",
+    logoAlt: "iWay AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

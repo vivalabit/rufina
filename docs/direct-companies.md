@@ -462,6 +462,7 @@ vacancy-search API key.
 | iSource | [Careers](https://isource.ch/jobs/) | Official vacancy listings and detailed job postings |
 | IT-Logix | [Careers](https://www.it-logix.ch/de/karriere/jobs) | Official vacancy listings and detailed job postings |
 | Ivaris AG | [Careers](https://www.ivaris.ch/ueber-uns/stellenangebote/) | Official vacancy listings and detailed job postings |
+| iWay AG | [Careers](https://www.iway.ch/ueber-iway/offene-stellen/) | Ostendis vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

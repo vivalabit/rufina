@@ -270,5 +270,6 @@
   {"id": "inware", "name": "Inware AG", "url": "https://www.inware.ch/de/talentsuche", "kind": "pages", "options": {"structured": true, "empty": "alle (?:unsere )?Stellen besetzt"}},
   {"id": "isource", "name": "iSource", "url": "https://isource.ch/jobs/", "kind": "pages", "options": {"links": "a.b-sht-jobs__entry", "empty": "Jobprofil Spontanbewerbung", "location": "Switzerland"}},
   {"id": "it_logix", "name": "IT-Logix", "url": "https://www.it-logix.ch/de/karriere/jobs", "kind": "pages", "options": {"match": "/karriere/jobs/[^/]+", "empty": "Leider haben wir aktuell keine Stelle zu besetzen"}},
-  {"id": "ivaris", "name": "Ivaris AG", "url": "https://www.ivaris.ch/ueber-uns/stellenangebote/", "kind": "pages", "options": {"match": "/stellenangebote/[^?#]", "location": "Wallisellen"}}
+  {"id": "ivaris", "name": "Ivaris AG", "url": "https://www.ivaris.ch/ueber-uns/stellenangebote/", "kind": "pages", "options": {"match": "/stellenangebote/[^?#]", "location": "Wallisellen"}},
+  {"id": "iway", "name": "iWay AG", "url": "https://www.iway.ch/ueber-iway/offene-stellen/", "kind": "boards", "options": {"platform": "ostendis", "job_host": "jobs.iway.ch"}}
 ]
