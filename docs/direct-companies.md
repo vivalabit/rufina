@@ -465,6 +465,7 @@ vacancy-search API key.
 | iWay AG | [Careers](https://www.iway.ch/ueber-iway/offene-stellen/) | Ostendis vacancy catalog |
 | J.P. Morgan | [Careers](https://www.jpmorganchase.com/careers/explore-opportunities) | Oracle vacancy catalog |
 | JAMTech GmbH | [Careers](https://jamtech.ch/careers/) | Confirmed empty board. Monitors for structured JobPosting data |
+| JANZZ AG | [Careers](https://janzz.technology/join-our-team/) | Embedded vacancy cards with individual text links |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

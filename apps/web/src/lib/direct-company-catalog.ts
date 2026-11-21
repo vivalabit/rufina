@@ -4423,6 +4423,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "janzz",
+    name: "JANZZ AG",
+    zurichGroup: "catalog",
+    careersUrl: "https://janzz.technology/join-our-team/",
+    logoSrc: "/company-logos/janzz.svg",
+    logoAlt: "JANZZ AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
