@@ -4373,6 +4373,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "it_logix",
+    name: "IT-Logix",
+    zurichGroup: "watch",
+    careersUrl: "https://www.it-logix.ch/de/karriere/jobs",
+    logoSrc: "/company-logos/it_logix.svg",
+    logoAlt: "IT-Logix initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
