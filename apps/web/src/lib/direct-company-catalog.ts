@@ -4483,6 +4483,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "kreativ_media",
+    name: "Kreativ Media GmbH",
+    zurichGroup: "watch",
+    careersUrl: "https://www.kreativmedia.ch/de/ueber/jobs/",
+    logoSrc: "/company-logos/kreativ_media.svg",
+    logoAlt: "Kreativ Media GmbH initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
