@@ -4533,6 +4533,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "localstack",
+    name: "LocalStack",
+    zurichGroup: "watch",
+    careersUrl: "https://jobs.ashbyhq.com/localstack",
+    logoSrc: "/company-logos/localstack.svg",
+    logoAlt: "LocalStack initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

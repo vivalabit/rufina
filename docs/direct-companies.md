@@ -476,6 +476,7 @@ vacancy-search API key.
 | Lightly | [Careers](https://lightly.ai/careers) | JOIN vacancy catalog |
 | Liip | [Careers](https://jobs.liip.ch/) | Teamtailor vacancy catalog |
 | LimeFlight AG | [Careers](https://career.limeflight.com/) | Recruitee vacancy catalog |
+| LocalStack | [Careers](https://jobs.ashbyhq.com/localstack) | Ashby vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
