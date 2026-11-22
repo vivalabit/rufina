@@ -285,5 +285,6 @@
   {"id": "lightly", "name": "Lightly", "url": "https://lightly.ai/careers", "kind": "swiss", "options": {"platform": "join", "code": "lightly"}},
   {"id": "liip", "name": "Liip", "url": "https://jobs.liip.ch/", "kind": "feeds", "options": {"provider": "teamtailor", "feed_url": "https://jobs.liip.ch/jobs.json"}},
   {"id": "limeflight", "name": "LimeFlight AG", "url": "https://career.limeflight.com/", "kind": "feeds", "options": {"provider": "recruitee", "feed_url": "https://career.limeflight.com/api/offers/"}},
-  {"id": "localstack", "name": "LocalStack", "url": "https://jobs.ashbyhq.com/localstack", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/localstack"}}
+  {"id": "localstack", "name": "LocalStack", "url": "https://jobs.ashbyhq.com/localstack", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/localstack"}},
+  {"id": "logifleet", "name": "Logifleet AG", "url": "https://www.logifleet.ch/career", "kind": "pages", "options": {"structured": true, "empty": "Zurzeit gibt es keine offene Stelle", "listing": "https://www.logifleet.ch/career-positions"}}
 ]

@@ -477,6 +477,7 @@ vacancy-search API key.
 | Liip | [Careers](https://jobs.liip.ch/) | Teamtailor vacancy catalog |
 | LimeFlight AG | [Careers](https://career.limeflight.com/) | Recruitee vacancy catalog |
 | LocalStack | [Careers](https://jobs.ashbyhq.com/localstack) | Ashby vacancy catalog |
+| Logifleet AG | [Careers](https://www.logifleet.ch/career) | Confirmed empty board. Monitors for structured JobPosting data |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

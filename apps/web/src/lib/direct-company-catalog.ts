@@ -4543,6 +4543,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "logifleet",
+    name: "Logifleet AG",
+    zurichGroup: "watch",
+    careersUrl: "https://www.logifleet.ch/career",
+    logoSrc: "/company-logos/logifleet.svg",
+    logoAlt: "Logifleet AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
