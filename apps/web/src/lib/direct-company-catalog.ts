@@ -4443,6 +4443,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "jung_von_matt_limmat",
+    name: "Jung von Matt Limmat",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.jvm.ch/de/jobs",
+    logoSrc: "/company-logos/jung_von_matt_limmat.svg",
+    logoAlt: "Jung von Matt Limmat initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

@@ -275,5 +275,6 @@
   {"id": "j_p_morgan", "name": "J.P. Morgan", "url": "https://www.jpmorganchase.com/careers/explore-opportunities", "kind": "enterprise", "options": {"platform": "oracle", "board": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs"}},
   {"id": "jamtech", "name": "JAMTech GmbH", "url": "https://jamtech.ch/careers/", "kind": "pages", "options": {"structured": true, "empty": "pas de poste à pourvoir"}},
   {"id": "janzz", "name": "JANZZ AG", "url": "https://janzz.technology/join-our-team/", "kind": "pages", "options": {"cards": "div.avia_textblock:has(h3)", "title": "h3", "label": "^(?!.*(?:Indonesia|ambassador)).+", "location": "Zürich"}},
-  {"id": "jobcloud", "name": "JobCloud", "url": "https://careers.jobcloud.ch/en/vacancies/", "kind": "swiss", "options": {"platform": "dvinci", "board": "https://mycareer.jobcloud.ch/jobPublication/list.json"}}
+  {"id": "jobcloud", "name": "JobCloud", "url": "https://careers.jobcloud.ch/en/vacancies/", "kind": "swiss", "options": {"platform": "dvinci", "board": "https://mycareer.jobcloud.ch/jobPublication/list.json"}},
+  {"id": "jung_von_matt_limmat", "name": "Jung von Matt Limmat", "url": "https://www.jvm.ch/de/jobs", "kind": "pages", "options": {"match": "/de/jobs/[^?#]", "location": "Zürich"}}
 ]
