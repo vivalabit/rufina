@@ -4433,6 +4433,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "jobcloud",
+    name: "JobCloud",
+    zurichGroup: "catalog",
+    careersUrl: "https://careers.jobcloud.ch/en/vacancies/",
+    logoSrc: "/company-logos/jobcloud.svg",
+    logoAlt: "JobCloud initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
