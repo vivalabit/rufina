@@ -4513,6 +4513,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "liip",
+    name: "Liip",
+    zurichGroup: "watch",
+    careersUrl: "https://jobs.liip.ch/",
+    logoSrc: "/company-logos/liip.svg",
+    logoAlt: "Liip initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

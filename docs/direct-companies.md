@@ -474,6 +474,7 @@ vacancy-search API key.
 | Kreativ Media GmbH | [Careers](https://www.kreativmedia.ch/de/ueber/jobs/) | Official vacancy listings and detailed job postings |
 | Kuhn Rikon | [Careers](https://kuhnrikon.com/ch_de/ueber-uns/karriere-bei-kuhn-rikon/jobs) | Official vacancy listings and detailed job postings |
 | Lightly | [Careers](https://lightly.ai/careers) | JOIN vacancy catalog |
+| Liip | [Careers](https://jobs.liip.ch/) | Teamtailor vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
