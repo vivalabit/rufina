@@ -4573,6 +4573,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "medbase",
+    name: "Medbase",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.medbase.ch/",
+    logoSrc: "/company-logos/medbase.svg",
+    logoAlt: "Medbase initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

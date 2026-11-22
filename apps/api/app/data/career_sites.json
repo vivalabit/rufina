@@ -288,5 +288,6 @@
   {"id": "localstack", "name": "LocalStack", "url": "https://jobs.ashbyhq.com/localstack", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/localstack"}},
   {"id": "logifleet", "name": "Logifleet AG", "url": "https://www.logifleet.ch/career", "kind": "pages", "options": {"structured": true, "empty": "Zurzeit gibt es keine offene Stelle", "listing": "https://www.logifleet.ch/career-positions"}},
   {"id": "lowgile", "name": "Lowgile AG", "url": "https://lowgile.com/career", "kind": "pages", "options": {"match": "/careers/[^?#]", "location": "Mönchaltorf"}},
-  {"id": "magazine_zum_globus", "name": "Magazine zum Globus", "url": "https://karriere.globus.ch/", "kind": "pages", "options": {"listing": "https://jobs.globus.ch/stellenangebote.html", "match": "-de-j\\d+\\.html"}}
+  {"id": "magazine_zum_globus", "name": "Magazine zum Globus", "url": "https://karriere.globus.ch/", "kind": "pages", "options": {"listing": "https://jobs.globus.ch/stellenangebote.html", "match": "-de-j\\d+\\.html"}},
+  {"id": "medbase", "name": "Medbase", "url": "https://jobs.medbase.ch/", "kind": "enterprise", "options": {"platform": "workday", "board": "https://wd502.myworkdaysite.com/de-CH/recruiting/medbase/Medbase_jobs"}}
 ]
