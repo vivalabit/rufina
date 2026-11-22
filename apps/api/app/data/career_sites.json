@@ -278,5 +278,6 @@
   {"id": "jobcloud", "name": "JobCloud", "url": "https://careers.jobcloud.ch/en/vacancies/", "kind": "swiss", "options": {"platform": "dvinci", "board": "https://mycareer.jobcloud.ch/jobPublication/list.json"}},
   {"id": "jung_von_matt_limmat", "name": "Jung von Matt Limmat", "url": "https://www.jvm.ch/de/jobs", "kind": "pages", "options": {"match": "/de/jobs/[^?#]", "location": "Zürich"}},
   {"id": "ksw", "name": "Kantonsspital Winterthur (KSW)", "url": "https://www.ksw.ch/jobs-karriere/jobs/offene-stellen/", "kind": "swiss", "options": {"platform": "solique", "board": "https://live.solique.ch/ksw/", "location": "Winterthur"}},
-  {"id": "kardex", "name": "Kardex", "url": "https://kardex.wd103.myworkdayjobs.com/Kardex", "kind": "enterprise", "options": {"platform": "workday"}}
+  {"id": "kardex", "name": "Kardex", "url": "https://kardex.wd103.myworkdayjobs.com/Kardex", "kind": "enterprise", "options": {"platform": "workday"}},
+  {"id": "kistler", "name": "Kistler", "url": "https://www.kistler.com/CH/de/jobs?country=CH", "kind": "pages", "options": {"match": "/job/\\d+", "location": "Winterthur", "body": "kiep-job-detail"}}
 ]

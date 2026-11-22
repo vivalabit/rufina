@@ -4473,6 +4473,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "kistler",
+    name: "Kistler",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.kistler.com/CH/de/jobs?country=CH",
+    logoSrc: "/company-logos/kistler.svg",
+    logoAlt: "Kistler initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
