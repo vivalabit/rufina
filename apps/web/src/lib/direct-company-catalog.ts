@@ -4523,6 +4523,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "limeflight",
+    name: "LimeFlight AG",
+    zurichGroup: "catalog",
+    careersUrl: "https://career.limeflight.com/",
+    logoSrc: "/company-logos/limeflight.svg",
+    logoAlt: "LimeFlight AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

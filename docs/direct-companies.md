@@ -475,6 +475,7 @@ vacancy-search API key.
 | Kuhn Rikon | [Careers](https://kuhnrikon.com/ch_de/ueber-uns/karriere-bei-kuhn-rikon/jobs) | Official vacancy listings and detailed job postings |
 | Lightly | [Careers](https://lightly.ai/careers) | JOIN vacancy catalog |
 | Liip | [Careers](https://jobs.liip.ch/) | Teamtailor vacancy catalog |
+| LimeFlight AG | [Careers](https://career.limeflight.com/) | Recruitee vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

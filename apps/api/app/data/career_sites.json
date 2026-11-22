@@ -283,5 +283,6 @@
   {"id": "kreativ_media", "name": "Kreativ Media GmbH", "url": "https://www.kreativmedia.ch/de/ueber/jobs/", "kind": "pages", "options": {"match": "/de/ueber/jobs/[^?#]", "location": "Zürich", "exclude": "administration", "empty": "Aktuell sind leider keine Stellen offen"}},
   {"id": "kuhn_rikon", "name": "Kuhn Rikon", "url": "https://kuhnrikon.com/ch_de/ueber-uns/karriere-bei-kuhn-rikon/jobs", "kind": "pages", "options": {"listing": "https://my.jobalino.ch/jobExternalList/de/kuhn-rikon", "match": "/job/de/"}},
   {"id": "lightly", "name": "Lightly", "url": "https://lightly.ai/careers", "kind": "swiss", "options": {"platform": "join", "code": "lightly"}},
-  {"id": "liip", "name": "Liip", "url": "https://jobs.liip.ch/", "kind": "feeds", "options": {"provider": "teamtailor", "feed_url": "https://jobs.liip.ch/jobs.json"}}
+  {"id": "liip", "name": "Liip", "url": "https://jobs.liip.ch/", "kind": "feeds", "options": {"provider": "teamtailor", "feed_url": "https://jobs.liip.ch/jobs.json"}},
+  {"id": "limeflight", "name": "LimeFlight AG", "url": "https://career.limeflight.com/", "kind": "feeds", "options": {"provider": "recruitee", "feed_url": "https://career.limeflight.com/api/offers/"}}
 ]
