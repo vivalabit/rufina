@@ -4503,6 +4503,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "lightly",
+    name: "Lightly",
+    zurichGroup: "catalog",
+    careersUrl: "https://lightly.ai/careers",
+    logoSrc: "/company-logos/lightly.svg",
+    logoAlt: "Lightly initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
