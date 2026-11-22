@@ -4463,6 +4463,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "kardex",
+    name: "Kardex",
+    zurichGroup: "catalog",
+    careersUrl: "https://kardex.wd103.myworkdayjobs.com/Kardex",
+    logoSrc: "/company-logos/kardex.svg",
+    logoAlt: "Kardex initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
