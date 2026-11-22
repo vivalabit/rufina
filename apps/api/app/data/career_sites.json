@@ -276,5 +276,6 @@
   {"id": "jamtech", "name": "JAMTech GmbH", "url": "https://jamtech.ch/careers/", "kind": "pages", "options": {"structured": true, "empty": "pas de poste à pourvoir"}},
   {"id": "janzz", "name": "JANZZ AG", "url": "https://janzz.technology/join-our-team/", "kind": "pages", "options": {"cards": "div.avia_textblock:has(h3)", "title": "h3", "label": "^(?!.*(?:Indonesia|ambassador)).+", "location": "Zürich"}},
   {"id": "jobcloud", "name": "JobCloud", "url": "https://careers.jobcloud.ch/en/vacancies/", "kind": "swiss", "options": {"platform": "dvinci", "board": "https://mycareer.jobcloud.ch/jobPublication/list.json"}},
-  {"id": "jung_von_matt_limmat", "name": "Jung von Matt Limmat", "url": "https://www.jvm.ch/de/jobs", "kind": "pages", "options": {"match": "/de/jobs/[^?#]", "location": "Zürich"}}
+  {"id": "jung_von_matt_limmat", "name": "Jung von Matt Limmat", "url": "https://www.jvm.ch/de/jobs", "kind": "pages", "options": {"match": "/de/jobs/[^?#]", "location": "Zürich"}},
+  {"id": "ksw", "name": "Kantonsspital Winterthur (KSW)", "url": "https://www.ksw.ch/jobs-karriere/jobs/offene-stellen/", "kind": "swiss", "options": {"platform": "solique", "board": "https://live.solique.ch/ksw/", "location": "Winterthur"}}
 ]

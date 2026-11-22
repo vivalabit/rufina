@@ -4453,6 +4453,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "ksw",
+    name: "Kantonsspital Winterthur (KSW)",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.ksw.ch/jobs-karriere/jobs/offene-stellen/",
+    logoSrc: "/company-logos/ksw.svg",
+    logoAlt: "Kantonsspital Winterthur (KSW) initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

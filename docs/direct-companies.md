@@ -468,6 +468,7 @@ vacancy-search API key.
 | JANZZ AG | [Careers](https://janzz.technology/join-our-team/) | Embedded vacancy cards with individual text links |
 | JobCloud | [Careers](https://careers.jobcloud.ch/en/vacancies/) | Dvinci vacancy catalog |
 | Jung von Matt Limmat | [Careers](https://www.jvm.ch/de/jobs) | Official vacancy listings and detailed job postings |
+| Kantonsspital Winterthur (KSW) | [Careers](https://www.ksw.ch/jobs-karriere/jobs/offene-stellen/) | Solique vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
