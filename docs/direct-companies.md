@@ -472,6 +472,7 @@ vacancy-search API key.
 | Kardex | [Careers](https://kardex.wd103.myworkdayjobs.com/Kardex) | Workday vacancy catalog |
 | Kistler | [Careers](https://www.kistler.com/CH/de/jobs?country=CH) | Official vacancy listings and detailed job postings |
 | Kreativ Media GmbH | [Careers](https://www.kreativmedia.ch/de/ueber/jobs/) | Official vacancy listings and detailed job postings |
+| Kuhn Rikon | [Careers](https://kuhnrikon.com/ch_de/ueber-uns/karriere-bei-kuhn-rikon/jobs) | Official vacancy listings and detailed job postings |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

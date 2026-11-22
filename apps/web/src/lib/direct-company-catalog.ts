@@ -4493,6 +4493,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "kuhn_rikon",
+    name: "Kuhn Rikon",
+    zurichGroup: "catalog",
+    careersUrl: "https://kuhnrikon.com/ch_de/ueber-uns/karriere-bei-kuhn-rikon/jobs",
+    logoSrc: "/company-logos/kuhn_rikon.svg",
+    logoAlt: "Kuhn Rikon initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
