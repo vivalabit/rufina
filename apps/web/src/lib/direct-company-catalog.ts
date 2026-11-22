@@ -4553,6 +4553,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "lowgile",
+    name: "Lowgile AG",
+    zurichGroup: "catalog",
+    careersUrl: "https://lowgile.com/career",
+    logoSrc: "/company-logos/lowgile.svg",
+    logoAlt: "Lowgile AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
