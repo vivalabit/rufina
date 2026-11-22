@@ -4563,6 +4563,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "magazine_zum_globus",
+    name: "Magazine zum Globus",
+    zurichGroup: "catalog",
+    careersUrl: "https://karriere.globus.ch/",
+    logoSrc: "/company-logos/magazine_zum_globus.svg",
+    logoAlt: "Magazine zum Globus initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

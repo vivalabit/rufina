@@ -479,6 +479,7 @@ vacancy-search API key.
 | LocalStack | [Careers](https://jobs.ashbyhq.com/localstack) | Ashby vacancy catalog |
 | Logifleet AG | [Careers](https://www.logifleet.ch/career) | Confirmed empty board. Monitors for structured JobPosting data |
 | Lowgile AG | [Careers](https://lowgile.com/career) | Official vacancy listings and detailed job postings |
+| Magazine zum Globus | [Careers](https://karriere.globus.ch/) | Official vacancy listings and detailed job postings |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
