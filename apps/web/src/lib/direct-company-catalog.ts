@@ -4633,6 +4633,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "moneyland_ch",
+    name: "moneyland.ch",
+    zurichGroup: "watch",
+    careersUrl: "https://www.moneyland.ch/de/jobs",
+    logoSrc: "/company-logos/moneyland_ch.svg",
+    logoAlt: "moneyland.ch initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
