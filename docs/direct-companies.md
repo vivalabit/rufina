@@ -485,6 +485,7 @@ vacancy-search API key.
 | Migros Online | [Careers](https://jobs.migros.ch/de/unsere-unternehmen/migros-online/offene-stellen) | Migros vacancy catalog |
 | Migros Supermarkt AG | [Careers](https://jobs.migros.ch/de/unsere-unternehmen/migros-supermarkt-ag/offene-stellen) | Migros vacancy catalog |
 | MIND Kommunikation GmbH | [Careers](https://www.mind.ch/jobs/) | Confirmed empty board. Monitors for structured JobPosting data |
+| Mobatime | [Careers](https://www.mobatime.ch/de/offene-stellen) | Official vacancy listings and detailed job postings |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
