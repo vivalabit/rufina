@@ -4583,6 +4583,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "metanet",
+    name: "METANET AG",
+    zurichGroup: "catalog",
+    careersUrl: "https://metanet.teamtailor.com/jobs",
+    logoSrc: "/company-logos/metanet.svg",
+    logoAlt: "METANET AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

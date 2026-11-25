@@ -481,6 +481,7 @@ vacancy-search API key.
 | Lowgile AG | [Careers](https://lowgile.com/career) | Official vacancy listings and detailed job postings |
 | Magazine zum Globus | [Careers](https://karriere.globus.ch/) | Official vacancy listings and detailed job postings |
 | Medbase | [Careers](https://jobs.medbase.ch/) | Workday vacancy catalog |
+| METANET AG | [Careers](https://metanet.teamtailor.com/jobs) | Teamtailor vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
