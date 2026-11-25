@@ -4643,6 +4643,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "nagarro",
+    name: "Nagarro",
+    zurichGroup: "watch",
+    careersUrl: "https://www.nagarro.com/en/careers/switzerland",
+    logoSrc: "/company-logos/nagarro.svg",
+    logoAlt: "Nagarro initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

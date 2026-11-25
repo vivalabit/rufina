@@ -487,6 +487,7 @@ vacancy-search API key.
 | MIND Kommunikation GmbH | [Careers](https://www.mind.ch/jobs/) | Confirmed empty board. Monitors for structured JobPosting data |
 | Mobatime | [Careers](https://www.mobatime.ch/de/offene-stellen) | Official vacancy listings and detailed job postings |
 | moneyland.ch | [Careers](https://www.moneyland.ch/de/jobs) | Confirmed empty board. Monitors for structured JobPosting data |
+| Nagarro | [Careers](https://www.nagarro.com/en/careers/switzerland) | SmartRecruiters vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
