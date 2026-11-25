@@ -482,6 +482,7 @@ vacancy-search API key.
 | Magazine zum Globus | [Careers](https://karriere.globus.ch/) | Official vacancy listings and detailed job postings |
 | Medbase | [Careers](https://jobs.medbase.ch/) | Workday vacancy catalog |
 | METANET AG | [Careers](https://metanet.teamtailor.com/jobs) | Teamtailor vacancy catalog |
+| Migros Online | [Careers](https://jobs.migros.ch/de/unsere-unternehmen/migros-online/offene-stellen) | Migros vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
