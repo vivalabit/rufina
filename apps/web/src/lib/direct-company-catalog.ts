@@ -4603,6 +4603,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "migros_supermarkt",
+    name: "Migros Supermarkt AG",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.migros.ch/de/unsere-unternehmen/migros-supermarkt-ag/offene-stellen",
+    logoSrc: "/company-logos/migros_supermarkt.svg",
+    logoAlt: "Migros Supermarkt AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
