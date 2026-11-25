@@ -4653,6 +4653,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "neon_switzerland",
+    name: "neon Switzerland",
+    zurichGroup: "watch",
+    careersUrl: "https://join.com/companies/neon-free",
+    logoSrc: "/company-logos/neon_switzerland.svg",
+    logoAlt: "neon Switzerland initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
