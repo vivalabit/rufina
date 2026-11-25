@@ -292,5 +292,6 @@
   {"id": "medbase", "name": "Medbase", "url": "https://jobs.medbase.ch/", "kind": "enterprise", "options": {"platform": "workday", "board": "https://wd502.myworkdaysite.com/de-CH/recruiting/medbase/Medbase_jobs"}},
   {"id": "metanet", "name": "METANET AG", "url": "https://metanet.teamtailor.com/jobs", "kind": "feeds", "options": {"provider": "teamtailor", "feed_url": "https://metanet.teamtailor.com/jobs.json"}},
   {"id": "migros_online", "name": "Migros Online", "url": "https://jobs.migros.ch/de/unsere-unternehmen/migros-online/offene-stellen", "kind": "enterprise", "options": {"platform": "migros"}},
-  {"id": "migros_supermarkt", "name": "Migros Supermarkt AG", "url": "https://jobs.migros.ch/de/unsere-unternehmen/migros-supermarkt-ag/offene-stellen", "kind": "enterprise", "options": {"platform": "migros"}}
+  {"id": "migros_supermarkt", "name": "Migros Supermarkt AG", "url": "https://jobs.migros.ch/de/unsere-unternehmen/migros-supermarkt-ag/offene-stellen", "kind": "enterprise", "options": {"platform": "migros"}},
+  {"id": "mind_kommunikation", "name": "MIND Kommunikation GmbH", "url": "https://www.mind.ch/jobs/", "kind": "pages", "options": {"structured": true, "empty": "keine Stellen"}}
 ]

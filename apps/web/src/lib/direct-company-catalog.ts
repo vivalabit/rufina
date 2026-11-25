@@ -4613,6 +4613,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "mind_kommunikation",
+    name: "MIND Kommunikation GmbH",
+    zurichGroup: "watch",
+    careersUrl: "https://www.mind.ch/jobs/",
+    logoSrc: "/company-logos/mind_kommunikation.svg",
+    logoAlt: "MIND Kommunikation GmbH initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
