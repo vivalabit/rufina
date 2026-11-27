@@ -201,6 +201,7 @@
   {"id": "aeb_schweiz", "name": "AEB Schweiz", "url": "https://www.aeb.com/en/work-at-aeb/jobs.php", "kind": "recover_swiss", "options": {"platform": "aeb"}},
   {"id": "alphasys", "name": "Alphasys AG", "url": "https://alphasys.ch/jobs", "kind": "pages", "options": {"structured": true, "empty": "keine Vakanz"}},
   {"id": "alten_switzerland", "name": "ALTEN Switzerland", "url": "https://www.alten.ch/career/", "kind": "recover_enterprise", "options": {"platform": "alten", "board": "https://www.alten.ch/career/jobs/?per_page=100", "links": ".offer-list-item a.card-title", "up": 1, "card_place": ".card-location", "body": ".wp-block-jobboard-offer-meta", "scrapling_defaults": true}},
+  {"id": "amberg_technologies", "name": "Amberg Technologies", "url": "https://ambergtechnologies.com/career", "kind": "recover_swiss", "options": {"platform": "amberg"}},
   {"id": "amnis", "name": "amnis", "url": "https://amnis-europe-ag.jobs.personio.com/", "kind": "feeds", "options": {"provider": "personio_html"}},
   {"id": "apm_consulting_schweiz", "name": "apm consulting (schweiz) ag", "url": "https://apmconsulting.ch/karriere-jetzt-bewerben-apm-consulting/", "kind": "swiss", "options": {"platform": "join", "code": "apmconsulting"}},
   {"id": "arcplace", "name": "Arcplace", "url": "https://career.arcplace.ch/", "kind": "swiss", "options": {"platform": "softgarden"}},

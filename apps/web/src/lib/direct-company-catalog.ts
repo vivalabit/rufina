@@ -3694,6 +3694,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "amberg_technologies",
+    name: "Amberg Technologies",
+    zurichGroup: "watch",
+    careersUrl: "https://ambergtechnologies.com/career",
+    logoSrc: "/company-logos/amberg_technologies.svg",
+    logoAlt: "Amberg Technologies initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "amnis",
     name: "amnis",
     zurichGroup: "catalog",
