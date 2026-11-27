@@ -3664,6 +3664,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "aeb_schweiz",
+    name: "AEB Schweiz",
+    zurichGroup: "watch",
+    careersUrl: "https://www.aeb.com/en/work-at-aeb/jobs.php",
+    logoSrc: "/company-logos/aeb_schweiz.svg",
+    logoAlt: "AEB Schweiz initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "alphasys",
     name: "Alphasys AG",
     zurichGroup: "watch",

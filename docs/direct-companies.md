@@ -389,6 +389,7 @@ vacancy-search API key.
 | additiv | [Careers](https://additiv.com/careers/) | Personio vacancy catalog |
 | Adfinis | [Careers](https://www.adfinis.com/en/career) | JOIN vacancy catalog |
 | Advellence Solutions AG | [Careers](https://advellence.com/karriere) | Official vacancy listings and detailed job postings |
+| AEB Schweiz | [Careers](https://www.aeb.com/en/work-at-aeb/jobs.php) | Aeb vacancy catalog |
 | Alphasys AG | [Careers](https://alphasys.ch/jobs) | Confirmed empty board. Monitors for structured JobPosting data |
 | amnis | [Careers](https://amnis-europe-ag.jobs.personio.com/) | Personio HTML vacancy catalog |
 | apm consulting (schweiz) ag | [Careers](https://apmconsulting.ch/karriere-jetzt-bewerben-apm-consulting/) | JOIN vacancy catalog |
