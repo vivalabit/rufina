@@ -3334,6 +3334,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "comparis",
+    name: "Comparis",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.comparis.ch/people/jobs",
+    logoSrc: "/company-logos/comparis.svg",
+    logoAlt: "Comparis initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "domera_labs",
     name: "Domera Labs",
     zurichGroup: "catalog",
