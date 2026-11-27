@@ -371,6 +371,7 @@ vacancy-search API key.
 | MongoDB | [Careers](https://www.mongodb.com/company/careers/teams) | Greenhouse vacancy catalog |
 | NTT DATA | [Careers](https://careers.nttdata.com/de/de/search-results) | Phenom vacancy catalog |
 | rewoso | [Careers](https://rewoso.jobs.personio.com/) | Personio HTML vacancy catalog |
+| Rheinmetall Air Defence | [Careers](https://www.rheinmetall.com/de/karriere/aktuelle-stellenangebote) | Rheinmetall vacancy catalog |
 | Robotics and AI Institute | [Careers](https://rai-inst.com/careers/) | Lever vacancy catalog |
 | SAEKI | [Careers](https://saeki.jobs.personio.com/) | Personio vacancy catalog |
 | Sensirion | [Careers](https://sensirion.com/career/locations/switzerland) | Prospective vacancy catalog |

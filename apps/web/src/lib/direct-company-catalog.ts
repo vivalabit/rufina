@@ -3484,6 +3484,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "rheinmetall_air_defence",
+    name: "Rheinmetall Air Defence",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.rheinmetall.com/de/karriere/aktuelle-stellenangebote",
+    logoSrc: "/company-logos/rheinmetall_air_defence.svg",
+    logoAlt: "Rheinmetall Air Defence initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "rai_institute",
     name: "Robotics and AI Institute",
     zurichGroup: "watch",
