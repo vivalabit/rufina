@@ -326,6 +326,7 @@ vacancy-search API key.
 | sizeless | [Careers](https://join.com/companies/sizelessco) | JOIN vacancy catalog |
 | Skydio | [Careers](https://jobs.ashbyhq.com/skydio) | Ashby vacancy catalog |
 | Snowflake | [Careers](https://careers.snowflake.com/us/en/emea-jobs) | Ashby vacancy catalog |
+| Sony | [Careers](https://sonyglobal.wd1.myworkdayjobs.com/sonyglobalcareers) | Workday vacancy catalog |
 | SR Technics | [Careers](https://careers.srtechnics.com/) | Srtechnics vacancy catalog |
 | Swisscard AECS | [Careers](https://jobs.swisscard.ch/go/Alle-Stellen/5504701/) | SuccessFactors vacancy catalog |
 | Tenstorrent | [Careers](https://job-boards.greenhouse.io/tenstorrent) | Greenhouse vacancy catalog |

@@ -3034,6 +3034,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "sony",
+    name: "Sony",
+    zurichGroup: "catalog",
+    careersUrl: "https://sonyglobal.wd1.myworkdayjobs.com/sonyglobalcareers",
+    logoSrc: "/company-logos/sony.svg",
+    logoAlt: "Sony initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "sr_technics",
     name: "SR Technics",
     zurichGroup: "catalog",
