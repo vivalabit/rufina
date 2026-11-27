@@ -3274,6 +3274,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "sitrox",
+    name: "Sitrox",
+    zurichGroup: "watch",
+    careersUrl: "https://www.sitrox.com/web/en/jobs.html",
+    logoSrc: "/company-logos/sitrox.svg",
+    logoAlt: "Sitrox initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "vision_inside",
     name: "Vision-Inside",
     zurichGroup: "catalog",

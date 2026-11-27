@@ -350,6 +350,7 @@ vacancy-search API key.
 | Increo | [Careers](https://increo.swiss/karriere) | Confirmed empty board. Monitors for structured JobPosting data |
 | Oepfelbaum IT Management | [Careers](https://oepfelbaum.com/arbeiten-bei-oepfelbaum/) | Recruitee vacancy catalog |
 | Planzer Transport | [Careers](https://www.planzer.ch/de/jobs/) | Planzer vacancy catalog |
+| Sitrox | [Careers](https://www.sitrox.com/web/en/jobs.html) | Official vacancy listings and detailed job postings |
 | Vision-Inside | [Careers](https://jobs.vision-inside.ch/karriere) | Official vacancy listings and detailed job postings |
 | Air Apps | [Careers](https://jobs.ashbyhq.com/airapps) | Ashby vacancy catalog |
 | Athebio | [Careers](https://athebio.jobs.personio.com/) | Personio vacancy catalog |
