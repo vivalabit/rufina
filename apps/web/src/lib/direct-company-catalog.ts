@@ -3684,6 +3684,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "alten_switzerland",
+    name: "ALTEN Switzerland",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.alten.ch/career/",
+    logoSrc: "/company-logos/alten_switzerland.svg",
+    logoAlt: "ALTEN Switzerland initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "amnis",
     name: "amnis",
     zurichGroup: "catalog",
