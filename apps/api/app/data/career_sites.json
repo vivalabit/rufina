@@ -107,6 +107,7 @@
   {"id": "netlight", "name": "Netlight", "url": "https://jobs.lever.co/netlight", "kind": "feeds", "options": {"provider": "lever", "feed_url": "https://api.lever.co/v0/postings/netlight?mode=json"}},
   {"id": "nomagic", "name": "Nomagic", "url": "https://jobs.lever.co/Nomagic", "kind": "feeds", "options": {"provider": "lever", "feed_url": "https://api.lever.co/v0/postings/Nomagic?mode=json"}},
   {"id": "ntt_data_business_solutions", "name": "NTT DATA Business Solutions", "url": "https://careers.nttdata-solutions.com/", "kind": "enterprise", "options": {"platform": "successfactors", "locales": ["de_DE", "en_US", "fr_FR"]}},
+  {"id": "nvidia", "name": "NVIDIA", "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite", "kind": "enterprise", "options": {"platform": "workday", "request_interval": 1.5, "country_facet": "locationHierarchy1", "country_value": "2fcb99c455831013ea52e9ef1a0032ba"}},
   {"id": "odyssey", "name": "Odyssey", "url": "https://jobs.ashbyhq.com/odysseyml", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/odysseyml"}},
   {"id": "oeko_tex", "name": "OEKO-TEX", "url": "https://www.oeko-tex.com/en/jobs/", "kind": "pages", "options": {"match": "/Jobs/.+\\.pdf", "up": 6, "card_title": "h2", "use_label": true, "location": "Zürich"}},
   {"id": "olymp", "name": "Olymp AG", "url": "https://landing.olymp.swiss/karriere/", "kind": "pages", "options": {"cards": "details.careers-role", "title": ".careers-role__title", "location": "Zürich"}},

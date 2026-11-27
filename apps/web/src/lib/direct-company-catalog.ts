@@ -2754,6 +2754,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "nvidia",
+    name: "NVIDIA",
+    zurichGroup: "catalog",
+    careersUrl: "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite",
+    logoSrc: "/company-logos/nvidia.svg",
+    logoAlt: "NVIDIA initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "odyssey",
     name: "Odyssey",
     zurichGroup: "catalog",

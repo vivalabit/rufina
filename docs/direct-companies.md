@@ -298,6 +298,7 @@ vacancy-search API key.
 | Netlight | [Careers](https://jobs.lever.co/netlight) | Lever vacancy catalog |
 | Nomagic | [Careers](https://jobs.lever.co/Nomagic) | Lever vacancy catalog |
 | NTT DATA Business Solutions | [Careers](https://careers.nttdata-solutions.com/) | SuccessFactors vacancy catalog |
+| NVIDIA | [Careers](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite) | Workday vacancy catalog |
 | Odyssey | [Careers](https://jobs.ashbyhq.com/odysseyml) | Ashby vacancy catalog |
 | OEKO-TEX | [Careers](https://www.oeko-tex.com/en/jobs/) | Official vacancy listings and detailed job postings |
 | Olymp AG | [Careers](https://landing.olymp.swiss/karriere/) | Embedded vacancy cards with individual text links |
