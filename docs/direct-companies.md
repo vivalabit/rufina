@@ -322,6 +322,7 @@ vacancy-search API key.
 | Scalera | [Careers](https://jobs.ashbyhq.com/scalera) | Ashby vacancy catalog |
 | Scopely | [Careers](https://careers.scopely.com/) | Greenhouse vacancy catalog |
 | Sereact | [Careers](https://jobs.ashbyhq.com/sereact) | Ashby vacancy catalog |
+| ServiceNow | [Careers](https://careers.servicenow.com/locations/emea/switzerland/) | Servicenow vacancy catalog |
 | sizeless | [Careers](https://join.com/companies/sizelessco) | JOIN vacancy catalog |
 | Skydio | [Careers](https://jobs.ashbyhq.com/skydio) | Ashby vacancy catalog |
 | Snowflake | [Careers](https://careers.snowflake.com/us/en/emea-jobs) | Ashby vacancy catalog |

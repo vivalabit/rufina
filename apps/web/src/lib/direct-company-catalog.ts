@@ -2994,6 +2994,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "servicenow",
+    name: "ServiceNow",
+    zurichGroup: "catalog",
+    careersUrl: "https://careers.servicenow.com/locations/emea/switzerland/",
+    logoSrc: "/company-logos/servicenow.svg",
+    logoAlt: "ServiceNow initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "sizeless",
     name: "sizeless",
     zurichGroup: "catalog",

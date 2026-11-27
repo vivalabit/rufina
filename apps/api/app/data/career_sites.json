@@ -131,6 +131,7 @@
   {"id": "scalera", "name": "Scalera", "url": "https://jobs.ashbyhq.com/scalera", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/scalera"}},
   {"id": "scopely", "name": "Scopely", "url": "https://careers.scopely.com/", "kind": "feeds", "options": {"provider": "greenhouse", "feed_url": "https://boards-api.greenhouse.io/v1/boards/scopely/jobs"}},
   {"id": "sereact", "name": "Sereact", "url": "https://jobs.ashbyhq.com/sereact", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/sereact"}},
+  {"id": "servicenow", "name": "ServiceNow", "url": "https://careers.servicenow.com/locations/emea/switzerland/", "kind": "recover_enterprise", "options": {"platform": "servicenow", "board": "https://careers.servicenow.com/jobs/?orderby=0&pagesize=20&page=1&radius=100&country=Switzerland", "links": "a.js-view-job[href^=\"/jobs/jbr\"]", "scrapling_defaults": true}},
   {"id": "sizeless", "name": "sizeless", "url": "https://join.com/companies/sizelessco", "kind": "swiss", "options": {"platform": "join", "code": "sizelessco"}},
   {"id": "skydio", "name": "Skydio", "url": "https://jobs.ashbyhq.com/skydio", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/skydio"}},
   {"id": "snowflake", "name": "Snowflake", "url": "https://careers.snowflake.com/us/en/emea-jobs", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/snowflake"}},
