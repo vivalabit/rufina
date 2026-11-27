@@ -3264,6 +3264,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "planzer_transport",
+    name: "Planzer Transport",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.planzer.ch/de/jobs/",
+    logoSrc: "/company-logos/planzer_transport.svg",
+    logoAlt: "Planzer Transport initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "vision_inside",
     name: "Vision-Inside",
     zurichGroup: "catalog",
