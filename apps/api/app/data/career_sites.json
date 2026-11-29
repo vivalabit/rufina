@@ -300,5 +300,6 @@
   {"id": "neon_switzerland", "name": "neon Switzerland", "url": "https://join.com/companies/neon-free", "kind": "swiss", "options": {"platform": "join", "code": "neon-free"}},
   {"id": "nevis", "name": "Nevis", "url": "https://www.nevis.net/en/jobs", "kind": "feeds", "options": {"provider": "personio", "feed_url": "https://nevis.jobs.personio.de/xml?language=en"}},
   {"id": "nine_internet_solutions", "name": "Nine Internet Solutions AG", "url": "https://nine.ch/en/careers/", "kind": "feeds", "options": {"provider": "personio", "feed_url": "https://nine-internet-solutions-ag.jobs.personio.de/xml?language=de"}},
-  {"id": "nomasis", "name": "Nomasis", "url": "https://nomasis.ch/karriere/", "kind": "pages", "options": {"links": "h3.entry-title a", "body": "article", "location": "Langnau am Albis"}}
+  {"id": "nomasis", "name": "Nomasis", "url": "https://nomasis.ch/karriere/", "kind": "pages", "options": {"links": "h3.entry-title a", "body": "article", "location": "Langnau am Albis"}},
+  {"id": "noser_engineering", "name": "Noser Engineering AG", "url": "https://www.noser.com/karriere/jobs/", "kind": "swiss", "options": {"platform": "noser", "board": "https://www.noser.com/wp-content/plugins/noserjobsnew/query.php", "content": "//*[@id=\"homeintro\"]"}}
 ]

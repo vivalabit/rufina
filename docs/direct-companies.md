@@ -492,6 +492,7 @@ vacancy-search API key.
 | Nevis | [Careers](https://www.nevis.net/en/jobs) | Personio vacancy catalog |
 | Nine Internet Solutions AG | [Careers](https://nine.ch/en/careers/) | Personio vacancy catalog |
 | Nomasis | [Careers](https://nomasis.ch/karriere/) | Official vacancy listings and detailed job postings |
+| Noser Engineering AG | [Careers](https://www.noser.com/karriere/jobs/) | Noser vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

@@ -4693,6 +4693,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "noser_engineering",
+    name: "Noser Engineering AG",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.noser.com/karriere/jobs/",
+    logoSrc: "/company-logos/noser_engineering.svg",
+    logoAlt: "Noser Engineering AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
