@@ -4713,6 +4713,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "novo_business_consultants",
+    name: "NOVO Business Consultants",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.novo-bc.ch/jobs-und-karriere",
+    logoSrc: "/company-logos/novo_business_consultants.svg",
+    logoAlt: "NOVO Business Consultants initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
