@@ -4703,6 +4703,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "noser_young",
+    name: "Noser Young",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.noseryoung.ch/jobs/",
+    logoSrc: "/company-logos/noser_young.svg",
+    logoAlt: "Noser Young initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
