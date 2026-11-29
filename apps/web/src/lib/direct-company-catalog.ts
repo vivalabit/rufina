@@ -4663,6 +4663,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "nevis",
+    name: "Nevis",
+    zurichGroup: "watch",
+    careersUrl: "https://www.nevis.net/en/jobs",
+    logoSrc: "/company-logos/nevis.svg",
+    logoAlt: "Nevis initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
