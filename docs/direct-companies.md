@@ -504,6 +504,7 @@ vacancy-search API key.
 | Oneconsult | [Careers](https://www.oneconsult.com/de/karriere/) | Oneconsult vacancy catalog |
 | Oniva AG | [Careers](https://www.oniva.events/jobs) | Official vacancy listings and detailed job postings |
 | OPTIML AG | [Careers](https://www.optiml.com/company/#careers) | JOIN vacancy catalog |
+| Orell Füssli | [Careers](https://orellfuessli.com/karriere) | Recruitee vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

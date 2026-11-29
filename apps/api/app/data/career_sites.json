@@ -312,5 +312,6 @@
   {"id": "on", "name": "On", "url": "https://jobs.on.com/careers", "kind": "extra", "options": {"provider": "eightfold", "feed_url": "https://jobs.on.com/api/pcsx/search?domain=on.com&location=Switzerland"}},
   {"id": "oneconsult", "name": "Oneconsult", "url": "https://www.oneconsult.com/de/karriere/", "kind": "swiss", "options": {"platform": "oneconsult"}},
   {"id": "oniva", "name": "Oniva AG", "url": "https://www.oniva.events/jobs", "kind": "pages", "options": {"match": "^/jobs/[^?#]", "empty": "Spontanbewerbung", "location": "Switzerland"}},
-  {"id": "optiml", "name": "OPTIML AG", "url": "https://www.optiml.com/company/#careers", "kind": "swiss", "options": {"platform": "join", "code": "optiml"}}
+  {"id": "optiml", "name": "OPTIML AG", "url": "https://www.optiml.com/company/#careers", "kind": "swiss", "options": {"platform": "join", "code": "optiml"}},
+  {"id": "orell_fuessli", "name": "Orell Füssli", "url": "https://orellfuessli.com/karriere", "kind": "feeds", "options": {"provider": "recruitee", "feed_url": "https://orellfuessli.recruitee.com/api/offers"}}
 ]

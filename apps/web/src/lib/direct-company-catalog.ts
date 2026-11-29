@@ -4813,6 +4813,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "orell_fuessli",
+    name: "Orell Füssli",
+    zurichGroup: "catalog",
+    careersUrl: "https://orellfuessli.com/karriere",
+    logoSrc: "/company-logos/orell_fuessli.svg",
+    logoAlt: "Orell Füssli initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
