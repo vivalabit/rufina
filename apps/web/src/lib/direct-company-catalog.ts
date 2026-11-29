@@ -4783,6 +4783,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "oneconsult",
+    name: "Oneconsult",
+    zurichGroup: "watch",
+    careersUrl: "https://www.oneconsult.com/de/karriere/",
+    logoSrc: "/company-logos/oneconsult.svg",
+    logoAlt: "Oneconsult initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
