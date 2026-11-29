@@ -495,6 +495,7 @@ vacancy-search API key.
 | Noser Engineering AG | [Careers](https://www.noser.com/karriere/jobs/) | Noser vacancy catalog |
 | Noser Young | [Careers](https://www.noseryoung.ch/jobs/) | Official vacancy listings and detailed job postings |
 | NOVO Business Consultants | [Careers](https://www.novo-bc.ch/jobs-und-karriere) | SuccessFactors vacancy catalog |
+| Novotec Engineering AG | [Careers](https://novotec.ch/karriere/) | Confirmed empty board. Monitors for structured JobPosting data |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

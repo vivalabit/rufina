@@ -4723,6 +4723,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "novotec_engineering",
+    name: "Novotec Engineering AG",
+    zurichGroup: "watch",
+    careersUrl: "https://novotec.ch/karriere/",
+    logoSrc: "/company-logos/novotec_engineering.svg",
+    logoAlt: "Novotec Engineering AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
