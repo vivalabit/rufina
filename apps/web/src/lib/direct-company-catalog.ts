@@ -4733,6 +4733,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "novu",
+    name: "novu",
+    zurichGroup: "catalog",
+    careersUrl: "https://novu.ch/arbeiten-bei-novu",
+    logoSrc: "/company-logos/novu.svg",
+    logoAlt: "novu initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

@@ -304,5 +304,6 @@
   {"id": "noser_engineering", "name": "Noser Engineering AG", "url": "https://www.noser.com/karriere/jobs/", "kind": "swiss", "options": {"platform": "noser", "board": "https://www.noser.com/wp-content/plugins/noserjobsnew/query.php", "content": "//*[@id=\"homeintro\"]"}},
   {"id": "noser_young", "name": "Noser Young", "url": "https://www.noseryoung.ch/jobs/", "kind": "pages", "options": {"match": "noseryoung\\.ch/jobs/[^?#]", "location": "Zürich"}},
   {"id": "novo_business_consultants", "name": "NOVO Business Consultants", "url": "https://www.novo-bc.ch/jobs-und-karriere", "kind": "enterprise", "options": {"platform": "successfactors", "board": "https://jobs.novo-bc.ch/search/"}},
-  {"id": "novotec_engineering", "name": "Novotec Engineering AG", "url": "https://novotec.ch/karriere/", "kind": "pages", "options": {"structured": true, "empty": "keine Stellen"}}
+  {"id": "novotec_engineering", "name": "Novotec Engineering AG", "url": "https://novotec.ch/karriere/", "kind": "pages", "options": {"structured": true, "empty": "keine Stellen"}},
+  {"id": "novu", "name": "novu", "url": "https://novu.ch/arbeiten-bei-novu", "kind": "swiss", "options": {"platform": "join", "code": "novu"}}
 ]
