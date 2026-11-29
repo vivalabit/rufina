@@ -4803,6 +4803,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "optiml",
+    name: "OPTIML AG",
+    zurichGroup: "watch",
+    careersUrl: "https://www.optiml.com/company/#careers",
+    logoSrc: "/company-logos/optiml.svg",
+    logoAlt: "OPTIML AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

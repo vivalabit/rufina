@@ -311,5 +311,6 @@
   {"id": "ohev_tech", "name": "Ohev Tech", "url": "https://www.ohevtech.ch/careers", "kind": "pages", "options": {"cards": "article", "title": "h3", "location": "Zürich"}},
   {"id": "on", "name": "On", "url": "https://jobs.on.com/careers", "kind": "extra", "options": {"provider": "eightfold", "feed_url": "https://jobs.on.com/api/pcsx/search?domain=on.com&location=Switzerland"}},
   {"id": "oneconsult", "name": "Oneconsult", "url": "https://www.oneconsult.com/de/karriere/", "kind": "swiss", "options": {"platform": "oneconsult"}},
-  {"id": "oniva", "name": "Oniva AG", "url": "https://www.oniva.events/jobs", "kind": "pages", "options": {"match": "^/jobs/[^?#]", "empty": "Spontanbewerbung", "location": "Switzerland"}}
+  {"id": "oniva", "name": "Oniva AG", "url": "https://www.oniva.events/jobs", "kind": "pages", "options": {"match": "^/jobs/[^?#]", "empty": "Spontanbewerbung", "location": "Switzerland"}},
+  {"id": "optiml", "name": "OPTIML AG", "url": "https://www.optiml.com/company/#careers", "kind": "swiss", "options": {"platform": "join", "code": "optiml"}}
 ]
