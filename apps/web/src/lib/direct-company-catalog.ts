@@ -4753,6 +4753,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "nzz",
+    name: "NZZ",
+    zurichGroup: "catalog",
+    careersUrl: "https://unternehmen.nzz.ch/karriere/stellenangebote/",
+    logoSrc: "/company-logos/nzz.svg",
+    logoAlt: "NZZ initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
