@@ -4773,6 +4773,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "on",
+    name: "On",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.on.com/careers",
+    logoSrc: "/company-logos/on.svg",
+    logoAlt: "On initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
