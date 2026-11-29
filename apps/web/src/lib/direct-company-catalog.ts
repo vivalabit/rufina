@@ -4743,6 +4743,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "nubank",
+    name: "Nubank",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.ashbyhq.com/nubank",
+    logoSrc: "/company-logos/nubank.svg",
+    logoAlt: "Nubank initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

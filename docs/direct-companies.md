@@ -497,6 +497,7 @@ vacancy-search API key.
 | NOVO Business Consultants | [Careers](https://www.novo-bc.ch/jobs-und-karriere) | SuccessFactors vacancy catalog |
 | Novotec Engineering AG | [Careers](https://novotec.ch/karriere/) | Confirmed empty board. Monitors for structured JobPosting data |
 | novu | [Careers](https://novu.ch/arbeiten-bei-novu) | JOIN vacancy catalog |
+| Nubank | [Careers](https://jobs.ashbyhq.com/nubank) | Ashby vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
