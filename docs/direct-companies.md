@@ -499,6 +499,7 @@ vacancy-search API key.
 | novu | [Careers](https://novu.ch/arbeiten-bei-novu) | JOIN vacancy catalog |
 | Nubank | [Careers](https://jobs.ashbyhq.com/nubank) | Ashby vacancy catalog |
 | NZZ | [Careers](https://unternehmen.nzz.ch/karriere/stellenangebote/) | Prospective vacancy catalog |
+| Ohev Tech | [Careers](https://www.ohevtech.ch/careers) | Embedded vacancy cards with individual text links |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

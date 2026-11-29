@@ -4763,6 +4763,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "ohev_tech",
+    name: "Ohev Tech",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.ohevtech.ch/careers",
+    logoSrc: "/company-logos/ohev_tech.svg",
+    logoAlt: "Ohev Tech initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

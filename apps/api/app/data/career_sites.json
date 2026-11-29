@@ -307,5 +307,6 @@
   {"id": "novotec_engineering", "name": "Novotec Engineering AG", "url": "https://novotec.ch/karriere/", "kind": "pages", "options": {"structured": true, "empty": "keine Stellen"}},
   {"id": "novu", "name": "novu", "url": "https://novu.ch/arbeiten-bei-novu", "kind": "swiss", "options": {"platform": "join", "code": "novu"}},
   {"id": "nubank", "name": "Nubank", "url": "https://jobs.ashbyhq.com/nubank", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/nubank"}},
-  {"id": "nzz", "name": "NZZ", "url": "https://unternehmen.nzz.ch/karriere/stellenangebote/", "kind": "swiss", "options": {"platform": "prospective", "code": "1001861"}}
+  {"id": "nzz", "name": "NZZ", "url": "https://unternehmen.nzz.ch/karriere/stellenangebote/", "kind": "swiss", "options": {"platform": "prospective", "code": "1001861"}},
+  {"id": "ohev_tech", "name": "Ohev Tech", "url": "https://www.ohevtech.ch/careers", "kind": "pages", "options": {"cards": "article", "title": "h3", "location": "Zürich"}}
 ]
