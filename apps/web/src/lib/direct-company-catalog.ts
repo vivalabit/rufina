@@ -4683,6 +4683,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "nomasis",
+    name: "Nomasis",
+    zurichGroup: "catalog",
+    careersUrl: "https://nomasis.ch/karriere/",
+    logoSrc: "/company-logos/nomasis.svg",
+    logoAlt: "Nomasis initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
