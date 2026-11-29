@@ -310,5 +310,6 @@
   {"id": "nzz", "name": "NZZ", "url": "https://unternehmen.nzz.ch/karriere/stellenangebote/", "kind": "swiss", "options": {"platform": "prospective", "code": "1001861"}},
   {"id": "ohev_tech", "name": "Ohev Tech", "url": "https://www.ohevtech.ch/careers", "kind": "pages", "options": {"cards": "article", "title": "h3", "location": "Zürich"}},
   {"id": "on", "name": "On", "url": "https://jobs.on.com/careers", "kind": "extra", "options": {"provider": "eightfold", "feed_url": "https://jobs.on.com/api/pcsx/search?domain=on.com&location=Switzerland"}},
-  {"id": "oneconsult", "name": "Oneconsult", "url": "https://www.oneconsult.com/de/karriere/", "kind": "swiss", "options": {"platform": "oneconsult"}}
+  {"id": "oneconsult", "name": "Oneconsult", "url": "https://www.oneconsult.com/de/karriere/", "kind": "swiss", "options": {"platform": "oneconsult"}},
+  {"id": "oniva", "name": "Oniva AG", "url": "https://www.oniva.events/jobs", "kind": "pages", "options": {"match": "^/jobs/[^?#]", "empty": "Spontanbewerbung", "location": "Switzerland"}}
 ]

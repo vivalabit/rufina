@@ -4793,6 +4793,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "oniva",
+    name: "Oniva AG",
+    zurichGroup: "watch",
+    careersUrl: "https://www.oniva.events/jobs",
+    logoSrc: "/company-logos/oniva.svg",
+    logoAlt: "Oniva AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

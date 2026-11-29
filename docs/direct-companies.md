@@ -502,6 +502,7 @@ vacancy-search API key.
 | Ohev Tech | [Careers](https://www.ohevtech.ch/careers) | Embedded vacancy cards with individual text links |
 | On | [Careers](https://jobs.on.com/careers) | Eightfold vacancy catalog |
 | Oneconsult | [Careers](https://www.oneconsult.com/de/karriere/) | Oneconsult vacancy catalog |
+| Oniva AG | [Careers](https://www.oniva.events/jobs) | Official vacancy listings and detailed job postings |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
