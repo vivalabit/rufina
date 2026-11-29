@@ -298,5 +298,6 @@
   {"id": "moneyland_ch", "name": "moneyland.ch", "url": "https://www.moneyland.ch/de/jobs", "kind": "pages", "options": {"structured": true, "empty": "keine Stellen"}},
   {"id": "nagarro", "name": "Nagarro", "url": "https://www.nagarro.com/en/careers/switzerland", "kind": "feeds", "options": {"provider": "smartrecruiters", "feed_url": "https://api.smartrecruiters.com/v1/companies/Nagarro1/postings?limit=100"}},
   {"id": "neon_switzerland", "name": "neon Switzerland", "url": "https://join.com/companies/neon-free", "kind": "swiss", "options": {"platform": "join", "code": "neon-free"}},
-  {"id": "nevis", "name": "Nevis", "url": "https://www.nevis.net/en/jobs", "kind": "feeds", "options": {"provider": "personio", "feed_url": "https://nevis.jobs.personio.de/xml?language=en"}}
+  {"id": "nevis", "name": "Nevis", "url": "https://www.nevis.net/en/jobs", "kind": "feeds", "options": {"provider": "personio", "feed_url": "https://nevis.jobs.personio.de/xml?language=en"}},
+  {"id": "nine_internet_solutions", "name": "Nine Internet Solutions AG", "url": "https://nine.ch/en/careers/", "kind": "feeds", "options": {"provider": "personio", "feed_url": "https://nine-internet-solutions-ag.jobs.personio.de/xml?language=de"}}
 ]

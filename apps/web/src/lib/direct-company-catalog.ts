@@ -4673,6 +4673,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "nine_internet_solutions",
+    name: "Nine Internet Solutions AG",
+    zurichGroup: "catalog",
+    careersUrl: "https://nine.ch/en/careers/",
+    logoSrc: "/company-logos/nine_internet_solutions.svg",
+    logoAlt: "Nine Internet Solutions AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
