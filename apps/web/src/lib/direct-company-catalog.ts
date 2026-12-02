@@ -4414,6 +4414,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "gartner",
+    name: "Gartner",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.gartner.com/jobs/",
+    logoSrc: "/company-logos/gartner.svg",
+    logoAlt: "Gartner initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "gategroup",
     name: "gategroup",
     zurichGroup: "watch",
