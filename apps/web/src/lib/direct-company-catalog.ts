@@ -4084,6 +4084,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "dacadoo",
+    name: "dacadoo ag",
+    zurichGroup: "watch",
+    careersUrl: "https://www.dacadoo.com/about/careers/",
+    logoSrc: "/company-logos/dacadoo.svg",
+    logoAlt: "dacadoo ag initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "datascale",
     name: "Datascale GmbH",
     zurichGroup: "watch",

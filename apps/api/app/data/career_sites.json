@@ -240,6 +240,7 @@
   {"id": "computacenter", "name": "Computacenter", "url": "https://jobs.computacenter.com/", "kind": "enterprise", "options": {"platform": "successfactors", "country": "CH"}},
   {"id": "consor", "name": "Consor AG", "url": "https://consor.ch/jobs/", "kind": "feeds", "options": {"provider": "personio", "feed_url": "https://consor-ag.jobs.personio.de/xml?language=de"}},
   {"id": "couponplus", "name": "CouponPlus AG", "url": "https://www.couponplus.ch/jobs", "kind": "pages", "options": {"match": "/jobs/[^#?]", "location": "Zürich"}},
+  {"id": "dacadoo", "name": "dacadoo ag", "url": "https://www.dacadoo.com/about/careers/", "kind": "pages", "options": {"structured": true, "empty": "we do not have any job openings", "scrapling_defaults": true}},
   {"id": "datascale", "name": "Datascale GmbH", "url": "https://datascale.ch/jobs", "kind": "pages", "options": {"structured": true, "empty": "Momentan sind keine Einträge vorhanden"}},
   {"id": "dept", "name": "DEPT", "url": "https://www.dept.global/de-dach/careers/", "kind": "feeds", "options": {"provider": "greenhouse", "feed_url": "https://boards-api.greenhouse.io/v1/boards/dept/jobs"}},
   {"id": "devoteam", "name": "Devoteam", "url": "https://careers.smartrecruiters.com/Devoteam", "kind": "feeds", "options": {"provider": "smartrecruiters", "feed_url": "https://api.smartrecruiters.com/v1/companies/Devoteam/postings?limit=100"}},

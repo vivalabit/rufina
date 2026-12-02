@@ -431,6 +431,7 @@ vacancy-search API key.
 | Computacenter | [Careers](https://jobs.computacenter.com/) | SuccessFactors vacancy catalog |
 | Consor AG | [Careers](https://consor.ch/jobs/) | Personio vacancy catalog |
 | CouponPlus AG | [Careers](https://www.couponplus.ch/jobs) | Official vacancy listings and detailed job postings |
+| dacadoo ag | [Careers](https://www.dacadoo.com/about/careers/) | Confirmed empty board. Monitors for structured JobPosting data |
 | Datascale GmbH | [Careers](https://datascale.ch/jobs) | Confirmed empty board. Monitors for structured JobPosting data |
 | DEPT | [Careers](https://www.dept.global/de-dach/careers/) | Greenhouse vacancy catalog |
 | Devoteam | [Careers](https://careers.smartrecruiters.com/Devoteam) | SmartRecruiters vacancy catalog |
