@@ -223,6 +223,7 @@
   {"id": "bmw_schweiz", "name": "BMW Schweiz", "url": "https://www.bmwgroup.jobs/ch/de/jobs.html", "kind": "extra", "options": {"provider": "bmw"}},
   {"id": "braintec", "name": "braintec", "url": "https://braintec.com/en/jobs", "kind": "pages", "options": {"match": "/en/jobs/detail/", "exclude": "standortaufbau|senior-consultant-business-developer"}},
   {"id": "bring_labs", "name": "Bring! Labs", "url": "https://www.bringlabs.com/karriere", "kind": "feeds", "options": {"provider": "personio", "feed_url": "https://bring-labs.jobs.personio.de/xml?language=de"}},
+  {"id": "bucher_industries", "name": "Bucher Industries", "url": "https://www.bucherindustries.com/de/karriere/offene-stellen", "kind": "recover_swiss", "options": {"platform": "bucher", "scrapling_defaults": true}},
   {"id": "burckhardt_compression", "name": "Burckhardt Compression", "url": "https://careers.burckhardtcompression.com/", "kind": "enterprise", "options": {"platform": "successfactors", "country": "CH"}},
   {"id": "camptocamp", "name": "Camptocamp", "url": "https://camptocamp.com/en/company/career#openpositions", "kind": "pages", "options": {"match": "/en/open-positions/", "location_after": " - ", "swiss_only": true}},
   {"id": "cembra_money_bank", "name": "Cembra Money Bank", "url": "https://careers.cembra.ch/", "kind": "swiss", "options": {"platform": "softgarden"}},

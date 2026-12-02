@@ -414,6 +414,7 @@ vacancy-search API key.
 | BMW Schweiz | [Careers](https://www.bmwgroup.jobs/ch/de/jobs.html) | Bmw vacancy catalog |
 | braintec | [Careers](https://braintec.com/en/jobs) | Official vacancy listings and detailed job postings |
 | Bring! Labs | [Careers](https://www.bringlabs.com/karriere) | Personio vacancy catalog |
+| Bucher Industries | [Careers](https://www.bucherindustries.com/de/karriere/offene-stellen) | Bucher vacancy catalog |
 | Burckhardt Compression | [Careers](https://careers.burckhardtcompression.com/) | SuccessFactors vacancy catalog |
 | Camptocamp | [Careers](https://camptocamp.com/en/company/career#openpositions) | Official vacancy listings and detailed job postings |
 | Cembra Money Bank | [Careers](https://careers.cembra.ch/) | Softgarden vacancy catalog |

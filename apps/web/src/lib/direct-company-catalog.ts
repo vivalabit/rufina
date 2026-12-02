@@ -3914,6 +3914,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "bucher_industries",
+    name: "Bucher Industries",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.bucherindustries.com/de/karriere/offene-stellen",
+    logoSrc: "/company-logos/bucher_industries.svg",
+    logoAlt: "Bucher Industries initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "burckhardt_compression",
     name: "Burckhardt Compression",
     zurichGroup: "catalog",
