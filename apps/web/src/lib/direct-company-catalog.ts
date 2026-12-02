@@ -4384,6 +4384,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "flatfox",
+    name: "Flatfox AG",
+    zurichGroup: "watch",
+    careersUrl: "https://flatfox.ch/c/en/open-jobs/",
+    logoSrc: "/company-logos/flatfox.svg",
+    logoAlt: "Flatfox AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "futurae_technologies",
     name: "Futurae Technologies",
     zurichGroup: "watch",
