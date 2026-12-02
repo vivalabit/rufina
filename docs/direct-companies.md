@@ -462,6 +462,7 @@ vacancy-search API key.
 | Ferag | [Careers](https://www.ferag.com/company/career/) | Umantis vacancy catalog |
 | FireStorm ISP GmbH | [Careers](https://www.firestorm.ch/offene-stellen/) | Embedded vacancy cards with individual text links |
 | Flatfox AG | [Careers](https://flatfox.ch/c/en/open-jobs/) | Official vacancy listings and detailed job postings |
+| FNZ (Appway) | [Careers](https://www.fnz.com/careers) | Workday vacancy catalog |
 | Futurae Technologies | [Careers](https://www.futurae.com/careers/) | Confirmed empty board. Monitors for structured JobPosting data |
 | gategroup | [Careers](https://www.gategroup.com/careers/) | Workday vacancy catalog |
 | Gemeinde Horgen | [Careers](https://jobs.horgen.ch/stellenangebote.html) | Official vacancy listings and detailed job postings |

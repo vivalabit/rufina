@@ -4394,6 +4394,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "fnz_appway",
+    name: "FNZ (Appway)",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.fnz.com/careers",
+    logoSrc: "/company-logos/fnz_appway.svg",
+    logoAlt: "FNZ (Appway) initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "futurae_technologies",
     name: "Futurae Technologies",
     zurichGroup: "watch",
