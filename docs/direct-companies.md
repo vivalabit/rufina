@@ -418,6 +418,7 @@ vacancy-search API key.
 | Burckhardt Compression | [Careers](https://careers.burckhardtcompression.com/) | SuccessFactors vacancy catalog |
 | Camptocamp | [Careers](https://camptocamp.com/en/company/career#openpositions) | Official vacancy listings and detailed job postings |
 | Cembra Money Bank | [Careers](https://careers.cembra.ch/) | Softgarden vacancy catalog |
+| Certifaction AG | [Careers](https://certifaction.com/careers/) | Official vacancy listings and detailed job postings |
 | Chili Digital AG | [Careers](https://www.chili.ch/about-us/jobs) | Official vacancy listings and detailed job postings |
 | CISTEC AG | [Careers](https://www.cistec.com/jobs/) | Abacus vacancy catalog |
 | Clienia Schlössli AG | [Careers](https://www.clienia.ch/de/jobs-karriere/jobs/) | Official vacancy listings and detailed job postings |

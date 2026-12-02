@@ -3954,6 +3954,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "certifaction",
+    name: "Certifaction AG",
+    zurichGroup: "watch",
+    careersUrl: "https://certifaction.com/careers/",
+    logoSrc: "/company-logos/certifaction.svg",
+    logoAlt: "Certifaction AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "chili_digital",
     name: "Chili Digital AG",
     zurichGroup: "catalog",
