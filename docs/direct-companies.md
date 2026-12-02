@@ -434,6 +434,7 @@ vacancy-search API key.
 | dacadoo ag | [Careers](https://www.dacadoo.com/about/careers/) | Confirmed empty board. Monitors for structured JobPosting data |
 | Datascale GmbH | [Careers](https://datascale.ch/jobs) | Confirmed empty board. Monitors for structured JobPosting data |
 | DEPT | [Careers](https://www.dept.global/de-dach/careers/) | Greenhouse vacancy catalog |
+| Deutsche Bank | [Careers](https://careers.db.com/explore-the-bank/careers-in-technology/) | Workday vacancy catalog |
 | Devoteam | [Careers](https://careers.smartrecruiters.com/Devoteam) | SmartRecruiters vacancy catalog |
 | Digicomp | [Careers](https://digicomp.ch/ueber-digicomp/jobs) | Digicomp vacancy catalog |
 | Digio AG | [Careers](https://www.digio.swiss/karriere) | Official vacancy listings and detailed job postings |

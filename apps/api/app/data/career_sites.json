@@ -243,6 +243,7 @@
   {"id": "dacadoo", "name": "dacadoo ag", "url": "https://www.dacadoo.com/about/careers/", "kind": "pages", "options": {"structured": true, "empty": "we do not have any job openings", "scrapling_defaults": true}},
   {"id": "datascale", "name": "Datascale GmbH", "url": "https://datascale.ch/jobs", "kind": "pages", "options": {"structured": true, "empty": "Momentan sind keine Einträge vorhanden"}},
   {"id": "dept", "name": "DEPT", "url": "https://www.dept.global/de-dach/careers/", "kind": "feeds", "options": {"provider": "greenhouse", "feed_url": "https://boards-api.greenhouse.io/v1/boards/dept/jobs"}},
+  {"id": "deutsche_bank", "name": "Deutsche Bank", "url": "https://careers.db.com/explore-the-bank/careers-in-technology/", "kind": "enterprise", "options": {"platform": "workday", "request_interval": 1.5, "board": "https://db.wd3.myworkdayjobs.com/DBWebsite", "country_facet": "Country"}},
   {"id": "devoteam", "name": "Devoteam", "url": "https://careers.smartrecruiters.com/Devoteam", "kind": "feeds", "options": {"provider": "smartrecruiters", "feed_url": "https://api.smartrecruiters.com/v1/companies/Devoteam/postings?limit=100"}},
   {"id": "digicomp", "name": "Digicomp", "url": "https://digicomp.ch/ueber-digicomp/jobs", "kind": "swiss", "options": {"platform": "digicomp", "board": "https://digicomp.ch/ueber-digicomp/jobs/jobs-fuer-mitarbeitende"}},
   {"id": "digio", "name": "Digio AG", "url": "https://www.digio.swiss/karriere", "kind": "pages", "options": {"match": "/karriere/[^#?]", "location": "Zürich"}},

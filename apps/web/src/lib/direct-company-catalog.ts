@@ -4114,6 +4114,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "deutsche_bank",
+    name: "Deutsche Bank",
+    zurichGroup: "catalog",
+    careersUrl: "https://careers.db.com/explore-the-bank/careers-in-technology/",
+    logoSrc: "/company-logos/deutsche_bank.svg",
+    logoAlt: "Deutsche Bank initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "devoteam",
     name: "Devoteam",
     zurichGroup: "watch",
