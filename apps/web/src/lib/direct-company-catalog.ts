@@ -4234,6 +4234,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "dswiss",
+    name: "Dswiss AG",
+    zurichGroup: "catalog",
+    careersUrl: "https://dswiss.careers.hibob.com/",
+    logoSrc: "/company-logos/dswiss.svg",
+    logoAlt: "Dswiss AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "dxc_technology",
     name: "DXC Technology",
     zurichGroup: "catalog",
