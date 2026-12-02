@@ -205,6 +205,7 @@
   {"id": "amnis", "name": "amnis", "url": "https://amnis-europe-ag.jobs.personio.com/", "kind": "feeds", "options": {"provider": "personio_html"}},
   {"id": "apm_consulting_schweiz", "name": "apm consulting (schweiz) ag", "url": "https://apmconsulting.ch/karriere-jetzt-bewerben-apm-consulting/", "kind": "swiss", "options": {"platform": "join", "code": "apmconsulting"}},
   {"id": "arcplace", "name": "Arcplace", "url": "https://career.arcplace.ch/", "kind": "swiss", "options": {"platform": "softgarden"}},
+  {"id": "arendi", "name": "Arendi AG", "url": "https://www.arendi.ch/firma", "kind": "pages", "options": {"watch": true, "empty": "Offene Stellen Wir freuen uns auf Ihren Besuch", "match": "/(?:jobs?|careers?|karriere|stellen?|offene-stellen|positions?)/[^#?/]+|/(?:job|stelle|vacancy|career)-[^/?]+|/(?:[^/]*)(?:job|stelle|inserat|vacancy|entwickler|engineer)[^/]*\\.pdf(?:\\?|$)", "location": "Hombrechtikon"}},
   {"id": "ase", "name": "ASE", "url": "https://ase.ch/about-ase/jobs/", "kind": "swiss", "options": {"platform": "join", "code": "aseag"}},
   {"id": "ategra", "name": "ATEGRA AG", "url": "https://ategra.ch/jobs/", "kind": "pages", "options": {"match": "/job/[^/?]+", "listing": "https://ategra.ch/jobs/professionals-offene-stellen/", "use_label": true, "location": "Zürich"}},
   {"id": "audi_revolut_f1_team", "name": "Audi Revolut F1 Team", "url": "https://www.audif1.com/en/careers", "kind": "feeds", "options": {"provider": "personio", "feed_url": "https://audif1.jobs.personio.de/xml?language=en"}},

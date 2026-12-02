@@ -3734,6 +3734,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "arendi",
+    name: "Arendi AG",
+    zurichGroup: "watch",
+    careersUrl: "https://www.arendi.ch/firma",
+    logoSrc: "/company-logos/arendi.svg",
+    logoAlt: "Arendi AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "ase",
     name: "ASE",
     zurichGroup: "watch",

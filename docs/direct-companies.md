@@ -396,6 +396,7 @@ vacancy-search API key.
 | amnis | [Careers](https://amnis-europe-ag.jobs.personio.com/) | Personio HTML vacancy catalog |
 | apm consulting (schweiz) ag | [Careers](https://apmconsulting.ch/karriere-jetzt-bewerben-apm-consulting/) | JOIN vacancy catalog |
 | Arcplace | [Careers](https://career.arcplace.ch/) | Softgarden vacancy catalog |
+| Arendi AG | [Careers](https://www.arendi.ch/firma) | Official vacancy listings and detailed job postings |
 | ASE | [Careers](https://ase.ch/about-ase/jobs/) | JOIN vacancy catalog |
 | ATEGRA AG | [Careers](https://ategra.ch/jobs/) | Official vacancy listings and detailed job postings |
 | Audi Revolut F1 Team | [Careers](https://www.audif1.com/en/careers) | Personio vacancy catalog |
