@@ -3754,6 +3754,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "asparagus_engineering",
+    name: "ASPARAGUS ENGINEERING AG",
+    zurichGroup: "watch",
+    careersUrl: "https://www.asparagus.engineering/karriere/",
+    logoSrc: "/company-logos/asparagus_engineering.svg",
+    logoAlt: "ASPARAGUS ENGINEERING AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "ategra",
     name: "ATEGRA AG",
     zurichGroup: "catalog",
