@@ -409,6 +409,7 @@ vacancy-search API key.
 | Barry Callebaut | [Careers](https://jobs.barry-callebaut.com/) | SuccessFactors vacancy catalog |
 | bbv Software Services | [Careers](https://bbv.ch/career/jobs/) | Official vacancy listings and detailed job postings |
 | Bechtle Schweiz | [Careers](https://jobs.bechtle.com/search/) | SuccessFactors vacancy catalog |
+| Bitforge AG | [Careers](https://bitforge.ch/jobs/) | Official vacancy listings and detailed job postings |
 | BlackRock | [Careers](https://careers.blackrock.com/en/search-jobs) | Official vacancy listings and detailed job postings |
 | BMW Schweiz | [Careers](https://www.bmwgroup.jobs/ch/de/jobs.html) | Bmw vacancy catalog |
 | braintec | [Careers](https://braintec.com/en/jobs) | Official vacancy listings and detailed job postings |

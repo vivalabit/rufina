@@ -3864,6 +3864,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "bitforge",
+    name: "Bitforge AG",
+    zurichGroup: "watch",
+    careersUrl: "https://bitforge.ch/jobs/",
+    logoSrc: "/company-logos/bitforge.svg",
+    logoAlt: "Bitforge AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "blackrock",
     name: "BlackRock",
     zurichGroup: "catalog",
