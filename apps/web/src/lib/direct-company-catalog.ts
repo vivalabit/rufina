@@ -4853,6 +4853,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "pidas",
+    name: "pidas",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.pidas.com/offene-stellen",
+    logoSrc: "/company-logos/pidas.svg",
+    logoAlt: "pidas initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
