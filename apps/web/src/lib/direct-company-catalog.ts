@@ -4883,6 +4883,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "prism_discovery",
+    name: "Prism Discovery AG",
+    zurichGroup: "watch",
+    careersUrl: "https://www.prism-discovery.ch/de/unternehmen/karriere/",
+    logoSrc: "/company-logos/prism_discovery.svg",
+    logoAlt: "Prism Discovery AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
