@@ -4993,6 +4993,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "redguard",
+    name: "Redguard",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.redguard.ch/",
+    logoSrc: "/company-logos/redguard.svg",
+    logoAlt: "Redguard initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
