@@ -4873,6 +4873,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "pom",
+    name: "pom+",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.pom.ch/de/jobs",
+    logoSrc: "/company-logos/pom.svg",
+    logoAlt: "pom+ initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

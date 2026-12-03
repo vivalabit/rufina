@@ -510,6 +510,7 @@ vacancy-search API key.
 | Perk (Yokoy) | [Careers](https://www.perk.com/de-ch/karriere/) | Ashby vacancy catalog |
 | pidas | [Careers](https://www.pidas.com/offene-stellen) | Official vacancy listings and detailed job postings |
 | Pinus AG | [Careers](https://pinus-buchhaltungssoftware.ch/offene-stellen/) | Pinus vacancy catalog |
+| pom+ | [Careers](https://www.pom.ch/de/jobs) | Pom vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
