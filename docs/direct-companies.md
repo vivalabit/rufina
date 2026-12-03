@@ -518,6 +518,7 @@ vacancy-search API key.
 | Puzzle ITC | [Careers](https://www.puzzle.ch/stellen) | Puzzle vacancy catalog |
 | PXL Vision | [Careers](https://pxl-vision.jobs.personio.com/) | Personio vacancy catalog |
 | Pädagogische Hochschule Zürich (PHZH) | [Careers](https://phzh.ch/ueber-die-phzh/jobs-und-karriere/offene-stellen/) | Refline vacancy catalog |
+| Qualivision AG | [Careers](https://www.qualivision.ch/career/) | Prospective vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

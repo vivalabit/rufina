@@ -4953,6 +4953,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "qualivision",
+    name: "Qualivision AG",
+    zurichGroup: "watch",
+    careersUrl: "https://www.qualivision.ch/career/",
+    logoSrc: "/company-logos/qualivision.svg",
+    logoAlt: "Qualivision AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
