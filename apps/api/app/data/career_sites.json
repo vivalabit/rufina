@@ -321,5 +321,6 @@
   {"id": "pinus", "name": "Pinus AG", "url": "https://pinus-buchhaltungssoftware.ch/offene-stellen/", "kind": "boards", "options": {"platform": "pinus"}},
   {"id": "pom", "name": "pom+", "url": "https://www.pom.ch/de/jobs", "kind": "swiss", "options": {"platform": "pom", "board": "https://www.pom.ch/de/api/jobs", "content": "//main"}},
   {"id": "prism_discovery", "name": "Prism Discovery AG", "url": "https://www.prism-discovery.ch/de/unternehmen/karriere/", "kind": "pages", "options": {"structured": true, "empty": "keine Stellen"}},
-  {"id": "procivis", "name": "Procivis AG", "url": "https://careers.procivis.ch/", "kind": "feeds", "options": {"provider": "recruitee", "feed_url": "https://careers.procivis.ch/api/offers/"}}
+  {"id": "procivis", "name": "Procivis AG", "url": "https://careers.procivis.ch/", "kind": "feeds", "options": {"provider": "recruitee", "feed_url": "https://careers.procivis.ch/api/offers/"}},
+  {"id": "profidata", "name": "Profidata AG", "url": "https://www.profidata.com/karriere", "kind": "feeds", "options": {"provider": "teamtailor", "feed_url": "https://jobs.profidata.com/jobs.json"}}
 ]

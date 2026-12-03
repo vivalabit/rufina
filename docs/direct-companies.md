@@ -513,6 +513,7 @@ vacancy-search API key.
 | pom+ | [Careers](https://www.pom.ch/de/jobs) | Pom vacancy catalog |
 | Prism Discovery AG | [Careers](https://www.prism-discovery.ch/de/unternehmen/karriere/) | Confirmed empty board. Monitors for structured JobPosting data |
 | Procivis AG | [Careers](https://careers.procivis.ch/) | Recruitee vacancy catalog |
+| Profidata AG | [Careers](https://www.profidata.com/karriere) | Teamtailor vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
