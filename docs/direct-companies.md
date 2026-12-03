@@ -521,6 +521,7 @@ vacancy-search API key.
 | Qualivision AG | [Careers](https://www.qualivision.ch/career/) | Prospective vacancy catalog |
 | QuantCo | [Careers](https://jobs.lever.co/quantco-) | Lever vacancy catalog |
 | QuEra Computing | [Careers](https://job-boards.greenhouse.io/queracomputinginc) | Greenhouse vacancy catalog |
+| Razoon AG | [Careers](https://www.razoon.com/de/ueber-uns/jobs) | Confirmed empty board. Monitors for structured JobPosting data |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

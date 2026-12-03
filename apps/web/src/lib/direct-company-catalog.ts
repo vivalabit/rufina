@@ -4983,6 +4983,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "razoon",
+    name: "Razoon AG",
+    zurichGroup: "watch",
+    careersUrl: "https://www.razoon.com/de/ueber-uns/jobs",
+    logoSrc: "/company-logos/razoon.svg",
+    logoAlt: "Razoon AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
