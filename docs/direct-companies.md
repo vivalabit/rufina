@@ -524,6 +524,7 @@ vacancy-search API key.
 | Razoon AG | [Careers](https://www.razoon.com/de/ueber-uns/jobs) | Confirmed empty board. Monitors for structured JobPosting data |
 | Redguard | [Careers](https://jobs.redguard.ch/) | Softgarden vacancy catalog |
 | Rflect AG | [Careers](https://rflect.ch/careers#open-role) | Official vacancy listings and detailed job postings |
+| Rieter | [Careers](https://www.rieter.com/careers/open-positions) | Solique vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

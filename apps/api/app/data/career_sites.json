@@ -332,5 +332,6 @@
   {"id": "quera_computing", "name": "QuEra Computing", "url": "https://job-boards.greenhouse.io/queracomputinginc", "kind": "feeds", "options": {"provider": "greenhouse", "feed_url": "https://boards-api.greenhouse.io/v1/boards/queracomputinginc/jobs"}},
   {"id": "razoon", "name": "Razoon AG", "url": "https://www.razoon.com/de/ueber-uns/jobs", "kind": "pages", "options": {"structured": true, "empty": "keine Stellen"}},
   {"id": "redguard", "name": "Redguard", "url": "https://jobs.redguard.ch/", "kind": "swiss", "options": {"platform": "softgarden"}},
-  {"id": "rflect", "name": "Rflect AG", "url": "https://rflect.ch/careers#open-role", "kind": "pages", "options": {"match": "/uploads/.*\\.pdf", "line": 1, "location": "Zürich"}}
+  {"id": "rflect", "name": "Rflect AG", "url": "https://rflect.ch/careers#open-role", "kind": "pages", "options": {"match": "/uploads/.*\\.pdf", "line": 1, "location": "Zürich"}},
+  {"id": "rieter", "name": "Rieter", "url": "https://www.rieter.com/careers/open-positions", "kind": "swiss", "options": {"platform": "solique", "board": "https://live.solique.ch/rieter/en/internet/", "format": "html"}}
 ]

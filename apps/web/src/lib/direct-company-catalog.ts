@@ -5013,6 +5013,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "rieter",
+    name: "Rieter",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.rieter.com/careers/open-positions",
+    logoSrc: "/company-logos/rieter.svg",
+    logoAlt: "Rieter initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
