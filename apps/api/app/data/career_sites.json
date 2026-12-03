@@ -315,5 +315,6 @@
   {"id": "optiml", "name": "OPTIML AG", "url": "https://www.optiml.com/company/#careers", "kind": "swiss", "options": {"platform": "join", "code": "optiml"}},
   {"id": "orell_fuessli", "name": "Orell Füssli", "url": "https://orellfuessli.com/karriere", "kind": "feeds", "options": {"provider": "recruitee", "feed_url": "https://orellfuessli.recruitee.com/api/offers"}},
   {"id": "packsys_global", "name": "PackSys Global", "url": "https://jobs.brueckner-group.com/packsysglobal/go/Jobs-Packsys-Global/9695001/", "kind": "enterprise", "options": {"platform": "successfactors", "locales": ["en_US", "de_DE"], "filter": "all"}},
-  {"id": "partnerre", "name": "PartnerRe", "url": "https://careers.partnerre.com/go/Open-Positions/9690501/?q=&sortColumn=sort_location&sortDirection=desc", "kind": "enterprise", "options": {"platform": "successfactors", "country": "CH"}}
+  {"id": "partnerre", "name": "PartnerRe", "url": "https://careers.partnerre.com/go/Open-Positions/9690501/?q=&sortColumn=sort_location&sortDirection=desc", "kind": "enterprise", "options": {"platform": "successfactors", "country": "CH"}},
+  {"id": "perk_yokoy", "name": "Perk (Yokoy)", "url": "https://www.perk.com/de-ch/karriere/", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/perk"}}
 ]

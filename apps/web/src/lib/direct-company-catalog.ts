@@ -4843,6 +4843,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "perk_yokoy",
+    name: "Perk (Yokoy)",
+    zurichGroup: "watch",
+    careersUrl: "https://www.perk.com/de-ch/karriere/",
+    logoSrc: "/company-logos/perk_yokoy.svg",
+    logoAlt: "Perk (Yokoy) initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

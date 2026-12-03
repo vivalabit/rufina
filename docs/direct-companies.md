@@ -507,6 +507,7 @@ vacancy-search API key.
 | Orell Füssli | [Careers](https://orellfuessli.com/karriere) | Recruitee vacancy catalog |
 | PackSys Global | [Careers](https://jobs.brueckner-group.com/packsysglobal/go/Jobs-Packsys-Global/9695001/) | SuccessFactors vacancy catalog |
 | PartnerRe | [Careers](https://careers.partnerre.com/go/Open-Positions/9690501/?q=&sortColumn=sort_location&sortDirection=desc) | SuccessFactors vacancy catalog |
+| Perk (Yokoy) | [Careers](https://www.perk.com/de-ch/karriere/) | Ashby vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
