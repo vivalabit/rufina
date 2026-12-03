@@ -4923,6 +4923,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "puzzle_itc",
+    name: "Puzzle ITC",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.puzzle.ch/stellen",
+    logoSrc: "/company-logos/puzzle_itc.svg",
+    logoAlt: "Puzzle ITC initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
