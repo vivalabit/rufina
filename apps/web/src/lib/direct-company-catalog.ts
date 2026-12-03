@@ -4913,6 +4913,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "publicis_sapient",
+    name: "Publicis Sapient",
+    zurichGroup: "watch",
+    careersUrl: "https://careers.publicissapient.com/job-search?country=Switzerland",
+    logoSrc: "/company-logos/publicis_sapient.svg",
+    logoAlt: "Publicis Sapient initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
