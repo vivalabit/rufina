@@ -4973,6 +4973,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "quera_computing",
+    name: "QuEra Computing",
+    zurichGroup: "catalog",
+    careersUrl: "https://job-boards.greenhouse.io/queracomputinginc",
+    logoSrc: "/company-logos/quera_computing.svg",
+    logoAlt: "QuEra Computing initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
