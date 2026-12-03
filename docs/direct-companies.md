@@ -509,6 +509,7 @@ vacancy-search API key.
 | PartnerRe | [Careers](https://careers.partnerre.com/go/Open-Positions/9690501/?q=&sortColumn=sort_location&sortDirection=desc) | SuccessFactors vacancy catalog |
 | Perk (Yokoy) | [Careers](https://www.perk.com/de-ch/karriere/) | Ashby vacancy catalog |
 | pidas | [Careers](https://www.pidas.com/offene-stellen) | Official vacancy listings and detailed job postings |
+| Pinus AG | [Careers](https://pinus-buchhaltungssoftware.ch/offene-stellen/) | Pinus vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

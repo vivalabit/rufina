@@ -317,5 +317,6 @@
   {"id": "packsys_global", "name": "PackSys Global", "url": "https://jobs.brueckner-group.com/packsysglobal/go/Jobs-Packsys-Global/9695001/", "kind": "enterprise", "options": {"platform": "successfactors", "locales": ["en_US", "de_DE"], "filter": "all"}},
   {"id": "partnerre", "name": "PartnerRe", "url": "https://careers.partnerre.com/go/Open-Positions/9690501/?q=&sortColumn=sort_location&sortDirection=desc", "kind": "enterprise", "options": {"platform": "successfactors", "country": "CH"}},
   {"id": "perk_yokoy", "name": "Perk (Yokoy)", "url": "https://www.perk.com/de-ch/karriere/", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/perk"}},
-  {"id": "pidas", "name": "pidas", "url": "https://www.pidas.com/offene-stellen", "kind": "pages", "options": {"listing": "https://pidasag.onlyfy.jobs/candidate/widget/poeulvex", "match": "/poeulvex/job/", "use_label": true, "body": "#jobAdContainer", "location_pattern": "Vollzeit I ([^,]+),", "swiss_only": true}}
+  {"id": "pidas", "name": "pidas", "url": "https://www.pidas.com/offene-stellen", "kind": "pages", "options": {"listing": "https://pidasag.onlyfy.jobs/candidate/widget/poeulvex", "match": "/poeulvex/job/", "use_label": true, "body": "#jobAdContainer", "location_pattern": "Vollzeit I ([^,]+),", "swiss_only": true}},
+  {"id": "pinus", "name": "Pinus AG", "url": "https://pinus-buchhaltungssoftware.ch/offene-stellen/", "kind": "boards", "options": {"platform": "pinus"}}
 ]

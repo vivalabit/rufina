@@ -4863,6 +4863,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "pinus",
+    name: "Pinus AG",
+    zurichGroup: "catalog",
+    careersUrl: "https://pinus-buchhaltungssoftware.ch/offene-stellen/",
+    logoSrc: "/company-logos/pinus.svg",
+    logoAlt: "Pinus AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
