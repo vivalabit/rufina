@@ -4943,6 +4943,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "phzh",
+    name: "Pädagogische Hochschule Zürich (PHZH)",
+    zurichGroup: "catalog",
+    careersUrl: "https://phzh.ch/ueber-die-phzh/jobs-und-karriere/offene-stellen/",
+    logoSrc: "/company-logos/phzh.svg",
+    logoAlt: "Pädagogische Hochschule Zürich (PHZH) initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
