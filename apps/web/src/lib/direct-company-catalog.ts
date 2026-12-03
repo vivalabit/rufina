@@ -5003,6 +5003,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "rflect",
+    name: "Rflect AG",
+    zurichGroup: "catalog",
+    careersUrl: "https://rflect.ch/careers#open-role",
+    logoSrc: "/company-logos/rflect.svg",
+    logoAlt: "Rflect AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

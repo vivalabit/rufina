@@ -523,6 +523,7 @@ vacancy-search API key.
 | QuEra Computing | [Careers](https://job-boards.greenhouse.io/queracomputinginc) | Greenhouse vacancy catalog |
 | Razoon AG | [Careers](https://www.razoon.com/de/ueber-uns/jobs) | Confirmed empty board. Monitors for structured JobPosting data |
 | Redguard | [Careers](https://jobs.redguard.ch/) | Softgarden vacancy catalog |
+| Rflect AG | [Careers](https://rflect.ch/careers#open-role) | Official vacancy listings and detailed job postings |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
