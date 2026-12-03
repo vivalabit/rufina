@@ -4823,6 +4823,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "packsys_global",
+    name: "PackSys Global",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.brueckner-group.com/packsysglobal/go/Jobs-Packsys-Global/9695001/",
+    logoSrc: "/company-logos/packsys_global.svg",
+    logoAlt: "PackSys Global initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

@@ -505,6 +505,7 @@ vacancy-search API key.
 | Oniva AG | [Careers](https://www.oniva.events/jobs) | Official vacancy listings and detailed job postings |
 | OPTIML AG | [Careers](https://www.optiml.com/company/#careers) | JOIN vacancy catalog |
 | Orell Füssli | [Careers](https://orellfuessli.com/karriere) | Recruitee vacancy catalog |
+| PackSys Global | [Careers](https://jobs.brueckner-group.com/packsysglobal/go/Jobs-Packsys-Global/9695001/) | SuccessFactors vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
