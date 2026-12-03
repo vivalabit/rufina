@@ -4833,6 +4833,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "partnerre",
+    name: "PartnerRe",
+    zurichGroup: "catalog",
+    careersUrl: "https://careers.partnerre.com/go/Open-Positions/9690501/?q=&sortColumn=sort_location&sortDirection=desc",
+    logoSrc: "/company-logos/partnerre.svg",
+    logoAlt: "PartnerRe initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
