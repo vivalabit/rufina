@@ -327,5 +327,6 @@
   {"id": "puzzle_itc", "name": "Puzzle ITC", "url": "https://www.puzzle.ch/stellen", "kind": "swiss", "options": {"platform": "puzzle", "board": "https://www.puzzle.ch/wp-json/wte/paginator/job", "content": "//section[contains(@class,\"jobs__post__content\")]"}},
   {"id": "pxl_vision", "name": "PXL Vision", "url": "https://pxl-vision.jobs.personio.com/", "kind": "feeds", "options": {"provider": "personio", "feed_url": "https://pxl-vision.jobs.personio.com/xml?language=en"}},
   {"id": "phzh", "name": "Pädagogische Hochschule Zürich (PHZH)", "url": "https://phzh.ch/ueber-die-phzh/jobs-und-karriere/offene-stellen/", "kind": "swiss", "options": {"platform": "refline", "code": "590724"}},
-  {"id": "qualivision", "name": "Qualivision AG", "url": "https://www.qualivision.ch/career/", "kind": "swiss", "options": {"platform": "prospective", "code": "1006235", "brand": "QualiVision"}}
+  {"id": "qualivision", "name": "Qualivision AG", "url": "https://www.qualivision.ch/career/", "kind": "swiss", "options": {"platform": "prospective", "code": "1006235", "brand": "QualiVision"}},
+  {"id": "quantco", "name": "QuantCo", "url": "https://jobs.lever.co/quantco-", "kind": "feeds", "options": {"provider": "lever", "feed_url": "https://api.lever.co/v0/postings/quantco-?mode=json"}}
 ]

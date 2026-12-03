@@ -4963,6 +4963,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "quantco",
+    name: "QuantCo",
+    zurichGroup: "watch",
+    careersUrl: "https://jobs.lever.co/quantco-",
+    logoSrc: "/company-logos/quantco.svg",
+    logoAlt: "QuantCo initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

@@ -519,6 +519,7 @@ vacancy-search API key.
 | PXL Vision | [Careers](https://pxl-vision.jobs.personio.com/) | Personio vacancy catalog |
 | Pädagogische Hochschule Zürich (PHZH) | [Careers](https://phzh.ch/ueber-die-phzh/jobs-und-karriere/offene-stellen/) | Refline vacancy catalog |
 | Qualivision AG | [Careers](https://www.qualivision.ch/career/) | Prospective vacancy catalog |
+| QuantCo | [Careers](https://jobs.lever.co/quantco-) | Lever vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
