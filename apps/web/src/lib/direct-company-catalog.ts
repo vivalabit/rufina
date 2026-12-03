@@ -4893,6 +4893,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "procivis",
+    name: "Procivis AG",
+    zurichGroup: "watch",
+    careersUrl: "https://careers.procivis.ch/",
+    logoSrc: "/company-logos/procivis.svg",
+    logoAlt: "Procivis AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
