@@ -516,6 +516,7 @@ vacancy-search API key.
 | Profidata AG | [Careers](https://www.profidata.com/karriere) | Teamtailor vacancy catalog |
 | Publicis Sapient | [Careers](https://careers.publicissapient.com/job-search?country=Switzerland) | Publicis vacancy catalog |
 | Puzzle ITC | [Careers](https://www.puzzle.ch/stellen) | Puzzle vacancy catalog |
+| PXL Vision | [Careers](https://pxl-vision.jobs.personio.com/) | Personio vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

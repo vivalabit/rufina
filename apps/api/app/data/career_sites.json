@@ -324,5 +324,6 @@
   {"id": "procivis", "name": "Procivis AG", "url": "https://careers.procivis.ch/", "kind": "feeds", "options": {"provider": "recruitee", "feed_url": "https://careers.procivis.ch/api/offers/"}},
   {"id": "profidata", "name": "Profidata AG", "url": "https://www.profidata.com/karriere", "kind": "feeds", "options": {"provider": "teamtailor", "feed_url": "https://jobs.profidata.com/jobs.json"}},
   {"id": "publicis_sapient", "name": "Publicis Sapient", "url": "https://careers.publicissapient.com/job-search?country=Switzerland", "kind": "extra", "options": {"provider": "publicis"}},
-  {"id": "puzzle_itc", "name": "Puzzle ITC", "url": "https://www.puzzle.ch/stellen", "kind": "swiss", "options": {"platform": "puzzle", "board": "https://www.puzzle.ch/wp-json/wte/paginator/job", "content": "//section[contains(@class,\"jobs__post__content\")]"}}
+  {"id": "puzzle_itc", "name": "Puzzle ITC", "url": "https://www.puzzle.ch/stellen", "kind": "swiss", "options": {"platform": "puzzle", "board": "https://www.puzzle.ch/wp-json/wte/paginator/job", "content": "//section[contains(@class,\"jobs__post__content\")]"}},
+  {"id": "pxl_vision", "name": "PXL Vision", "url": "https://pxl-vision.jobs.personio.com/", "kind": "feeds", "options": {"provider": "personio", "feed_url": "https://pxl-vision.jobs.personio.com/xml?language=en"}}
 ]

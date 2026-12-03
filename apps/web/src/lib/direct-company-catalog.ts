@@ -4933,6 +4933,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "pxl_vision",
+    name: "PXL Vision",
+    zurichGroup: "catalog",
+    careersUrl: "https://pxl-vision.jobs.personio.com/",
+    logoSrc: "/company-logos/pxl_vision.svg",
+    logoAlt: "PXL Vision initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
