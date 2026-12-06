@@ -5033,6 +5033,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "rockon_digital_evolution",
+    name: "ROCKON Digital Evolution",
+    zurichGroup: "watch",
+    careersUrl: "https://www.rockondigital.ch/careers",
+    logoSrc: "/company-logos/rockon_digital_evolution.svg",
+    logoAlt: "ROCKON Digital Evolution initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

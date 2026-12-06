@@ -526,6 +526,7 @@ vacancy-search API key.
 | Rflect AG | [Careers](https://rflect.ch/careers#open-role) | Official vacancy listings and detailed job postings |
 | Rieter | [Careers](https://www.rieter.com/careers/open-positions) | Solique vacancy catalog |
 | RIZ AG | [Careers](https://www.rizag.ch/ueber-uns/jobs-karriere) | Confirmed empty board. Monitors for structured JobPosting data |
+| ROCKON Digital Evolution | [Careers](https://www.rockondigital.ch/careers) | Confirmed empty board. Monitors for structured JobPosting data |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
