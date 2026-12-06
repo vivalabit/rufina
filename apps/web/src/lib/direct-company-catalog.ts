@@ -5083,6 +5083,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "schulthess_klinik",
+    name: "Schulthess Klinik",
+    zurichGroup: "catalog",
+    careersUrl: "https://job.schulthess-klinik.ch/",
+    logoSrc: "/company-logos/schulthess_klinik.svg",
+    logoAlt: "Schulthess Klinik initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
