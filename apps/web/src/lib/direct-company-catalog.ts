@@ -5023,6 +5023,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "riz",
+    name: "RIZ AG",
+    zurichGroup: "watch",
+    careersUrl: "https://www.rizag.ch/ueber-uns/jobs-karriere",
+    logoSrc: "/company-logos/riz.svg",
+    logoAlt: "RIZ AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

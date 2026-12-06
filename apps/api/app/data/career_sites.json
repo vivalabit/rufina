@@ -333,5 +333,6 @@
   {"id": "razoon", "name": "Razoon AG", "url": "https://www.razoon.com/de/ueber-uns/jobs", "kind": "pages", "options": {"structured": true, "empty": "keine Stellen"}},
   {"id": "redguard", "name": "Redguard", "url": "https://jobs.redguard.ch/", "kind": "swiss", "options": {"platform": "softgarden"}},
   {"id": "rflect", "name": "Rflect AG", "url": "https://rflect.ch/careers#open-role", "kind": "pages", "options": {"match": "/uploads/.*\\.pdf", "line": 1, "location": "Zürich"}},
-  {"id": "rieter", "name": "Rieter", "url": "https://www.rieter.com/careers/open-positions", "kind": "swiss", "options": {"platform": "solique", "board": "https://live.solique.ch/rieter/en/internet/", "format": "html"}}
+  {"id": "rieter", "name": "Rieter", "url": "https://www.rieter.com/careers/open-positions", "kind": "swiss", "options": {"platform": "solique", "board": "https://live.solique.ch/rieter/en/internet/", "format": "html"}},
+  {"id": "riz", "name": "RIZ AG", "url": "https://www.rizag.ch/ueber-uns/jobs-karriere", "kind": "pages", "options": {"structured": true, "empty": "Team ist aktuell komplett"}}
 ]
