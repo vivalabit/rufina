@@ -335,5 +335,6 @@
   {"id": "rflect", "name": "Rflect AG", "url": "https://rflect.ch/careers#open-role", "kind": "pages", "options": {"match": "/uploads/.*\\.pdf", "line": 1, "location": "Zürich"}},
   {"id": "rieter", "name": "Rieter", "url": "https://www.rieter.com/careers/open-positions", "kind": "swiss", "options": {"platform": "solique", "board": "https://live.solique.ch/rieter/en/internet/", "format": "html"}},
   {"id": "riz", "name": "RIZ AG", "url": "https://www.rizag.ch/ueber-uns/jobs-karriere", "kind": "pages", "options": {"structured": true, "empty": "Team ist aktuell komplett"}},
-  {"id": "rockon_digital_evolution", "name": "ROCKON Digital Evolution", "url": "https://www.rockondigital.ch/careers", "kind": "pages", "options": {"structured": true, "empty": "No items found"}}
+  {"id": "rockon_digital_evolution", "name": "ROCKON Digital Evolution", "url": "https://www.rockondigital.ch/careers", "kind": "pages", "options": {"structured": true, "empty": "No items found"}},
+  {"id": "rtp", "name": "RTP GmbH", "url": "https://www.rtp.ch/jobs", "kind": "pages", "options": {"match": "^/jobs/[a-z0-9-]+-\\d+$", "empty": "Initiativbewerbung", "location": "Switzerland"}}
 ]

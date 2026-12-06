@@ -5043,6 +5043,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "rtp",
+    name: "RTP GmbH",
+    zurichGroup: "watch",
+    careersUrl: "https://www.rtp.ch/jobs",
+    logoSrc: "/company-logos/rtp.svg",
+    logoAlt: "RTP GmbH initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
