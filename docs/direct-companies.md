@@ -528,6 +528,7 @@ vacancy-search API key.
 | RIZ AG | [Careers](https://www.rizag.ch/ueber-uns/jobs-karriere) | Confirmed empty board. Monitors for structured JobPosting data |
 | ROCKON Digital Evolution | [Careers](https://www.rockondigital.ch/careers) | Confirmed empty board. Monitors for structured JobPosting data |
 | RTP GmbH | [Careers](https://www.rtp.ch/jobs) | Official vacancy listings and detailed job postings |
+| Scandit | [Careers](https://www.scandit.com/careers/) | Greenhouse vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

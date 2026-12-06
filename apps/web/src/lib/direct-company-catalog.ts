@@ -5053,6 +5053,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "scandit",
+    name: "Scandit",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.scandit.com/careers/",
+    logoSrc: "/company-logos/scandit.svg",
+    logoAlt: "Scandit initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
