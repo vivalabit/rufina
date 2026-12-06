@@ -532,6 +532,7 @@ vacancy-search API key.
 | Schonfeld | [Careers](https://job-boards.greenhouse.io/schonfeld) | Greenhouse vacancy catalog |
 | Schroders | [Careers](https://www.schroders.com/en-ch/ch/professional/about-us/careers/) | Oracle vacancy catalog |
 | Schulthess Klinik | [Careers](https://job.schulthess-klinik.ch/) | Prospective vacancy catalog |
+| Schweizerische Rettungsflugwacht Rega | [Careers](https://www.rega.ch/ueber-uns/arbeiten-bei-der-rega#stellenangebote) | Official vacancy listings and detailed job postings |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

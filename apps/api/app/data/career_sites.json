@@ -340,5 +340,6 @@
   {"id": "scandit", "name": "Scandit", "url": "https://www.scandit.com/careers/", "kind": "feeds", "options": {"provider": "greenhouse", "feed_url": "https://boards-api.greenhouse.io/v1/boards/scandit/jobs"}},
   {"id": "schonfeld", "name": "Schonfeld", "url": "https://job-boards.greenhouse.io/schonfeld", "kind": "feeds", "options": {"provider": "greenhouse", "feed_url": "https://boards-api.greenhouse.io/v1/boards/schonfeld/jobs"}},
   {"id": "schroders", "name": "Schroders", "url": "https://www.schroders.com/en-ch/ch/professional/about-us/careers/", "kind": "enterprise", "options": {"platform": "oracle", "board": "https://ekbq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/jobs"}},
-  {"id": "schulthess_klinik", "name": "Schulthess Klinik", "url": "https://job.schulthess-klinik.ch/", "kind": "swiss", "options": {"platform": "prospective", "code": "1007262"}}
+  {"id": "schulthess_klinik", "name": "Schulthess Klinik", "url": "https://job.schulthess-klinik.ch/", "kind": "swiss", "options": {"platform": "prospective", "code": "1007262"}},
+  {"id": "rega", "name": "Schweizerische Rettungsflugwacht Rega", "url": "https://www.rega.ch/ueber-uns/arbeiten-bei-der-rega#stellenangebote", "kind": "pages", "options": {"listing": "https://rega-jobs.ch/", "match": "-de-j\\d+\\.html"}}
 ]

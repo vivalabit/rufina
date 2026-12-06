@@ -5093,6 +5093,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "rega",
+    name: "Schweizerische Rettungsflugwacht Rega",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.rega.ch/ueber-uns/arbeiten-bei-der-rega#stellenangebote",
+    logoSrc: "/company-logos/rega.svg",
+    logoAlt: "Schweizerische Rettungsflugwacht Rega initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
