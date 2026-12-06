@@ -5073,6 +5073,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "schroders",
+    name: "Schroders",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.schroders.com/en-ch/ch/professional/about-us/careers/",
+    logoSrc: "/company-logos/schroders.svg",
+    logoAlt: "Schroders initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

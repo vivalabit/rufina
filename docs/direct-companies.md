@@ -530,6 +530,7 @@ vacancy-search API key.
 | RTP GmbH | [Careers](https://www.rtp.ch/jobs) | Official vacancy listings and detailed job postings |
 | Scandit | [Careers](https://www.scandit.com/careers/) | Greenhouse vacancy catalog |
 | Schonfeld | [Careers](https://job-boards.greenhouse.io/schonfeld) | Greenhouse vacancy catalog |
+| Schroders | [Careers](https://www.schroders.com/en-ch/ch/professional/about-us/careers/) | Oracle vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

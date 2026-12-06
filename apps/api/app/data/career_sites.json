@@ -338,5 +338,6 @@
   {"id": "rockon_digital_evolution", "name": "ROCKON Digital Evolution", "url": "https://www.rockondigital.ch/careers", "kind": "pages", "options": {"structured": true, "empty": "No items found"}},
   {"id": "rtp", "name": "RTP GmbH", "url": "https://www.rtp.ch/jobs", "kind": "pages", "options": {"match": "^/jobs/[a-z0-9-]+-\\d+$", "empty": "Initiativbewerbung", "location": "Switzerland"}},
   {"id": "scandit", "name": "Scandit", "url": "https://www.scandit.com/careers/", "kind": "feeds", "options": {"provider": "greenhouse", "feed_url": "https://boards-api.greenhouse.io/v1/boards/scandit/jobs"}},
-  {"id": "schonfeld", "name": "Schonfeld", "url": "https://job-boards.greenhouse.io/schonfeld", "kind": "feeds", "options": {"provider": "greenhouse", "feed_url": "https://boards-api.greenhouse.io/v1/boards/schonfeld/jobs"}}
+  {"id": "schonfeld", "name": "Schonfeld", "url": "https://job-boards.greenhouse.io/schonfeld", "kind": "feeds", "options": {"provider": "greenhouse", "feed_url": "https://boards-api.greenhouse.io/v1/boards/schonfeld/jobs"}},
+  {"id": "schroders", "name": "Schroders", "url": "https://www.schroders.com/en-ch/ch/professional/about-us/careers/", "kind": "enterprise", "options": {"platform": "oracle", "board": "https://ekbq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/jobs"}}
 ]
