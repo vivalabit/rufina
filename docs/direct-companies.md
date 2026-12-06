@@ -529,6 +529,7 @@ vacancy-search API key.
 | ROCKON Digital Evolution | [Careers](https://www.rockondigital.ch/careers) | Confirmed empty board. Monitors for structured JobPosting data |
 | RTP GmbH | [Careers](https://www.rtp.ch/jobs) | Official vacancy listings and detailed job postings |
 | Scandit | [Careers](https://www.scandit.com/careers/) | Greenhouse vacancy catalog |
+| Schonfeld | [Careers](https://job-boards.greenhouse.io/schonfeld) | Greenhouse vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

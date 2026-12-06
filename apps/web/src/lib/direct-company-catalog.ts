@@ -5063,6 +5063,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "schonfeld",
+    name: "Schonfeld",
+    zurichGroup: "catalog",
+    careersUrl: "https://job-boards.greenhouse.io/schonfeld",
+    logoSrc: "/company-logos/schonfeld.svg",
+    logoAlt: "Schonfeld initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
