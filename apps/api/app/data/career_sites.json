@@ -284,6 +284,7 @@
   {"id": "goldman_sachs", "name": "Goldman Sachs", "url": "https://higher.gs.com/results", "kind": "recover_feeds", "options": {"platform": "goldman"}},
   {"id": "gotom", "name": "goTom AG", "url": "https://gotom.io/about-us/career-opportunities/", "kind": "swiss", "options": {"platform": "join", "code": "gotom"}},
   {"id": "greenliff", "name": "Greenliff AG", "url": "https://www.greenliff.swiss/en/career", "kind": "pages", "options": {"watch": true, "empty": "Check out our open positions! We like to do things differently", "match": "/(?:jobs?|careers?|karriere|stellen?|offene-stellen|positions?)/[^#?/]+|/(?:job|stelle|vacancy|career)-[^/?]+|/(?:[^/]*)(?:job|stelle|inserat|vacancy|entwickler|engineer)[^/]*\\.pdf(?:\\?|$)", "location": "Rümlang"}},
+  {"id": "hapa_coesia", "name": "Hapa / Coesia", "url": "https://www.coesia.com/en/careers-hapa", "kind": "recover_feeds", "options": {"platform": "hapa"}},
   {"id": "helmedica_ag_rockethealth", "name": "helmedica AG / Rockethealth", "url": "https://helmedica.com/ueber-uns/jobs/", "kind": "pages", "options": {"structured": true, "empty": "keine offenen Stellen"}},
   {"id": "hosttech", "name": "hosttech GmbH", "url": "https://www.hosttech.ch/unternehmen/jobs/", "kind": "pages", "options": {"structured": true, "empty": "keine Stellenangebote offen"}},
   {"id": "houzy_swiss_digital_home", "name": "Houzy / swiss digital home", "url": "https://join.com/companies/houzy", "kind": "swiss", "options": {"platform": "join", "code": "houzy"}},

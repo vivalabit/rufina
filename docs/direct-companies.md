@@ -475,6 +475,7 @@ vacancy-search API key.
 | Goldman Sachs | [Careers](https://higher.gs.com/results) | Goldman vacancy catalog |
 | goTom AG | [Careers](https://gotom.io/about-us/career-opportunities/) | JOIN vacancy catalog |
 | Greenliff AG | [Careers](https://www.greenliff.swiss/en/career) | Official vacancy listings and detailed job postings |
+| Hapa / Coesia | [Careers](https://www.coesia.com/en/careers-hapa) | Hapa vacancy catalog |
 | helmedica AG / Rockethealth | [Careers](https://helmedica.com/ueber-uns/jobs/) | Confirmed empty board. Monitors for structured JobPosting data |
 | hosttech GmbH | [Careers](https://www.hosttech.ch/unternehmen/jobs/) | Confirmed empty board. Monitors for structured JobPosting data |
 | Houzy / swiss digital home | [Careers](https://join.com/companies/houzy) | JOIN vacancy catalog |

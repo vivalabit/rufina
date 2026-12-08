@@ -4524,6 +4524,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "hapa_coesia",
+    name: "Hapa / Coesia",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.coesia.com/en/careers-hapa",
+    logoSrc: "/company-logos/hapa_coesia.svg",
+    logoAlt: "Hapa / Coesia initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "helmedica_ag_rockethealth",
     name: "helmedica AG / Rockethealth",
     zurichGroup: "watch",
