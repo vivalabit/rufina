@@ -4634,6 +4634,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "innotix",
+    name: "InnoTix AG",
+    zurichGroup: "watch",
+    careersUrl: "https://www.innotix.com/jobs",
+    logoSrc: "/company-logos/innotix.svg",
+    logoAlt: "InnoTix AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "hfh",
     name: "Interkantonale Hochschule für Heilpädagogik (HfH)",
     zurichGroup: "catalog",
