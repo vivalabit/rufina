@@ -481,6 +481,7 @@ vacancy-search API key.
 | Houzy / swiss digital home | [Careers](https://join.com/companies/houzy) | JOIN vacancy catalog |
 | igeeks AG | [Careers](https://www.igeeks.ch/karriere/) | Zoho vacancy catalog |
 | inaffect AG | [Careers](https://www.inaffect.net/de/jobs) | Official vacancy listings and detailed job postings |
+| Incentage AG | [Careers](https://www.incentage.com/careers) | Official vacancy listings and detailed job postings |
 | Infosys Consulting Europe | [Careers](https://apply.workable.com/infosys-consulting-europe/) | Workable vacancy catalog |
 | Interkantonale Hochschule für Heilpädagogik (HfH) | [Careers](https://www.hfh.ch/ueber-uns/teil-der-hfh-werden) | Refline vacancy catalog |
 | Inventage | [Careers](https://inventage.com/menschen/bewerberinfos) | Official vacancy listings and detailed job postings |

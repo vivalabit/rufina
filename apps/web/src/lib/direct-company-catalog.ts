@@ -4584,6 +4584,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "incentage",
+    name: "Incentage AG",
+    zurichGroup: "watch",
+    careersUrl: "https://www.incentage.com/careers",
+    logoSrc: "/company-logos/incentage.svg",
+    logoAlt: "Incentage AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "infosys_consulting_europe",
     name: "Infosys Consulting Europe",
     zurichGroup: "watch",
