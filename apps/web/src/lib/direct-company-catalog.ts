@@ -4444,6 +4444,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "gesundheitswelt_zollikerberg",
+    name: "Gesundheitswelt Zollikerberg",
+    zurichGroup: "catalog",
+    careersUrl: "https://gesundheitswelt-zollikerberg.ch/de/jobs-karriere/offene-stellen",
+    logoSrc: "/company-logos/gesundheitswelt_zollikerberg.svg",
+    logoAlt: "Gesundheitswelt Zollikerberg initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "glattwerk",
     name: "Glattwerk AG",
     zurichGroup: "catalog",
