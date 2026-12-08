@@ -509,6 +509,7 @@ vacancy-search API key.
 | Lightly | [Careers](https://lightly.ai/careers) | JOIN vacancy catalog |
 | Liip | [Careers](https://jobs.liip.ch/) | Teamtailor vacancy catalog |
 | LimeFlight AG | [Careers](https://career.limeflight.com/) | Recruitee vacancy catalog |
+| localsearch (Swisscom Directories) | [Careers](https://karriere.localsearch.ch/) | Jobylon vacancy catalog |
 | LocalStack | [Careers](https://jobs.ashbyhq.com/localstack) | Ashby vacancy catalog |
 | Logifleet AG | [Careers](https://www.logifleet.ch/career) | Confirmed empty board. Monitors for structured JobPosting data |
 | Lowgile AG | [Careers](https://lowgile.com/career) | Official vacancy listings and detailed job postings |

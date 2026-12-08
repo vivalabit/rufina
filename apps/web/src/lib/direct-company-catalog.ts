@@ -4864,6 +4864,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "localsearch_swisscom_director",
+    name: "localsearch (Swisscom Directories)",
+    zurichGroup: "catalog",
+    careersUrl: "https://karriere.localsearch.ch/",
+    logoSrc: "/company-logos/localsearch_swisscom_director.svg",
+    logoAlt: "localsearch (Swisscom Directories) initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "localstack",
     name: "LocalStack",
     zurichGroup: "watch",
