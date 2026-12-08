@@ -4644,6 +4644,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "integrierte_psychiatrie_winte",
+    name: "Integrierte Psychiatrie Winterthur – Zürcher Unterland (ipw)",
+    zurichGroup: "catalog",
+    careersUrl: "https://ipw.ch/karriere/jobs/job-portal",
+    logoSrc: "/company-logos/integrierte_psychiatrie_winte.svg",
+    logoAlt: "Integrierte Psychiatrie Winterthur – Zürcher Unterland (ipw) initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "hfh",
     name: "Interkantonale Hochschule für Heilpädagogik (HfH)",
     zurichGroup: "catalog",

@@ -487,6 +487,7 @@ vacancy-search API key.
 | Infosys Consulting Europe | [Careers](https://apply.workable.com/infosys-consulting-europe/) | Workable vacancy catalog |
 | Init7 | [Careers](https://www.init7.net/de/init7/jobs) | Init7 vacancy catalog |
 | InnoTix AG | [Careers](https://www.innotix.com/jobs) | Official vacancy listings and detailed job postings |
+| Integrierte Psychiatrie Winterthur – Zürcher Unterland (ipw) | [Careers](https://ipw.ch/karriere/jobs/job-portal) | Ipw vacancy catalog |
 | Interkantonale Hochschule für Heilpädagogik (HfH) | [Careers](https://www.hfh.ch/ueber-uns/teil-der-hfh-werden) | Refline vacancy catalog |
 | Inventage | [Careers](https://inventage.com/menschen/bewerberinfos) | Official vacancy listings and detailed job postings |
 | Inware AG | [Careers](https://www.inware.ch/de/talentsuche) | Confirmed empty board. Monitors for structured JobPosting data |
