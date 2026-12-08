@@ -4464,6 +4464,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "global_it",
+    name: "Global IT",
+    zurichGroup: "watch",
+    careersUrl: "https://www.global-it.ch/jobs/",
+    logoSrc: "/company-logos/global_it.svg",
+    logoAlt: "Global IT initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "gobugfree",
     name: "GObugfree AG",
     zurichGroup: "catalog",

@@ -469,6 +469,7 @@ vacancy-search API key.
 | Gemeinde Horgen | [Careers](https://jobs.horgen.ch/stellenangebote.html) | Official vacancy listings and detailed job postings |
 | Gesundheitswelt Zollikerberg | [Careers](https://gesundheitswelt-zollikerberg.ch/de/jobs-karriere/offene-stellen) | Zollikerberg vacancy catalog |
 | Glattwerk AG | [Careers](https://www.glattwerk.ch/ueber-uns/jobs) | Official vacancy listings and detailed job postings |
+| Global IT | [Careers](https://www.global-it.ch/jobs/) | Official vacancy listings and detailed job postings |
 | GObugfree AG | [Careers](https://gobugfree.com/jobs) | Official vacancy listings and detailed job postings |
 | Goldbach | [Careers](https://jobs.goldbach.com/) | Teamtailor vacancy catalog |
 | goTom AG | [Careers](https://gotom.io/about-us/career-opportunities/) | JOIN vacancy catalog |
