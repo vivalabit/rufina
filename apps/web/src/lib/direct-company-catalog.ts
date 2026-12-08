@@ -4604,6 +4604,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "infosys",
+    name: "Infosys",
+    zurichGroup: "catalog",
+    careersUrl: "https://career.infosys.com/",
+    logoSrc: "/company-logos/infosys.svg",
+    logoAlt: "Infosys initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "infosys_consulting_europe",
     name: "Infosys Consulting Europe",
     zurichGroup: "watch",
