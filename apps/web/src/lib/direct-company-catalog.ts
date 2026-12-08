@@ -4624,6 +4624,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "init7",
+    name: "Init7",
+    zurichGroup: "watch",
+    careersUrl: "https://www.init7.net/de/init7/jobs",
+    logoSrc: "/company-logos/init7.svg",
+    logoAlt: "Init7 initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "hfh",
     name: "Interkantonale Hochschule für Heilpädagogik (HfH)",
     zurichGroup: "catalog",

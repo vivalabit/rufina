@@ -485,6 +485,7 @@ vacancy-search API key.
 | Inetum Schweiz AG | [Careers](https://inetumschweiz.ch/karriere/) | SmartRecruiters vacancy catalog |
 | Infosys | [Careers](https://career.infosys.com/) | Infosys vacancy catalog |
 | Infosys Consulting Europe | [Careers](https://apply.workable.com/infosys-consulting-europe/) | Workable vacancy catalog |
+| Init7 | [Careers](https://www.init7.net/de/init7/jobs) | Init7 vacancy catalog |
 | Interkantonale Hochschule für Heilpädagogik (HfH) | [Careers](https://www.hfh.ch/ueber-uns/teil-der-hfh-werden) | Refline vacancy catalog |
 | Inventage | [Careers](https://inventage.com/menschen/bewerberinfos) | Official vacancy listings and detailed job postings |
 | Inware AG | [Careers](https://www.inware.ch/de/talentsuche) | Confirmed empty board. Monitors for structured JobPosting data |
