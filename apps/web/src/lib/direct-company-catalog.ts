@@ -4494,6 +4494,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "goldman_sachs",
+    name: "Goldman Sachs",
+    zurichGroup: "catalog",
+    careersUrl: "https://higher.gs.com/results",
+    logoSrc: "/company-logos/goldman_sachs.svg",
+    logoAlt: "Goldman Sachs initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "gotom",
     name: "goTom AG",
     zurichGroup: "watch",

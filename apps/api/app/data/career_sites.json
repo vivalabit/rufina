@@ -281,6 +281,7 @@
   {"id": "global_it", "name": "Global IT", "url": "https://www.global-it.ch/jobs/", "kind": "pages", "options": {"watch": true, "empty": "betreiben wir Lösungen für unsere Kunden\\. ZÜRICH Zürcherstrasse", "match": "/(?:jobs?|careers?|karriere|stellen?|offene-stellen|positions?)/[^#?/]+|/(?:job|stelle|vacancy|career)-[^/?]+|/(?:[^/]*)(?:job|stelle|inserat|vacancy|entwickler|engineer)[^/]*\\.pdf(?:\\?|$)", "location": "Neerach"}},
   {"id": "gobugfree", "name": "GObugfree AG", "url": "https://gobugfree.com/jobs", "kind": "pages", "options": {"match": "/open-position-", "location": "Zürich"}},
   {"id": "goldbach", "name": "Goldbach", "url": "https://jobs.goldbach.com/", "kind": "feeds", "options": {"provider": "teamtailor", "feed_url": "https://jobs.goldbach.com/jobs.json"}},
+  {"id": "goldman_sachs", "name": "Goldman Sachs", "url": "https://higher.gs.com/results", "kind": "recover_feeds", "options": {"platform": "goldman"}},
   {"id": "gotom", "name": "goTom AG", "url": "https://gotom.io/about-us/career-opportunities/", "kind": "swiss", "options": {"platform": "join", "code": "gotom"}},
   {"id": "helmedica_ag_rockethealth", "name": "helmedica AG / Rockethealth", "url": "https://helmedica.com/ueber-uns/jobs/", "kind": "pages", "options": {"structured": true, "empty": "keine offenen Stellen"}},
   {"id": "hosttech", "name": "hosttech GmbH", "url": "https://www.hosttech.ch/unternehmen/jobs/", "kind": "pages", "options": {"structured": true, "empty": "keine Stellenangebote offen"}},

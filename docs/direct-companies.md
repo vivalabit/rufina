@@ -472,6 +472,7 @@ vacancy-search API key.
 | Global IT | [Careers](https://www.global-it.ch/jobs/) | Official vacancy listings and detailed job postings |
 | GObugfree AG | [Careers](https://gobugfree.com/jobs) | Official vacancy listings and detailed job postings |
 | Goldbach | [Careers](https://jobs.goldbach.com/) | Teamtailor vacancy catalog |
+| Goldman Sachs | [Careers](https://higher.gs.com/results) | Goldman vacancy catalog |
 | goTom AG | [Careers](https://gotom.io/about-us/career-opportunities/) | JOIN vacancy catalog |
 | helmedica AG / Rockethealth | [Careers](https://helmedica.com/ueber-uns/jobs/) | Confirmed empty board. Monitors for structured JobPosting data |
 | hosttech GmbH | [Careers](https://www.hosttech.ch/unternehmen/jobs/) | Confirmed empty board. Monitors for structured JobPosting data |
