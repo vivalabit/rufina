@@ -4884,6 +4884,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "loepfe_brothers",
+    name: "Loepfe Brothers",
+    zurichGroup: "watch",
+    careersUrl: "https://www.loepfe.com/careers",
+    logoSrc: "/company-logos/loepfe_brothers.svg",
+    logoAlt: "Loepfe Brothers initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "logifleet",
     name: "Logifleet AG",
     zurichGroup: "watch",

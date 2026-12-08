@@ -511,6 +511,7 @@ vacancy-search API key.
 | LimeFlight AG | [Careers](https://career.limeflight.com/) | Recruitee vacancy catalog |
 | localsearch (Swisscom Directories) | [Careers](https://karriere.localsearch.ch/) | Jobylon vacancy catalog |
 | LocalStack | [Careers](https://jobs.ashbyhq.com/localstack) | Ashby vacancy catalog |
+| Loepfe Brothers | [Careers](https://www.loepfe.com/careers) | Official vacancy listings and detailed job postings |
 | Logifleet AG | [Careers](https://www.logifleet.ch/career) | Confirmed empty board. Monitors for structured JobPosting data |
 | Lowgile AG | [Careers](https://lowgile.com/career) | Official vacancy listings and detailed job postings |
 | Magazine zum Globus | [Careers](https://karriere.globus.ch/) | Official vacancy listings and detailed job postings |
