@@ -4594,6 +4594,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "inetum_schweiz",
+    name: "Inetum Schweiz AG",
+    zurichGroup: "watch",
+    careersUrl: "https://inetumschweiz.ch/karriere/",
+    logoSrc: "/company-logos/inetum_schweiz.svg",
+    logoAlt: "Inetum Schweiz AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "infosys_consulting_europe",
     name: "Infosys Consulting Europe",
     zurichGroup: "watch",
