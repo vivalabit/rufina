@@ -4514,6 +4514,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "greenliff",
+    name: "Greenliff AG",
+    zurichGroup: "watch",
+    careersUrl: "https://www.greenliff.swiss/en/career",
+    logoSrc: "/company-logos/greenliff.svg",
+    logoAlt: "Greenliff AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "helmedica_ag_rockethealth",
     name: "helmedica AG / Rockethealth",
     zurichGroup: "watch",
