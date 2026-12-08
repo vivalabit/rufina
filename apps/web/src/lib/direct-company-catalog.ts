@@ -4824,6 +4824,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "kyndryl",
+    name: "Kyndryl",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.kyndryl.com/ch/en/careers",
+    logoSrc: "/company-logos/kyndryl.svg",
+    logoAlt: "Kyndryl initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "lightly",
     name: "Lightly",
     zurichGroup: "catalog",

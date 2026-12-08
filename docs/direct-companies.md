@@ -505,6 +505,7 @@ vacancy-search API key.
 | Kistler | [Careers](https://www.kistler.com/CH/de/jobs?country=CH) | Official vacancy listings and detailed job postings |
 | Kreativ Media GmbH | [Careers](https://www.kreativmedia.ch/de/ueber/jobs/) | Official vacancy listings and detailed job postings |
 | Kuhn Rikon | [Careers](https://kuhnrikon.com/ch_de/ueber-uns/karriere-bei-kuhn-rikon/jobs) | Official vacancy listings and detailed job postings |
+| Kyndryl | [Careers](https://www.kyndryl.com/ch/en/careers) | Kyndryl vacancy catalog |
 | Lightly | [Careers](https://lightly.ai/careers) | JOIN vacancy catalog |
 | Liip | [Careers](https://jobs.liip.ch/) | Teamtailor vacancy catalog |
 | LimeFlight AG | [Careers](https://career.limeflight.com/) | Recruitee vacancy catalog |
