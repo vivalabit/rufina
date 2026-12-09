@@ -5213,6 +5213,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "spital_maennedorf",
+    name: "Spital Männedorf",
+    zurichGroup: "catalog",
+    careersUrl: "https://karriere.spitalmaennedorf.ch/stellenboerse/",
+    logoSrc: "/company-logos/spital_maennedorf.svg",
+    logoAlt: "Spital Männedorf initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
