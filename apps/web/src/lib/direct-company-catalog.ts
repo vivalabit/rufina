@@ -5183,6 +5183,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "soreco",
+    name: "Soreco",
+    zurichGroup: "watch",
+    careersUrl: "https://soreco.ch/jobs/",
+    logoSrc: "/company-logos/soreco.svg",
+    logoAlt: "Soreco initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

@@ -541,6 +541,7 @@ vacancy-search API key.
 | SMG Swiss Marketplace Group | [Careers](https://swissmarketplace.group/career/switzerland/) | SmartRecruiters vacancy catalog |
 | Sobrado Software AG | [Careers](https://landing.sobrado.ch/de/career/) | JOIN vacancy catalog |
 | Solcept AG | [Careers](https://www.solcept.ch/de/ueber-uns/job-karriere/) | Official vacancy listings and detailed job postings |
+| Soreco | [Careers](https://soreco.ch/jobs/) | Confirmed empty board. Monitors for structured JobPosting data |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
