@@ -5193,6 +5193,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "spital_buelach",
+    name: "Spital Bülach",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.spitalbuelach.ch/offene-stellen",
+    logoSrc: "/company-logos/spital_buelach.svg",
+    logoAlt: "Spital Bülach initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
