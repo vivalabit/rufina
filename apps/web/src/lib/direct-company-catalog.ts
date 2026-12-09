@@ -5163,6 +5163,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "sobrado_software",
+    name: "Sobrado Software AG",
+    zurichGroup: "watch",
+    careersUrl: "https://landing.sobrado.ch/de/career/",
+    logoSrc: "/company-logos/sobrado_software.svg",
+    logoAlt: "Sobrado Software AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

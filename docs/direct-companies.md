@@ -539,6 +539,7 @@ vacancy-search API key.
 | simpego | [Careers](https://www.simpego.ch/jobs) | JOIN vacancy catalog |
 | Skribble AG | [Careers](https://www.skribble.com/de-de/karriere/) | JOIN vacancy catalog |
 | SMG Swiss Marketplace Group | [Careers](https://swissmarketplace.group/career/switzerland/) | SmartRecruiters vacancy catalog |
+| Sobrado Software AG | [Careers](https://landing.sobrado.ch/de/career/) | JOIN vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
