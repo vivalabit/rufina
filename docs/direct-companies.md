@@ -543,6 +543,7 @@ vacancy-search API key.
 | Solcept AG | [Careers](https://www.solcept.ch/de/ueber-uns/job-karriere/) | Official vacancy listings and detailed job postings |
 | Soreco | [Careers](https://soreco.ch/jobs/) | Confirmed empty board. Monitors for structured JobPosting data |
 | Spital Bülach | [Careers](https://www.spitalbuelach.ch/offene-stellen) | Prospective vacancy catalog |
+| Spital Limmattal | [Careers](https://www.spital-limmattal.ch/jobs-karriere/offene-stellen/) | Refline vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

@@ -5203,6 +5203,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "spital_limmattal",
+    name: "Spital Limmattal",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.spital-limmattal.ch/jobs-karriere/offene-stellen/",
+    logoSrc: "/company-logos/spital_limmattal.svg",
+    logoAlt: "Spital Limmattal initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

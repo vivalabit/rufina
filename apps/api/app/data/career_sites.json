@@ -351,5 +351,6 @@
   {"id": "sobrado_software", "name": "Sobrado Software AG", "url": "https://landing.sobrado.ch/de/career/", "kind": "swiss", "options": {"platform": "join", "code": "sobrado"}},
   {"id": "solcept", "name": "Solcept AG", "url": "https://www.solcept.ch/de/ueber-uns/job-karriere/", "kind": "pages", "options": {"match": "/de/ueber-uns/job-karriere/[^?#]", "title": "title", "location": "Wetzikon"}},
   {"id": "soreco", "name": "Soreco", "url": "https://soreco.ch/jobs/", "kind": "pages", "options": {"structured": true, "empty": "keine offenen Stellen verfügbar"}},
-  {"id": "spital_buelach", "name": "Spital Bülach", "url": "https://www.spitalbuelach.ch/offene-stellen", "kind": "swiss", "options": {"platform": "prospective", "code": "1006135"}}
+  {"id": "spital_buelach", "name": "Spital Bülach", "url": "https://www.spitalbuelach.ch/offene-stellen", "kind": "swiss", "options": {"platform": "prospective", "code": "1006135"}},
+  {"id": "spital_limmattal", "name": "Spital Limmattal", "url": "https://www.spital-limmattal.ch/jobs-karriere/offene-stellen/", "kind": "swiss", "options": {"platform": "refline", "code": "486538"}}
 ]
