@@ -5223,6 +5223,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "spital_uster",
+    name: "Spital Uster",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.spitaluster.ch/Karriere-und-Jobs/Offene-Stellen.41.html",
+    logoSrc: "/company-logos/spital_uster.svg",
+    logoAlt: "Spital Uster initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

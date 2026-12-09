@@ -545,6 +545,7 @@ vacancy-search API key.
 | Spital Bülach | [Careers](https://www.spitalbuelach.ch/offene-stellen) | Prospective vacancy catalog |
 | Spital Limmattal | [Careers](https://www.spital-limmattal.ch/jobs-karriere/offene-stellen/) | Refline vacancy catalog |
 | Spital Männedorf | [Careers](https://karriere.spitalmaennedorf.ch/stellenboerse/) | Umantis vacancy catalog |
+| Spital Uster | [Careers](https://www.spitaluster.ch/Karriere-und-Jobs/Offene-Stellen.41.html) | Prospective vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
