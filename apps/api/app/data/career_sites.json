@@ -356,5 +356,6 @@
   {"id": "spital_maennedorf", "name": "Spital Männedorf", "url": "https://karriere.spitalmaennedorf.ch/stellenboerse/", "kind": "swiss", "options": {"platform": "umantis", "board": "https://recruitingapp-2736.umantis.com/Jobs/All", "location": "Männedorf"}},
   {"id": "spital_uster", "name": "Spital Uster", "url": "https://www.spitaluster.ch/Karriere-und-Jobs/Offene-Stellen.41.html", "kind": "swiss", "options": {"platform": "prospective", "code": "1000910"}},
   {"id": "squirro", "name": "Squirro", "url": "https://squirro.com/careers", "kind": "feeds", "options": {"provider": "bamboohr", "feed_url": "https://squirro.bamboohr.com/careers/list"}},
-  {"id": "stadt_dietikon", "name": "Stadt Dietikon", "url": "https://www.dietikon.ch/arbeitenbeiderstadt", "kind": "swiss", "options": {"platform": "refline", "code": "702691"}}
+  {"id": "stadt_dietikon", "name": "Stadt Dietikon", "url": "https://www.dietikon.ch/arbeitenbeiderstadt", "kind": "swiss", "options": {"platform": "refline", "code": "702691"}},
+  {"id": "stadt_duebendorf", "name": "Stadt Dübendorf", "url": "https://jobs.duebendorf.ch/", "kind": "swiss", "options": {"platform": "abacus", "portal_id": "49b5b409-359a-4349-96d2-f84610079336"}}
 ]

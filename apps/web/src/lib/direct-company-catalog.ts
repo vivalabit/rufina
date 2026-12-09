@@ -5253,6 +5253,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "stadt_duebendorf",
+    name: "Stadt Dübendorf",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.duebendorf.ch/",
+    logoSrc: "/company-logos/stadt_duebendorf.svg",
+    logoAlt: "Stadt Dübendorf initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
