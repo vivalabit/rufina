@@ -5143,6 +5143,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "skribble",
+    name: "Skribble AG",
+    zurichGroup: "watch",
+    careersUrl: "https://www.skribble.com/de-de/karriere/",
+    logoSrc: "/company-logos/skribble.svg",
+    logoAlt: "Skribble AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

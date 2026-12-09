@@ -345,5 +345,6 @@
   {"id": "scor", "name": "SCOR", "url": "https://fa-errt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/jobs", "kind": "enterprise", "options": {"platform": "oracle"}},
   {"id": "sherpany", "name": "Sherpany AG", "url": "https://sherpany.com/en/careers", "kind": "enterprise", "options": {"platform": "workday", "board": "https://datasite.wd1.myworkdayjobs.com/datasite", "query": "sherpany"}},
   {"id": "sib_bioinformatics", "name": "SIB Swiss Institute of Bioinformatics", "url": "https://www.sib.swiss/careers", "kind": "swiss", "options": {"platform": "refline", "code": "499599"}},
-  {"id": "simpego", "name": "simpego", "url": "https://www.simpego.ch/jobs", "kind": "swiss", "options": {"platform": "join", "code": "simpego"}}
+  {"id": "simpego", "name": "simpego", "url": "https://www.simpego.ch/jobs", "kind": "swiss", "options": {"platform": "join", "code": "simpego"}},
+  {"id": "skribble", "name": "Skribble AG", "url": "https://www.skribble.com/de-de/karriere/", "kind": "swiss", "options": {"platform": "join", "code": "skribble"}}
 ]

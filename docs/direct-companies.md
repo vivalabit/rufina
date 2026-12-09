@@ -537,6 +537,7 @@ vacancy-search API key.
 | Sherpany AG | [Careers](https://sherpany.com/en/careers) | Workday vacancy catalog |
 | SIB Swiss Institute of Bioinformatics | [Careers](https://www.sib.swiss/careers) | Refline vacancy catalog |
 | simpego | [Careers](https://www.simpego.ch/jobs) | JOIN vacancy catalog |
+| Skribble AG | [Careers](https://www.skribble.com/de-de/karriere/) | JOIN vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
