@@ -343,5 +343,6 @@
   {"id": "schulthess_klinik", "name": "Schulthess Klinik", "url": "https://job.schulthess-klinik.ch/", "kind": "swiss", "options": {"platform": "prospective", "code": "1007262"}},
   {"id": "rega", "name": "Schweizerische Rettungsflugwacht Rega", "url": "https://www.rega.ch/ueber-uns/arbeiten-bei-der-rega#stellenangebote", "kind": "pages", "options": {"listing": "https://rega-jobs.ch/", "match": "-de-j\\d+\\.html"}},
   {"id": "scor", "name": "SCOR", "url": "https://fa-errt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/jobs", "kind": "enterprise", "options": {"platform": "oracle"}},
-  {"id": "sherpany", "name": "Sherpany AG", "url": "https://sherpany.com/en/careers", "kind": "enterprise", "options": {"platform": "workday", "board": "https://datasite.wd1.myworkdayjobs.com/datasite", "query": "sherpany"}}
+  {"id": "sherpany", "name": "Sherpany AG", "url": "https://sherpany.com/en/careers", "kind": "enterprise", "options": {"platform": "workday", "board": "https://datasite.wd1.myworkdayjobs.com/datasite", "query": "sherpany"}},
+  {"id": "sib_bioinformatics", "name": "SIB Swiss Institute of Bioinformatics", "url": "https://www.sib.swiss/careers", "kind": "swiss", "options": {"platform": "refline", "code": "499599"}}
 ]

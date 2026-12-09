@@ -535,6 +535,7 @@ vacancy-search API key.
 | Schweizerische Rettungsflugwacht Rega | [Careers](https://www.rega.ch/ueber-uns/arbeiten-bei-der-rega#stellenangebote) | Official vacancy listings and detailed job postings |
 | SCOR | [Careers](https://fa-errt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/jobs) | Oracle vacancy catalog |
 | Sherpany AG | [Careers](https://sherpany.com/en/careers) | Workday vacancy catalog |
+| SIB Swiss Institute of Bioinformatics | [Careers](https://www.sib.swiss/careers) | Refline vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

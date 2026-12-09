@@ -5123,6 +5123,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "sib_bioinformatics",
+    name: "SIB Swiss Institute of Bioinformatics",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.sib.swiss/careers",
+    logoSrc: "/company-logos/sib_bioinformatics.svg",
+    logoAlt: "SIB Swiss Institute of Bioinformatics initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
