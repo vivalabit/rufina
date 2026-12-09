@@ -5173,6 +5173,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "solcept",
+    name: "Solcept AG",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.solcept.ch/de/ueber-uns/job-karriere/",
+    logoSrc: "/company-logos/solcept.svg",
+    logoAlt: "Solcept AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
