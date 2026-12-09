@@ -5133,6 +5133,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "simpego",
+    name: "simpego",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.simpego.ch/jobs",
+    logoSrc: "/company-logos/simpego.svg",
+    logoAlt: "simpego initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
