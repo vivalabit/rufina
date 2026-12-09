@@ -342,5 +342,6 @@
   {"id": "schroders", "name": "Schroders", "url": "https://www.schroders.com/en-ch/ch/professional/about-us/careers/", "kind": "enterprise", "options": {"platform": "oracle", "board": "https://ekbq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/jobs"}},
   {"id": "schulthess_klinik", "name": "Schulthess Klinik", "url": "https://job.schulthess-klinik.ch/", "kind": "swiss", "options": {"platform": "prospective", "code": "1007262"}},
   {"id": "rega", "name": "Schweizerische Rettungsflugwacht Rega", "url": "https://www.rega.ch/ueber-uns/arbeiten-bei-der-rega#stellenangebote", "kind": "pages", "options": {"listing": "https://rega-jobs.ch/", "match": "-de-j\\d+\\.html"}},
-  {"id": "scor", "name": "SCOR", "url": "https://fa-errt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/jobs", "kind": "enterprise", "options": {"platform": "oracle"}}
+  {"id": "scor", "name": "SCOR", "url": "https://fa-errt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/jobs", "kind": "enterprise", "options": {"platform": "oracle"}},
+  {"id": "sherpany", "name": "Sherpany AG", "url": "https://sherpany.com/en/careers", "kind": "enterprise", "options": {"platform": "workday", "board": "https://datasite.wd1.myworkdayjobs.com/datasite", "query": "sherpany"}}
 ]

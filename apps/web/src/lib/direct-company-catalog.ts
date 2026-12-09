@@ -5113,6 +5113,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "sherpany",
+    name: "Sherpany AG",
+    zurichGroup: "catalog",
+    careersUrl: "https://sherpany.com/en/careers",
+    logoSrc: "/company-logos/sherpany.svg",
+    logoAlt: "Sherpany AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
