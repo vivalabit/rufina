@@ -5243,6 +5243,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "stadt_dietikon",
+    name: "Stadt Dietikon",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.dietikon.ch/arbeitenbeiderstadt",
+    logoSrc: "/company-logos/stadt_dietikon.svg",
+    logoAlt: "Stadt Dietikon initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
