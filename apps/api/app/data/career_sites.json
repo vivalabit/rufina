@@ -358,5 +358,6 @@
   {"id": "squirro", "name": "Squirro", "url": "https://squirro.com/careers", "kind": "feeds", "options": {"provider": "bamboohr", "feed_url": "https://squirro.bamboohr.com/careers/list"}},
   {"id": "stadt_dietikon", "name": "Stadt Dietikon", "url": "https://www.dietikon.ch/arbeitenbeiderstadt", "kind": "swiss", "options": {"platform": "refline", "code": "702691"}},
   {"id": "stadt_duebendorf", "name": "Stadt Dübendorf", "url": "https://jobs.duebendorf.ch/", "kind": "swiss", "options": {"platform": "abacus", "portal_id": "49b5b409-359a-4349-96d2-f84610079336"}},
-  {"id": "stadt_kloten", "name": "Stadt Kloten", "url": "https://jobs.kloten.ch/", "kind": "swiss", "options": {"platform": "abacus", "board": "https://jobs.kloten.ch/job-overview"}}
+  {"id": "stadt_kloten", "name": "Stadt Kloten", "url": "https://jobs.kloten.ch/", "kind": "swiss", "options": {"platform": "abacus", "board": "https://jobs.kloten.ch/job-overview"}},
+  {"id": "stadt_schlieren", "name": "Stadt Schlieren", "url": "https://www.schlieren.ch/arbeitgeberin", "kind": "swiss", "options": {"platform": "umantis", "board": "https://recruitingapp-2881.umantis.com/Jobs/All?DesignID=10010", "location": "Schlieren"}}
 ]

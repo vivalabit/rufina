@@ -5273,6 +5273,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "stadt_schlieren",
+    name: "Stadt Schlieren",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.schlieren.ch/arbeitgeberin",
+    logoSrc: "/company-logos/stadt_schlieren.svg",
+    logoAlt: "Stadt Schlieren initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
