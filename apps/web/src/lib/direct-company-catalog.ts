@@ -5263,6 +5263,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "stadt_kloten",
+    name: "Stadt Kloten",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.kloten.ch/",
+    logoSrc: "/company-logos/stadt_kloten.svg",
+    logoAlt: "Stadt Kloten initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

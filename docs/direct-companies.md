@@ -549,6 +549,7 @@ vacancy-search API key.
 | Squirro | [Careers](https://squirro.com/careers) | BambooHR vacancy catalog |
 | Stadt Dietikon | [Careers](https://www.dietikon.ch/arbeitenbeiderstadt) | Refline vacancy catalog |
 | Stadt Dübendorf | [Careers](https://jobs.duebendorf.ch/) | Abacus vacancy catalog |
+| Stadt Kloten | [Careers](https://jobs.kloten.ch/) | Abacus vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
