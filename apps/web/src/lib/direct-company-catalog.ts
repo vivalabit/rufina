@@ -5233,6 +5233,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "squirro",
+    name: "Squirro",
+    zurichGroup: "catalog",
+    careersUrl: "https://squirro.com/careers",
+    logoSrc: "/company-logos/squirro.svg",
+    logoAlt: "Squirro initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

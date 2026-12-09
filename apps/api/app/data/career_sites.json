@@ -354,5 +354,6 @@
   {"id": "spital_buelach", "name": "Spital Bülach", "url": "https://www.spitalbuelach.ch/offene-stellen", "kind": "swiss", "options": {"platform": "prospective", "code": "1006135"}},
   {"id": "spital_limmattal", "name": "Spital Limmattal", "url": "https://www.spital-limmattal.ch/jobs-karriere/offene-stellen/", "kind": "swiss", "options": {"platform": "refline", "code": "486538"}},
   {"id": "spital_maennedorf", "name": "Spital Männedorf", "url": "https://karriere.spitalmaennedorf.ch/stellenboerse/", "kind": "swiss", "options": {"platform": "umantis", "board": "https://recruitingapp-2736.umantis.com/Jobs/All", "location": "Männedorf"}},
-  {"id": "spital_uster", "name": "Spital Uster", "url": "https://www.spitaluster.ch/Karriere-und-Jobs/Offene-Stellen.41.html", "kind": "swiss", "options": {"platform": "prospective", "code": "1000910"}}
+  {"id": "spital_uster", "name": "Spital Uster", "url": "https://www.spitaluster.ch/Karriere-und-Jobs/Offene-Stellen.41.html", "kind": "swiss", "options": {"platform": "prospective", "code": "1000910"}},
+  {"id": "squirro", "name": "Squirro", "url": "https://squirro.com/careers", "kind": "feeds", "options": {"provider": "bamboohr", "feed_url": "https://squirro.bamboohr.com/careers/list"}}
 ]
