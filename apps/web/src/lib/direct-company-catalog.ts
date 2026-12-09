@@ -5153,6 +5153,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "smg_swiss_marketplace",
+    name: "SMG Swiss Marketplace Group",
+    zurichGroup: "catalog",
+    careersUrl: "https://swissmarketplace.group/career/switzerland/",
+    logoSrc: "/company-logos/smg_swiss_marketplace.svg",
+    logoAlt: "SMG Swiss Marketplace Group initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
