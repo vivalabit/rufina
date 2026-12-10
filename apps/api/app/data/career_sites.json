@@ -375,5 +375,6 @@
   {"id": "symbiocommerce_symbionet", "name": "SYMBIOCOMMERCE (symbionet)", "url": "https://symbiocommerce.ch/jobs/", "kind": "pages", "options": {"cards": "div.elementor-element.e-child:has(> div.elementor-widget-heading)", "title": "h2", "label": "\\d ?%", "location": "Zürich"}},
   {"id": "synaforce_schweiz", "name": "synaforce Schweiz AG", "url": "https://synaforce.ch/karriere", "kind": "feeds", "options": {"provider": "personio_html", "feed_url": "https://synaforce-ch.jobs.personio.com/"}},
   {"id": "tata_communications", "name": "Tata Communications", "url": "https://jobs.tatacommunications.com/", "kind": "enterprise", "options": {"platform": "tata"}},
-  {"id": "tecan", "name": "Tecan", "url": "https://careers.tecan.com/go/HQ-Switzerland/4365401", "kind": "enterprise", "options": {"platform": "successfactors"}}
+  {"id": "tecan", "name": "Tecan", "url": "https://careers.tecan.com/go/HQ-Switzerland/4365401", "kind": "enterprise", "options": {"platform": "successfactors"}},
+  {"id": "tinubu_innoveo_switzerland", "name": "Tinubu Innoveo Switzerland AG", "url": "https://innoveo.com/careers/", "kind": "extra", "options": {"provider": "breezy", "feed_url": "https://innoveo.breezy.hr/json"}}
 ]

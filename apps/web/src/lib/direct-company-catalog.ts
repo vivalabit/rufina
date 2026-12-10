@@ -5443,6 +5443,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "tinubu_innoveo_switzerland",
+    name: "Tinubu Innoveo Switzerland AG",
+    zurichGroup: "watch",
+    careersUrl: "https://innoveo.com/careers/",
+    logoSrc: "/company-logos/tinubu_innoveo_switzerland.svg",
+    logoAlt: "Tinubu Innoveo Switzerland AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
