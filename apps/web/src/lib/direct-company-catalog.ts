@@ -5283,6 +5283,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "stadt_uster",
+    name: "Stadt Uster",
+    zurichGroup: "catalog",
+    careersUrl: "https://karriere.uster.ch/",
+    logoSrc: "/company-logos/stadt_uster.svg",
+    logoAlt: "Stadt Uster initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
