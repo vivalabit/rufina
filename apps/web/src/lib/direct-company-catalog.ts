@@ -5343,6 +5343,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "swiss_prime_site",
+    name: "Swiss Prime Site",
+    zurichGroup: "catalog",
+    careersUrl: "https://sps.swiss/de/karriere/wachsen-mit-gebaeuden",
+    logoSrc: "/company-logos/swiss_prime_site.svg",
+    logoAlt: "Swiss Prime Site initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

@@ -557,6 +557,7 @@ vacancy-search API key.
 | Supercomputing Systems AG | [Careers](https://www.scs.ch/jobs-2/) | Official vacancy listings and detailed job postings |
 | SV Group | [Careers](https://sv-group.com/de/gastronomie-schweiz/jobs-karriere) | SuccessFactors vacancy catalog |
 | Swiss Activities AG | [Careers](https://apply.workable.com/swissactivities/) | Workable vacancy catalog |
+| Swiss Prime Site | [Careers](https://sps.swiss/de/karriere/wachsen-mit-gebaeuden) | Abacus vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
