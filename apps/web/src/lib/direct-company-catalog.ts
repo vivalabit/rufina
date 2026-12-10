@@ -5333,6 +5333,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "swiss_activities",
+    name: "Swiss Activities AG",
+    zurichGroup: "watch",
+    careersUrl: "https://apply.workable.com/swissactivities/",
+    logoSrc: "/company-logos/swiss_activities.svg",
+    logoAlt: "Swiss Activities AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

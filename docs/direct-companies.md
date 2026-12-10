@@ -556,6 +556,7 @@ vacancy-search API key.
 | SUISA | [Careers](https://www.suisa.ch/de/Ueber-die-SUISA/SUISA-Jobs.html) | Official vacancy listings and detailed job postings |
 | Supercomputing Systems AG | [Careers](https://www.scs.ch/jobs-2/) | Official vacancy listings and detailed job postings |
 | SV Group | [Careers](https://sv-group.com/de/gastronomie-schweiz/jobs-karriere) | SuccessFactors vacancy catalog |
+| Swiss Activities AG | [Careers](https://apply.workable.com/swissactivities/) | Workable vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
