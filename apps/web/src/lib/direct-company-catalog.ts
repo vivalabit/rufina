@@ -5373,6 +5373,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "swissport",
+    name: "Swissport",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.swissport.com/default/",
+    logoSrc: "/company-logos/swissport.svg",
+    logoAlt: "Swissport initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
