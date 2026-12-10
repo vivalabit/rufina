@@ -5363,6 +5363,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "swissphone",
+    name: "Swissphone",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.swissphone.com/about-us/career/",
+    logoSrc: "/company-logos/swissphone.svg",
+    logoAlt: "Swissphone initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

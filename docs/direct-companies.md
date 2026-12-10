@@ -559,6 +559,7 @@ vacancy-search API key.
 | Swiss Activities AG | [Careers](https://apply.workable.com/swissactivities/) | Workable vacancy catalog |
 | Swiss Prime Site | [Careers](https://sps.swiss/de/karriere/wachsen-mit-gebaeuden) | Abacus vacancy catalog |
 | swisspeers | [Careers](https://www.swisspeers.ch/karriere) | Confirmed empty board. Monitors for structured JobPosting data |
+| Swissphone | [Careers](https://www.swissphone.com/about-us/career/) | Official vacancy listings and detailed job postings |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
