@@ -5433,6 +5433,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "tecan",
+    name: "Tecan",
+    zurichGroup: "catalog",
+    careersUrl: "https://careers.tecan.com/go/HQ-Switzerland/4365401",
+    logoSrc: "/company-logos/tecan.svg",
+    logoAlt: "Tecan initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
