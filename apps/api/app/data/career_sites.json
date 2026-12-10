@@ -366,5 +366,6 @@
   {"id": "supercomputing_systems", "name": "Supercomputing Systems AG", "url": "https://www.scs.ch/jobs-2/", "kind": "pages", "options": {"listing": "https://my.jobalino.ch/jobExternalList/de/supercomputing-systems-ag", "match": "/job/de/"}},
   {"id": "sv", "name": "SV Group", "url": "https://sv-group.com/de/gastronomie-schweiz/jobs-karriere", "kind": "enterprise", "options": {"platform": "successfactors", "board": "https://jobs.sv-group.com/search/", "locales": ["de_CH", "fr_FR", "en_US"]}},
   {"id": "swiss_activities", "name": "Swiss Activities AG", "url": "https://apply.workable.com/swissactivities/", "kind": "feeds", "options": {"provider": "workable", "feed_url": "https://apply.workable.com/api/v1/widget/accounts/swissactivities"}},
-  {"id": "swiss_prime_site", "name": "Swiss Prime Site", "url": "https://sps.swiss/de/karriere/wachsen-mit-gebaeuden", "kind": "swiss", "options": {"platform": "abacus", "board": "https://jobs.sps.swiss/job-overview/sps/de"}}
+  {"id": "swiss_prime_site", "name": "Swiss Prime Site", "url": "https://sps.swiss/de/karriere/wachsen-mit-gebaeuden", "kind": "swiss", "options": {"platform": "abacus", "board": "https://jobs.sps.swiss/job-overview/sps/de"}},
+  {"id": "swisspeers", "name": "swisspeers", "url": "https://www.swisspeers.ch/karriere", "kind": "pages", "options": {"structured": true, "empty": "keine offenen Stellen"}}
 ]

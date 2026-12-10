@@ -5353,6 +5353,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "swisspeers",
+    name: "swisspeers",
+    zurichGroup: "watch",
+    careersUrl: "https://www.swisspeers.ch/karriere",
+    logoSrc: "/company-logos/swisspeers.svg",
+    logoAlt: "swisspeers initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

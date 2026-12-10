@@ -558,6 +558,7 @@ vacancy-search API key.
 | SV Group | [Careers](https://sv-group.com/de/gastronomie-schweiz/jobs-karriere) | SuccessFactors vacancy catalog |
 | Swiss Activities AG | [Careers](https://apply.workable.com/swissactivities/) | Workable vacancy catalog |
 | Swiss Prime Site | [Careers](https://sps.swiss/de/karriere/wachsen-mit-gebaeuden) | Abacus vacancy catalog |
+| swisspeers | [Careers](https://www.swisspeers.ch/karriere) | Confirmed empty board. Monitors for structured JobPosting data |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
