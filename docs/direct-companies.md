@@ -554,6 +554,7 @@ vacancy-search API key.
 | Stadt Uster | [Careers](https://karriere.uster.ch/) | Solique vacancy catalog |
 | Stadt Wädenswil | [Careers](https://www.waedenswil.ch/stellen) | Refline vacancy catalog |
 | SUISA | [Careers](https://www.suisa.ch/de/Ueber-die-SUISA/SUISA-Jobs.html) | Official vacancy listings and detailed job postings |
+| Supercomputing Systems AG | [Careers](https://www.scs.ch/jobs-2/) | Official vacancy listings and detailed job postings |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

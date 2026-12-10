@@ -5313,6 +5313,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "supercomputing_systems",
+    name: "Supercomputing Systems AG",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.scs.ch/jobs-2/",
+    logoSrc: "/company-logos/supercomputing_systems.svg",
+    logoAlt: "Supercomputing Systems AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
