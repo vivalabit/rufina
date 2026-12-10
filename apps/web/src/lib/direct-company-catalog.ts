@@ -5323,6 +5323,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "sv",
+    name: "SV Group",
+    zurichGroup: "catalog",
+    careersUrl: "https://sv-group.com/de/gastronomie-schweiz/jobs-karriere",
+    logoSrc: "/company-logos/sv.svg",
+    logoAlt: "SV Group initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
