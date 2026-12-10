@@ -5293,6 +5293,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "stadt_waedenswil",
+    name: "Stadt Wädenswil",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.waedenswil.ch/stellen",
+    logoSrc: "/company-logos/stadt_waedenswil.svg",
+    logoAlt: "Stadt Wädenswil initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

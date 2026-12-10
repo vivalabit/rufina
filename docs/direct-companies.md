@@ -552,6 +552,7 @@ vacancy-search API key.
 | Stadt Kloten | [Careers](https://jobs.kloten.ch/) | Abacus vacancy catalog |
 | Stadt Schlieren | [Careers](https://www.schlieren.ch/arbeitgeberin) | Umantis vacancy catalog |
 | Stadt Uster | [Careers](https://karriere.uster.ch/) | Solique vacancy catalog |
+| Stadt Wädenswil | [Careers](https://www.waedenswil.ch/stellen) | Refline vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
