@@ -5383,6 +5383,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "swissquant",
+    name: "swissQuant",
+    zurichGroup: "catalog",
+    careersUrl: "https://swissquant.com/de/karriere/offene-stellen/",
+    logoSrc: "/company-logos/swissquant.svg",
+    logoAlt: "swissQuant initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

@@ -561,6 +561,7 @@ vacancy-search API key.
 | swisspeers | [Careers](https://www.swisspeers.ch/karriere) | Confirmed empty board. Monitors for structured JobPosting data |
 | Swissphone | [Careers](https://www.swissphone.com/about-us/career/) | Official vacancy listings and detailed job postings |
 | Swissport | [Careers](https://jobs.swissport.com/default/) | SuccessFactors vacancy catalog |
+| swissQuant | [Careers](https://swissquant.com/de/karriere/offene-stellen/) | BambooHR vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
