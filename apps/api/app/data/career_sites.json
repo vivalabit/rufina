@@ -361,5 +361,6 @@
   {"id": "stadt_kloten", "name": "Stadt Kloten", "url": "https://jobs.kloten.ch/", "kind": "swiss", "options": {"platform": "abacus", "board": "https://jobs.kloten.ch/job-overview"}},
   {"id": "stadt_schlieren", "name": "Stadt Schlieren", "url": "https://www.schlieren.ch/arbeitgeberin", "kind": "swiss", "options": {"platform": "umantis", "board": "https://recruitingapp-2881.umantis.com/Jobs/All?DesignID=10010", "location": "Schlieren"}},
   {"id": "stadt_uster", "name": "Stadt Uster", "url": "https://karriere.uster.ch/", "kind": "swiss", "options": {"platform": "solique", "board": "https://live.solique.ch/stus/de/", "format": "uster", "location": "Uster"}},
-  {"id": "stadt_waedenswil", "name": "Stadt Wädenswil", "url": "https://www.waedenswil.ch/stellen", "kind": "swiss", "options": {"platform": "refline", "code": "712017"}}
+  {"id": "stadt_waedenswil", "name": "Stadt Wädenswil", "url": "https://www.waedenswil.ch/stellen", "kind": "swiss", "options": {"platform": "refline", "code": "712017"}},
+  {"id": "suisa", "name": "SUISA", "url": "https://www.suisa.ch/de/Ueber-die-SUISA/SUISA-Jobs.html", "kind": "pages", "options": {"listing": "https://job.suisa.ch/stellenangebote.html", "match": "-de-j\\d+\\.html"}}
 ]

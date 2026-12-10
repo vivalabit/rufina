@@ -5303,6 +5303,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "suisa",
+    name: "SUISA",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.suisa.ch/de/Ueber-die-SUISA/SUISA-Jobs.html",
+    logoSrc: "/company-logos/suisa.svg",
+    logoAlt: "SUISA initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
