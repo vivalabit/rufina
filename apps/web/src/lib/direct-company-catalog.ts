@@ -5393,6 +5393,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "swissquote",
+    name: "Swissquote",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.swissquote.com/en/careers/tech-jobs",
+    logoSrc: "/company-logos/swissquote.svg",
+    logoAlt: "Swissquote initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
