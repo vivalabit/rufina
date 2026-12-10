@@ -373,5 +373,6 @@
   {"id": "swissquant", "name": "swissQuant", "url": "https://swissquant.com/de/karriere/offene-stellen/", "kind": "feeds", "options": {"provider": "bamboohr", "feed_url": "https://swissquant.bamboohr.com/careers/list"}},
   {"id": "swissquote", "name": "Swissquote", "url": "https://www.swissquote.com/en/careers/tech-jobs", "kind": "feeds", "options": {"provider": "smartrecruiters", "feed_url": "https://api.smartrecruiters.com/v1/companies/Swissquote/postings?limit=100"}},
   {"id": "symbiocommerce_symbionet", "name": "SYMBIOCOMMERCE (symbionet)", "url": "https://symbiocommerce.ch/jobs/", "kind": "pages", "options": {"cards": "div.elementor-element.e-child:has(> div.elementor-widget-heading)", "title": "h2", "label": "\\d ?%", "location": "Zürich"}},
-  {"id": "synaforce_schweiz", "name": "synaforce Schweiz AG", "url": "https://synaforce.ch/karriere", "kind": "feeds", "options": {"provider": "personio_html", "feed_url": "https://synaforce-ch.jobs.personio.com/"}}
+  {"id": "synaforce_schweiz", "name": "synaforce Schweiz AG", "url": "https://synaforce.ch/karriere", "kind": "feeds", "options": {"provider": "personio_html", "feed_url": "https://synaforce-ch.jobs.personio.com/"}},
+  {"id": "tata_communications", "name": "Tata Communications", "url": "https://jobs.tatacommunications.com/", "kind": "enterprise", "options": {"platform": "tata"}}
 ]

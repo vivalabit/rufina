@@ -5423,6 +5423,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "tata_communications",
+    name: "Tata Communications",
+    zurichGroup: "watch",
+    careersUrl: "https://jobs.tatacommunications.com/",
+    logoSrc: "/company-logos/tata_communications.svg",
+    logoAlt: "Tata Communications initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

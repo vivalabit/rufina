@@ -565,6 +565,7 @@ vacancy-search API key.
 | Swissquote | [Careers](https://www.swissquote.com/en/careers/tech-jobs) | SmartRecruiters vacancy catalog |
 | SYMBIOCOMMERCE (symbionet) | [Careers](https://symbiocommerce.ch/jobs/) | Embedded vacancy cards with individual text links |
 | synaforce Schweiz AG | [Careers](https://synaforce.ch/karriere) | Personio HTML vacancy catalog |
+| Tata Communications | [Careers](https://jobs.tatacommunications.com/) | Tata vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
