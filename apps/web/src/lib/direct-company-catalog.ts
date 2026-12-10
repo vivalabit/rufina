@@ -5413,6 +5413,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "synaforce_schweiz",
+    name: "synaforce Schweiz AG",
+    zurichGroup: "watch",
+    careersUrl: "https://synaforce.ch/karriere",
+    logoSrc: "/company-logos/synaforce_schweiz.svg",
+    logoAlt: "synaforce Schweiz AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
