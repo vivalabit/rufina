@@ -5403,6 +5403,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "symbiocommerce_symbionet",
+    name: "SYMBIOCOMMERCE (symbionet)",
+    zurichGroup: "watch",
+    careersUrl: "https://symbiocommerce.ch/jobs/",
+    logoSrc: "/company-logos/symbiocommerce_symbionet.svg",
+    logoAlt: "SYMBIOCOMMERCE (symbionet) initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

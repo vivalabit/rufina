@@ -563,6 +563,7 @@ vacancy-search API key.
 | Swissport | [Careers](https://jobs.swissport.com/default/) | SuccessFactors vacancy catalog |
 | swissQuant | [Careers](https://swissquant.com/de/karriere/offene-stellen/) | BambooHR vacancy catalog |
 | Swissquote | [Careers](https://www.swissquote.com/en/careers/tech-jobs) | SmartRecruiters vacancy catalog |
+| SYMBIOCOMMERCE (symbionet) | [Careers](https://symbiocommerce.ch/jobs/) | Embedded vacancy cards with individual text links |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
