@@ -544,6 +544,7 @@ vacancy-search API key.
 | One Mental Hub | [Careers](https://onementalhub.com/careers/) | Official vacancy listings and detailed job postings |
 | Oneconsult | [Careers](https://www.oneconsult.com/de/karriere/) | Oneconsult vacancy catalog |
 | Oniva AG | [Careers](https://www.oniva.events/jobs) | Official vacancy listings and detailed job postings |
+| Open Systems | [Careers](https://www.open-systems.com/careers/) | BambooHR vacancy catalog |
 | OPTIML AG | [Careers](https://www.optiml.com/company/#careers) | JOIN vacancy catalog |
 | Orell Füssli | [Careers](https://orellfuessli.com/karriere) | Recruitee vacancy catalog |
 | PackSys Global | [Careers](https://jobs.brueckner-group.com/packsysglobal/go/Jobs-Packsys-Global/9695001/) | SuccessFactors vacancy catalog |

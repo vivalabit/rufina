@@ -5214,6 +5214,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "open_systems",
+    name: "Open Systems",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.open-systems.com/careers/",
+    logoSrc: "/company-logos/open_systems.svg",
+    logoAlt: "Open Systems initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "optiml",
     name: "OPTIML AG",
     zurichGroup: "watch",
