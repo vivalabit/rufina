@@ -557,6 +557,7 @@ vacancy-search API key.
 | Prism Discovery AG | [Careers](https://www.prism-discovery.ch/de/unternehmen/karriere/) | Confirmed empty board. Monitors for structured JobPosting data |
 | Procivis AG | [Careers](https://careers.procivis.ch/) | Recruitee vacancy catalog |
 | Profidata AG | [Careers](https://www.profidata.com/karriere) | Teamtailor vacancy catalog |
+| ProNovia AG | [Careers](https://pronovia.ch/de/company/career/) | Official vacancy listings and detailed job postings |
 | Publicis Sapient | [Careers](https://careers.publicissapient.com/job-search?country=Switzerland) | Publicis vacancy catalog |
 | Puzzle ITC | [Careers](https://www.puzzle.ch/stellen) | Puzzle vacancy catalog |
 | PXL Vision | [Careers](https://pxl-vision.jobs.personio.com/) | Personio vacancy catalog |

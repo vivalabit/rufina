@@ -5344,6 +5344,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "pronovia",
+    name: "ProNovia AG",
+    zurichGroup: "watch",
+    careersUrl: "https://pronovia.ch/de/company/career/",
+    logoSrc: "/company-logos/pronovia.svg",
+    logoAlt: "ProNovia AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "publicis_sapient",
     name: "Publicis Sapient",
     zurichGroup: "watch",
