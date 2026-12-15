@@ -5184,6 +5184,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "one_mental_hub",
+    name: "One Mental Hub",
+    zurichGroup: "watch",
+    careersUrl: "https://onementalhub.com/careers/",
+    logoSrc: "/company-logos/one_mental_hub.svg",
+    logoAlt: "One Mental Hub initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "oneconsult",
     name: "Oneconsult",
     zurichGroup: "watch",

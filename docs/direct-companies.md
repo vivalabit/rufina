@@ -541,6 +541,7 @@ vacancy-search API key.
 | NZZ | [Careers](https://unternehmen.nzz.ch/karriere/stellenangebote/) | Prospective vacancy catalog |
 | Ohev Tech | [Careers](https://www.ohevtech.ch/careers) | Embedded vacancy cards with individual text links |
 | On | [Careers](https://jobs.on.com/careers) | Eightfold vacancy catalog |
+| One Mental Hub | [Careers](https://onementalhub.com/careers/) | Official vacancy listings and detailed job postings |
 | Oneconsult | [Careers](https://www.oneconsult.com/de/karriere/) | Oneconsult vacancy catalog |
 | Oniva AG | [Careers](https://www.oniva.events/jobs) | Official vacancy listings and detailed job postings |
 | OPTIML AG | [Careers](https://www.optiml.com/company/#careers) | JOIN vacancy catalog |
