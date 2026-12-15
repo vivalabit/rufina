@@ -5004,6 +5004,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "morgan_stanley",
+    name: "Morgan Stanley",
+    zurichGroup: "watch",
+    careersUrl: "https://www.morganstanley.com/careers/career-opportunities-search",
+    logoSrc: "/company-logos/morgan_stanley.svg",
+    logoAlt: "Morgan Stanley initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "nagarro",
     name: "Nagarro",
     zurichGroup: "watch",

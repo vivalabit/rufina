@@ -523,6 +523,7 @@ vacancy-search API key.
 | MIND Kommunikation GmbH | [Careers](https://www.mind.ch/jobs/) | Confirmed empty board. Monitors for structured JobPosting data |
 | Mobatime | [Careers](https://www.mobatime.ch/de/offene-stellen) | Official vacancy listings and detailed job postings |
 | moneyland.ch | [Careers](https://www.moneyland.ch/de/jobs) | Confirmed empty board. Monitors for structured JobPosting data |
+| Morgan Stanley | [Careers](https://www.morganstanley.com/careers/career-opportunities-search) | Workday vacancy catalog |
 | Nagarro | [Careers](https://www.nagarro.com/en/careers/switzerland) | SmartRecruiters vacancy catalog |
 | neon Switzerland | [Careers](https://join.com/companies/neon-free) | JOIN vacancy catalog |
 | Nevis | [Careers](https://www.nevis.net/en/jobs) | Personio vacancy catalog |
