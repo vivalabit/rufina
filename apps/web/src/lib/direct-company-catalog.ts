@@ -5504,6 +5504,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "rothschild_co",
+    name: "Rothschild & Co",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.rothschildandco.com/en-ch/careers/experienced-professionals/vacancies/",
+    logoSrc: "/company-logos/rothschild_co.svg",
+    logoAlt: "Rothschild & Co initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "rtp",
     name: "RTP GmbH",
     zurichGroup: "watch",

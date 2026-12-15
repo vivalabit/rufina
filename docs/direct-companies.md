@@ -573,6 +573,7 @@ vacancy-search API key.
 | Rieter | [Careers](https://www.rieter.com/careers/open-positions) | Solique vacancy catalog |
 | RIZ AG | [Careers](https://www.rizag.ch/ueber-uns/jobs-karriere) | Confirmed empty board. Monitors for structured JobPosting data |
 | ROCKON Digital Evolution | [Careers](https://www.rockondigital.ch/careers) | Confirmed empty board. Monitors for structured JobPosting data |
+| Rothschild & Co | [Careers](https://www.rothschildandco.com/en-ch/careers/experienced-professionals/vacancies/) | Workday vacancy catalog |
 | RTP GmbH | [Careers](https://www.rtp.ch/jobs) | Official vacancy listings and detailed job postings |
 | Scandit | [Careers](https://www.scandit.com/careers/) | Greenhouse vacancy catalog |
 | Schonfeld | [Careers](https://job-boards.greenhouse.io/schonfeld) | Greenhouse vacancy catalog |
