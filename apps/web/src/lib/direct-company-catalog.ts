@@ -5454,6 +5454,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "relai",
+    name: "Relai",
+    zurichGroup: "watch",
+    careersUrl: "https://relai.app/career/",
+    logoSrc: "/company-logos/relai.svg",
+    logoAlt: "Relai initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "rflect",
     name: "Rflect AG",
     zurichGroup: "catalog",
