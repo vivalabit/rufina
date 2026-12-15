@@ -531,6 +531,7 @@ vacancy-search API key.
 | Nine Internet Solutions AG | [Careers](https://nine.ch/en/careers/) | Personio vacancy catalog |
 | Nomasis | [Careers](https://nomasis.ch/karriere/) | Official vacancy listings and detailed job postings |
 | nordfen AG | [Careers](https://nordfen.ch/#hiring) | Official vacancy listings and detailed job postings |
+| Nordfold GmbH | [Careers](https://www.nordfold.ch/#careers) | Embedded vacancy cards with individual text links |
 | Noser Engineering AG | [Careers](https://www.noser.com/karriere/jobs/) | Noser vacancy catalog |
 | Noser Young | [Careers](https://www.noseryoung.ch/jobs/) | Official vacancy listings and detailed job postings |
 | NOVO Business Consultants | [Careers](https://www.novo-bc.ch/jobs-und-karriere) | SuccessFactors vacancy catalog |

@@ -5084,6 +5084,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "nordfold",
+    name: "Nordfold GmbH",
+    zurichGroup: "watch",
+    careersUrl: "https://www.nordfold.ch/#careers",
+    logoSrc: "/company-logos/nordfold.svg",
+    logoAlt: "Nordfold GmbH initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "noser_engineering",
     name: "Noser Engineering AG",
     zurichGroup: "catalog",
