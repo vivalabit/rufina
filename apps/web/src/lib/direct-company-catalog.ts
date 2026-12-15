@@ -5074,6 +5074,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "nordfen",
+    name: "nordfen AG",
+    zurichGroup: "watch",
+    careersUrl: "https://nordfen.ch/#hiring",
+    logoSrc: "/company-logos/nordfen.svg",
+    logoAlt: "nordfen AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "noser_engineering",
     name: "Noser Engineering AG",
     zurichGroup: "catalog",
