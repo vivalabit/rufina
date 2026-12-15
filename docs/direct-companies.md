@@ -525,6 +525,7 @@ vacancy-search API key.
 | moneyland.ch | [Careers](https://www.moneyland.ch/de/jobs) | Confirmed empty board. Monitors for structured JobPosting data |
 | Morgan Stanley | [Careers](https://www.morganstanley.com/careers/career-opportunities-search) | Workday vacancy catalog |
 | Nagarro | [Careers](https://www.nagarro.com/en/careers/switzerland) | SmartRecruiters vacancy catalog |
+| Naveum AG | [Careers](https://naveum.ch/karriere/) | Personio HTML vacancy catalog |
 | neon Switzerland | [Careers](https://join.com/companies/neon-free) | JOIN vacancy catalog |
 | Nevis | [Careers](https://www.nevis.net/en/jobs) | Personio vacancy catalog |
 | Nine Internet Solutions AG | [Careers](https://nine.ch/en/careers/) | Personio vacancy catalog |

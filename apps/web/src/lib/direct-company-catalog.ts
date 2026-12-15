@@ -5024,6 +5024,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "naveum",
+    name: "Naveum AG",
+    zurichGroup: "watch",
+    careersUrl: "https://naveum.ch/karriere/",
+    logoSrc: "/company-logos/naveum.svg",
+    logoAlt: "Naveum AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "neon_switzerland",
     name: "neon Switzerland",
     zurichGroup: "watch",
