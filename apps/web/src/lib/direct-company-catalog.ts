@@ -4934,6 +4934,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "meta_reality_labs",
+    name: "Meta / Reality Labs",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.metacareers.com/jobsearch/",
+    logoSrc: "/company-logos/meta_reality_labs.svg",
+    logoAlt: "Meta / Reality Labs initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "metanet",
     name: "METANET AG",
     zurichGroup: "catalog",

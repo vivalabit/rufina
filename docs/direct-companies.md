@@ -516,6 +516,7 @@ vacancy-search API key.
 | Lowgile AG | [Careers](https://lowgile.com/career) | Official vacancy listings and detailed job postings |
 | Magazine zum Globus | [Careers](https://karriere.globus.ch/) | Official vacancy listings and detailed job postings |
 | Medbase | [Careers](https://jobs.medbase.ch/) | Workday vacancy catalog |
+| Meta / Reality Labs | [Careers](https://www.metacareers.com/jobsearch/) | Meta vacancy catalog |
 | METANET AG | [Careers](https://metanet.teamtailor.com/jobs) | Teamtailor vacancy catalog |
 | Migros Online | [Careers](https://jobs.migros.ch/de/unsere-unternehmen/migros-online/offene-stellen) | Migros vacancy catalog |
 | Migros Supermarkt AG | [Careers](https://jobs.migros.ch/de/unsere-unternehmen/migros-supermarkt-ag/offene-stellen) | Migros vacancy catalog |

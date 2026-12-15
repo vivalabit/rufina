@@ -325,6 +325,7 @@
   {"id": "lowgile", "name": "Lowgile AG", "url": "https://lowgile.com/career", "kind": "pages", "options": {"match": "/careers/[^?#]", "location": "Mönchaltorf"}},
   {"id": "magazine_zum_globus", "name": "Magazine zum Globus", "url": "https://karriere.globus.ch/", "kind": "pages", "options": {"listing": "https://jobs.globus.ch/stellenangebote.html", "match": "-de-j\\d+\\.html"}},
   {"id": "medbase", "name": "Medbase", "url": "https://jobs.medbase.ch/", "kind": "enterprise", "options": {"platform": "workday", "board": "https://wd502.myworkdaysite.com/de-CH/recruiting/medbase/Medbase_jobs"}},
+  {"id": "meta_reality_labs", "name": "Meta / Reality Labs", "url": "https://www.metacareers.com/jobsearch/", "kind": "recover_feeds", "options": {"platform": "meta", "board": "https://www.metacareers.com/zurichjobsearch/"}},
   {"id": "metanet", "name": "METANET AG", "url": "https://metanet.teamtailor.com/jobs", "kind": "feeds", "options": {"provider": "teamtailor", "feed_url": "https://metanet.teamtailor.com/jobs.json"}},
   {"id": "migros_online", "name": "Migros Online", "url": "https://jobs.migros.ch/de/unsere-unternehmen/migros-online/offene-stellen", "kind": "enterprise", "options": {"platform": "migros"}},
   {"id": "migros_supermarkt", "name": "Migros Supermarkt AG", "url": "https://jobs.migros.ch/de/unsere-unternehmen/migros-supermarkt-ag/offene-stellen", "kind": "enterprise", "options": {"platform": "migros"}},
