@@ -5294,6 +5294,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "planet_datatrans",
+    name: "Planet (Datatrans)",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.weareplanet.com/careers",
+    logoSrc: "/company-logos/planet_datatrans.svg",
+    logoAlt: "Planet (Datatrans) initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "pom",
     name: "pom+",
     zurichGroup: "catalog",

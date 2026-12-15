@@ -361,6 +361,7 @@
   {"id": "perk_yokoy", "name": "Perk (Yokoy)", "url": "https://www.perk.com/de-ch/karriere/", "kind": "feeds", "options": {"provider": "ashby", "feed_url": "https://api.ashbyhq.com/posting-api/job-board/perk"}},
   {"id": "pidas", "name": "pidas", "url": "https://www.pidas.com/offene-stellen", "kind": "pages", "options": {"listing": "https://pidasag.onlyfy.jobs/candidate/widget/poeulvex", "match": "/poeulvex/job/", "use_label": true, "body": "#jobAdContainer", "location_pattern": "Vollzeit I ([^,]+),", "swiss_only": true}},
   {"id": "pinus", "name": "Pinus AG", "url": "https://pinus-buchhaltungssoftware.ch/offene-stellen/", "kind": "boards", "options": {"platform": "pinus"}},
+  {"id": "planet_datatrans", "name": "Planet (Datatrans)", "url": "https://www.weareplanet.com/careers", "kind": "enterprise", "options": {"platform": "workday", "board": "https://planet.wd3.myworkdayjobs.com/Planet", "country_facet": "Location_Country", "request_interval": 1.5}},
   {"id": "pom", "name": "pom+", "url": "https://www.pom.ch/de/jobs", "kind": "swiss", "options": {"platform": "pom", "board": "https://www.pom.ch/de/api/jobs", "content": "//main"}},
   {"id": "prism_discovery", "name": "Prism Discovery AG", "url": "https://www.prism-discovery.ch/de/unternehmen/karriere/", "kind": "pages", "options": {"structured": true, "empty": "keine Stellen"}},
   {"id": "procivis", "name": "Procivis AG", "url": "https://careers.procivis.ch/", "kind": "feeds", "options": {"provider": "recruitee", "feed_url": "https://careers.procivis.ch/api/offers/"}},

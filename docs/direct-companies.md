@@ -552,6 +552,7 @@ vacancy-search API key.
 | Perk (Yokoy) | [Careers](https://www.perk.com/de-ch/karriere/) | Ashby vacancy catalog |
 | pidas | [Careers](https://www.pidas.com/offene-stellen) | Official vacancy listings and detailed job postings |
 | Pinus AG | [Careers](https://pinus-buchhaltungssoftware.ch/offene-stellen/) | Pinus vacancy catalog |
+| Planet (Datatrans) | [Careers](https://www.weareplanet.com/careers) | Workday vacancy catalog |
 | pom+ | [Careers](https://www.pom.ch/de/jobs) | Pom vacancy catalog |
 | Prism Discovery AG | [Careers](https://www.prism-discovery.ch/de/unternehmen/karriere/) | Confirmed empty board. Monitors for structured JobPosting data |
 | Procivis AG | [Careers](https://careers.procivis.ch/) | Recruitee vacancy catalog |
