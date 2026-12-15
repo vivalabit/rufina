@@ -579,6 +579,7 @@ vacancy-search API key.
 | Schonfeld | [Careers](https://job-boards.greenhouse.io/schonfeld) | Greenhouse vacancy catalog |
 | Schroders | [Careers](https://www.schroders.com/en-ch/ch/professional/about-us/careers/) | Oracle vacancy catalog |
 | Schulthess Klinik | [Careers](https://job.schulthess-klinik.ch/) | Prospective vacancy catalog |
+| Schulthess Maschinen | [Careers](https://www.schulthess.ch/uber-uns/karriere/) | Schulthess vacancy catalog |
 | Schweizerische Rettungsflugwacht Rega | [Careers](https://www.rega.ch/ueber-uns/arbeiten-bei-der-rega#stellenangebote) | Official vacancy listings and detailed job postings |
 | SCOR | [Careers](https://fa-errt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/jobs) | Oracle vacancy catalog |
 | Sherpany AG | [Careers](https://sherpany.com/en/careers) | Workday vacancy catalog |

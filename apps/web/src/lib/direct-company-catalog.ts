@@ -5564,6 +5564,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "schulthess_maschinen",
+    name: "Schulthess Maschinen",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.schulthess.ch/uber-uns/karriere/",
+    logoSrc: "/company-logos/schulthess_maschinen.svg",
+    logoAlt: "Schulthess Maschinen initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "rega",
     name: "Schweizerische Rettungsflugwacht Rega",
     zurichGroup: "catalog",
