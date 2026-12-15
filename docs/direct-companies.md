@@ -558,6 +558,7 @@ vacancy-search API key.
 | Procivis AG | [Careers](https://careers.procivis.ch/) | Recruitee vacancy catalog |
 | Profidata AG | [Careers](https://www.profidata.com/karriere) | Teamtailor vacancy catalog |
 | ProNovia AG | [Careers](https://pronovia.ch/de/company/career/) | Official vacancy listings and detailed job postings |
+| Psychiatrische Universitätsklinik Zürich (PUK) | [Careers](https://www.pukzh.ch/karriere-bildung/offene-stellen/) | Refline vacancy catalog |
 | Publicis Sapient | [Careers](https://careers.publicissapient.com/job-search?country=Switzerland) | Publicis vacancy catalog |
 | Puzzle ITC | [Careers](https://www.puzzle.ch/stellen) | Puzzle vacancy catalog |
 | PXL Vision | [Careers](https://pxl-vision.jobs.personio.com/) | Personio vacancy catalog |

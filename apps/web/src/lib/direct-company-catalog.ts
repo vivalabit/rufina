@@ -5354,6 +5354,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "psychiatrische_universitaetsk",
+    name: "Psychiatrische Universitätsklinik Zürich (PUK)",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.pukzh.ch/karriere-bildung/offene-stellen/",
+    logoSrc: "/company-logos/psychiatrische_universitaetsk.svg",
+    logoAlt: "Psychiatrische Universitätsklinik Zürich (PUK) initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "publicis_sapient",
     name: "Publicis Sapient",
     zurichGroup: "watch",
