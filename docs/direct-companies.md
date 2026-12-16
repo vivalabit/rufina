@@ -583,6 +583,7 @@ vacancy-search API key.
 | Wallee Group | [Careers](https://join.com/companies/wallee) | JOIN vacancy catalog |
 | Warscher GmbH | [Careers](https://www.warscher.ch/karriere) | Embedded vacancy cards with individual text links |
 | wetalkwithyou AG | [Careers](https://wetalkwithyou.com/jobs) | Embedded vacancy cards with individual text links |
+| Wincasa | [Careers](https://jobs.implenia.com/wincasa/search/?q=&locationsearch=&searchResultView=LIST) | SuccessFactors vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

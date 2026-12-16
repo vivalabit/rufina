@@ -5603,6 +5603,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "wincasa",
+    name: "Wincasa",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.implenia.com/wincasa/search/?q=&locationsearch=&searchResultView=LIST",
+    logoSrc: "/company-logos/wincasa.svg",
+    logoAlt: "Wincasa initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
