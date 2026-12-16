@@ -5593,6 +5593,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "wetalkwithyou",
+    name: "wetalkwithyou AG",
+    zurichGroup: "catalog",
+    careersUrl: "https://wetalkwithyou.com/jobs",
+    logoSrc: "/company-logos/wetalkwithyou.svg",
+    logoAlt: "wetalkwithyou AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
