@@ -387,5 +387,6 @@
   {"id": "uster_technologies", "name": "Uster Technologies", "url": "https://www.uster.com/jobs-career/switzerland/", "kind": "swiss", "options": {"platform": "umantis", "board": "https://recruitingapp-2853.umantis.com/Jobs/All?lang=eng", "location": "Uster"}},
   {"id": "voicepoint", "name": "Voicepoint AG", "url": "https://voicepoint.ch/karriere/jobs/", "kind": "pages", "options": {"match": "jobs.dualoo.com/link/", "hosts": ["jobs.dualoo.com"]}},
   {"id": "voliro", "name": "Voliro", "url": "https://voliro.com/careers/", "kind": "feeds", "options": {"provider": "bamboohr", "feed_url": "https://voliroar.bamboohr.com/careers/list"}},
-  {"id": "vp_bank_schweiz", "name": "VP Bank (Schweiz)", "url": "https://jobs.vpbank.com/", "kind": "swiss", "options": {"platform": "prospective", "board": "https://www.vpbank.com/api/jobs/jobs"}}
+  {"id": "vp_bank_schweiz", "name": "VP Bank (Schweiz)", "url": "https://jobs.vpbank.com/", "kind": "swiss", "options": {"platform": "prospective", "board": "https://www.vpbank.com/api/jobs/jobs"}},
+  {"id": "w_w_immo_informatik", "name": "W&W Immo Informatik", "url": "https://www.wwimmo.ch/ueber-ww/jobs/", "kind": "pages", "options": {"structured": true, "empty": "alle (?:unsere )?Stellen besetzt"}}
 ]

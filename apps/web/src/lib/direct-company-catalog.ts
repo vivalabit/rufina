@@ -5563,6 +5563,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "w_w_immo_informatik",
+    name: "W&W Immo Informatik",
+    zurichGroup: "watch",
+    careersUrl: "https://www.wwimmo.ch/ueber-ww/jobs/",
+    logoSrc: "/company-logos/w_w_immo_informatik.svg",
+    logoAlt: "W&W Immo Informatik initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

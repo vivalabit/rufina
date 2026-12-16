@@ -579,6 +579,7 @@ vacancy-search API key.
 | Voicepoint AG | [Careers](https://voicepoint.ch/karriere/jobs/) | Official vacancy listings and detailed job postings |
 | Voliro | [Careers](https://voliro.com/careers/) | BambooHR vacancy catalog |
 | VP Bank (Schweiz) | [Careers](https://jobs.vpbank.com/) | Prospective vacancy catalog |
+| W&W Immo Informatik | [Careers](https://www.wwimmo.ch/ueber-ww/jobs/) | Confirmed empty board. Monitors for structured JobPosting data |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
