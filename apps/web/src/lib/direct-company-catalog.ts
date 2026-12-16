@@ -5473,6 +5473,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "twincap_first",
+    name: "TwinCap First AG",
+    zurichGroup: "watch",
+    careersUrl: "https://twincapfirst.ch/jobs/",
+    logoSrc: "/company-logos/twincap_first.svg",
+    logoAlt: "TwinCap First AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
