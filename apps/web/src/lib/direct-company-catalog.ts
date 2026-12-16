@@ -5453,6 +5453,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "transa",
+    name: "Transa",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.transa.ch/de/jobs/",
+    logoSrc: "/company-logos/transa.svg",
+    logoAlt: "Transa initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

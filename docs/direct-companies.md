@@ -568,6 +568,7 @@ vacancy-search API key.
 | Tata Communications | [Careers](https://jobs.tatacommunications.com/) | Tata vacancy catalog |
 | Tecan | [Careers](https://careers.tecan.com/go/HQ-Switzerland/4365401) | SuccessFactors vacancy catalog |
 | Tinubu Innoveo Switzerland AG | [Careers](https://innoveo.com/careers/) | Breezy vacancy catalog |
+| Transa | [Careers](https://www.transa.ch/de/jobs/) | Official vacancy listings and detailed job postings |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
