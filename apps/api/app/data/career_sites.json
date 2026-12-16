@@ -392,5 +392,6 @@
   {"id": "wallee", "name": "Wallee Group", "url": "https://join.com/companies/wallee", "kind": "swiss", "options": {"platform": "join", "code": "wallee"}},
   {"id": "warscher", "name": "Warscher GmbH", "url": "https://www.warscher.ch/karriere", "kind": "pages", "options": {"cards": ".karriere_item", "title": ".karriere_top", "location": "Horgen"}},
   {"id": "wetalkwithyou", "name": "wetalkwithyou AG", "url": "https://wetalkwithyou.com/jobs", "kind": "pages", "options": {"cards": "body", "title": "div.pb-1 p strong:nth-of-type(2)", "location": "Schlieren"}},
-  {"id": "wincasa", "name": "Wincasa", "url": "https://jobs.implenia.com/wincasa/search/?q=&locationsearch=&searchResultView=LIST", "kind": "enterprise", "options": {"platform": "successfactors", "locales": ["de_DE", "fr_FR"], "filter": "all"}}
+  {"id": "wincasa", "name": "Wincasa", "url": "https://jobs.implenia.com/wincasa/search/?q=&locationsearch=&searchResultView=LIST", "kind": "enterprise", "options": {"platform": "successfactors", "locales": ["de_DE", "fr_FR"], "filter": "all"}},
+  {"id": "wingtra", "name": "Wingtra", "url": "https://jobs.lever.co/wingtra-2", "kind": "feeds", "options": {"provider": "lever", "feed_url": "https://api.lever.co/v0/postings/wingtra-2?mode=json"}}
 ]

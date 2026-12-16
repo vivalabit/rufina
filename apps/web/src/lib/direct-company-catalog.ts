@@ -5613,6 +5613,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "wingtra",
+    name: "Wingtra",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.lever.co/wingtra-2",
+    logoSrc: "/company-logos/wingtra.svg",
+    logoAlt: "Wingtra initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
