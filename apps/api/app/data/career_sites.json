@@ -381,5 +381,6 @@
   {"id": "trenda", "name": "Trenda AG", "url": "https://trenda.ch/en/company/careers", "kind": "pages", "options": {"structured": true, "empty": "No job openings at the moment"}},
   {"id": "twincap_first", "name": "TwinCap First AG", "url": "https://twincapfirst.ch/jobs/", "kind": "pages", "options": {"structured": true, "empty": "keine Stellen"}},
   {"id": "unic", "name": "Unic AG", "url": "https://www.unic.com/de/jobs", "kind": "pages", "options": {"structured": true, "empty": "Zurzeit ist keine Stelle ausgeschrieben"}},
-  {"id": "kispi_zuerich", "name": "Universitäts-Kinderspital Zürich (Kispi)", "url": "https://www.kispi.uzh.ch/jobs/offene-stellen", "kind": "swiss", "options": {"platform": "prospective_html", "board": "https://stellen.kispi-jobs.ch/", "location": "Zürich"}}
+  {"id": "kispi_zuerich", "name": "Universitäts-Kinderspital Zürich (Kispi)", "url": "https://www.kispi.uzh.ch/jobs/offene-stellen", "kind": "swiss", "options": {"platform": "prospective_html", "board": "https://stellen.kispi-jobs.ch/", "location": "Zürich"}},
+  {"id": "universitaetsklinik_balgrist", "name": "Universitätsklinik Balgrist", "url": "https://jobs.balgrist.ch/?lang=de", "kind": "swiss", "options": {"platform": "prospective", "code": "1002177"}}
 ]
