@@ -571,6 +571,7 @@ vacancy-search API key.
 | Transa | [Careers](https://www.transa.ch/de/jobs/) | Official vacancy listings and detailed job postings |
 | Trenda AG | [Careers](https://trenda.ch/en/company/careers) | Confirmed empty board. Monitors for structured JobPosting data |
 | TwinCap First AG | [Careers](https://twincapfirst.ch/jobs/) | Confirmed empty board. Monitors for structured JobPosting data |
+| Unic AG | [Careers](https://www.unic.com/de/jobs) | Confirmed empty board. Monitors for structured JobPosting data |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

@@ -5483,6 +5483,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "unic",
+    name: "Unic AG",
+    zurichGroup: "watch",
+    careersUrl: "https://www.unic.com/de/jobs",
+    logoSrc: "/company-logos/unic.svg",
+    logoAlt: "Unic AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
