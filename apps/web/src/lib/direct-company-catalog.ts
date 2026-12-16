@@ -5573,6 +5573,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "wallee",
+    name: "Wallee Group",
+    zurichGroup: "watch",
+    careersUrl: "https://join.com/companies/wallee",
+    logoSrc: "/company-logos/wallee.svg",
+    logoAlt: "Wallee Group initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
