@@ -5553,6 +5553,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "vp_bank_schweiz",
+    name: "VP Bank (Schweiz)",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.vpbank.com/",
+    logoSrc: "/company-logos/vp_bank_schweiz.svg",
+    logoAlt: "VP Bank (Schweiz) initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
