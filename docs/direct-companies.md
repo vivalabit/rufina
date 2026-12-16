@@ -577,6 +577,7 @@ vacancy-search API key.
 | Unomed AG | [Careers](https://www.unomed.ch/ueber-uns#jobs) | Structured JobPosting data |
 | Uster Technologies | [Careers](https://www.uster.com/jobs-career/switzerland/) | Umantis vacancy catalog |
 | Voicepoint AG | [Careers](https://voicepoint.ch/karriere/jobs/) | Official vacancy listings and detailed job postings |
+| Voliro | [Careers](https://voliro.com/careers/) | BambooHR vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

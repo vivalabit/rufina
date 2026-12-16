@@ -5543,6 +5543,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "voliro",
+    name: "Voliro",
+    zurichGroup: "catalog",
+    careersUrl: "https://voliro.com/careers/",
+    logoSrc: "/company-logos/voliro.svg",
+    logoAlt: "Voliro initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
