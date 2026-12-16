@@ -581,6 +581,7 @@ vacancy-search API key.
 | VP Bank (Schweiz) | [Careers](https://jobs.vpbank.com/) | Prospective vacancy catalog |
 | W&W Immo Informatik | [Careers](https://www.wwimmo.ch/ueber-ww/jobs/) | Confirmed empty board. Monitors for structured JobPosting data |
 | Wallee Group | [Careers](https://join.com/companies/wallee) | JOIN vacancy catalog |
+| Warscher GmbH | [Careers](https://www.warscher.ch/karriere) | Embedded vacancy cards with individual text links |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

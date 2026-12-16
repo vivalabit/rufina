@@ -5583,6 +5583,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "warscher",
+    name: "Warscher GmbH",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.warscher.ch/karriere",
+    logoSrc: "/company-logos/warscher.svg",
+    logoAlt: "Warscher GmbH initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
