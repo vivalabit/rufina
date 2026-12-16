@@ -5493,6 +5493,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "kispi_zuerich",
+    name: "Universitäts-Kinderspital Zürich (Kispi)",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.kispi.uzh.ch/jobs/offene-stellen",
+    logoSrc: "/company-logos/kispi_zuerich.svg",
+    logoAlt: "Universitäts-Kinderspital Zürich (Kispi) initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
