@@ -5463,6 +5463,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "trenda",
+    name: "Trenda AG",
+    zurichGroup: "watch",
+    careersUrl: "https://trenda.ch/en/company/careers",
+    logoSrc: "/company-logos/trenda.svg",
+    logoAlt: "Trenda AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
