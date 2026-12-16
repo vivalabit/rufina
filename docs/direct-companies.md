@@ -574,6 +574,7 @@ vacancy-search API key.
 | Unic AG | [Careers](https://www.unic.com/de/jobs) | Confirmed empty board. Monitors for structured JobPosting data |
 | Universitäts-Kinderspital Zürich (Kispi) | [Careers](https://www.kispi.uzh.ch/jobs/offene-stellen) | Prospective html vacancy catalog |
 | Universitätsklinik Balgrist | [Careers](https://jobs.balgrist.ch/?lang=de) | Prospective vacancy catalog |
+| Unomed AG | [Careers](https://www.unomed.ch/ueber-uns#jobs) | Structured JobPosting data |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

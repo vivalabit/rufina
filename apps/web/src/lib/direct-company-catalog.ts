@@ -5513,6 +5513,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "unomed",
+    name: "Unomed AG",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.unomed.ch/ueber-uns#jobs",
+    logoSrc: "/company-logos/unomed.svg",
+    logoAlt: "Unomed AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
