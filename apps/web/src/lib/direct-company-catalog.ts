@@ -5523,6 +5523,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "uster_technologies",
+    name: "Uster Technologies",
+    zurichGroup: "watch",
+    careersUrl: "https://www.uster.com/jobs-career/switzerland/",
+    logoSrc: "/company-logos/uster_technologies.svg",
+    logoAlt: "Uster Technologies initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
