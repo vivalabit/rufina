@@ -5533,6 +5533,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "voicepoint",
+    name: "Voicepoint AG",
+    zurichGroup: "watch",
+    careersUrl: "https://voicepoint.ch/karriere/jobs/",
+    logoSrc: "/company-logos/voicepoint.svg",
+    logoAlt: "Voicepoint AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
