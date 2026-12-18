@@ -5713,6 +5713,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "zfv",
+    name: "ZFV",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.zfv.ch/de/job-finden/stellen",
+    logoSrc: "/company-logos/zfv.svg",
+    logoAlt: "ZFV initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
