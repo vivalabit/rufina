@@ -5633,6 +5633,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "wipro",
+    name: "Wipro",
+    zurichGroup: "catalog",
+    careersUrl: "https://careers.wipro.com/search/",
+    logoSrc: "/company-logos/wipro.svg",
+    logoAlt: "Wipro initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
