@@ -602,6 +602,7 @@ vacancy-search API key.
 | avolut AG | [Careers](https://avolut.ch/de/jobs/) | Confirmed empty board. Monitors for structured JobPosting data |
 | Ayyah AG | [Careers](https://www.ayyah.com/jobs) | Confirmed empty board. Monitors for structured JobPosting data |
 | Batix Schweiz AG | [Careers](https://batix.swiss/jobs) | Confirmed empty board. Monitors for structured JobPosting data |
+| BEN Energy AG | [Careers](https://www.enerlytica.com/de/jobs/) | Confirmed empty board. Monitors for structured JobPosting data |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

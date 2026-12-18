@@ -410,5 +410,6 @@
   {"id": "aurigin_ai", "name": "Aurigin.ai", "url": "https://aurigin.ai/careers", "kind": "pages", "options": {"structured": true, "empty": "No open roles right now"}},
   {"id": "avolut", "name": "avolut AG", "url": "https://avolut.ch/de/jobs/", "kind": "pages", "options": {"structured": true, "empty": "keine offenen Stellen"}},
   {"id": "ayyah", "name": "Ayyah AG", "url": "https://www.ayyah.com/jobs", "kind": "pages", "options": {"structured": true, "empty": "keine offenen Stellen"}},
-  {"id": "batix_schweiz", "name": "Batix Schweiz AG", "url": "https://batix.swiss/jobs", "kind": "pages", "options": {"structured": true, "empty": "keine offenen Stellen"}}
+  {"id": "batix_schweiz", "name": "Batix Schweiz AG", "url": "https://batix.swiss/jobs", "kind": "pages", "options": {"structured": true, "empty": "keine offenen Stellen"}},
+  {"id": "ben_energy", "name": "BEN Energy AG", "url": "https://www.enerlytica.com/de/jobs/", "kind": "pages", "options": {"structured": true, "empty": "keine offenen Stellen"}}
 ]
