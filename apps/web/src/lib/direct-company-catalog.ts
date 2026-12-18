@@ -5673,6 +5673,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "zalando",
+    name: "Zalando",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.zalando.com/en/where-we-work/zurich",
+    logoSrc: "/company-logos/zalando.svg",
+    logoAlt: "Zalando initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

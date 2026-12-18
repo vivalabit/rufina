@@ -590,6 +590,7 @@ vacancy-search API key.
 | Worldline Schweiz | [Careers](https://jobs.worldline.com/) | SuccessFactors vacancy catalog |
 | Wüest Partner | [Careers](https://careers.smartrecruiters.com/wuestpartner) | SmartRecruiters vacancy catalog |
 | xorlab AG | [Careers](https://www.xorlab.com/en/careers) | JOIN vacancy catalog |
+| Zalando | [Careers](https://jobs.zalando.com/en/where-we-work/zurich) | Official vacancy listings and detailed job postings |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
