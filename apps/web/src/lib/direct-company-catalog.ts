@@ -5783,6 +5783,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "batix_schweiz",
+    name: "Batix Schweiz AG",
+    zurichGroup: "watch",
+    careersUrl: "https://batix.swiss/jobs",
+    logoSrc: "/company-logos/batix_schweiz.svg",
+    logoAlt: "Batix Schweiz AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
