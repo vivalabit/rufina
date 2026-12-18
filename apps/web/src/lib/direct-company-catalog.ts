@@ -5693,6 +5693,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "zense",
+    name: "Zense",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.zense.ch/jobs",
+    logoSrc: "/company-logos/zense.svg",
+    logoAlt: "Zense initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
