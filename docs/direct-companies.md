@@ -588,6 +588,7 @@ vacancy-search API key.
 | Winterthur Gas & Diesel (WinGD) | [Careers](https://wingd.com/about-wingd/careers/) | Wingd vacancy catalog |
 | Wipro | [Careers](https://careers.wipro.com/search/) | SuccessFactors vacancy catalog |
 | Worldline Schweiz | [Careers](https://jobs.worldline.com/) | SuccessFactors vacancy catalog |
+| Wüest Partner | [Careers](https://careers.smartrecruiters.com/wuestpartner) | SmartRecruiters vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

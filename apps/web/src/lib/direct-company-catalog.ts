@@ -5653,6 +5653,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "wueest_partner",
+    name: "Wüest Partner",
+    zurichGroup: "catalog",
+    careersUrl: "https://careers.smartrecruiters.com/wuestpartner",
+    logoSrc: "/company-logos/wueest_partner.svg",
+    logoAlt: "Wüest Partner initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
