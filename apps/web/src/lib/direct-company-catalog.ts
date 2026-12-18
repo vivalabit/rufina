@@ -5753,6 +5753,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "aurigin_ai",
+    name: "Aurigin.ai",
+    zurichGroup: "watch",
+    careersUrl: "https://aurigin.ai/careers",
+    logoSrc: "/company-logos/aurigin_ai.svg",
+    logoAlt: "Aurigin.ai initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

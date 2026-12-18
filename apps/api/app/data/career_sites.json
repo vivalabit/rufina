@@ -406,5 +406,6 @@
   {"id": "zfv", "name": "ZFV", "url": "https://www.zfv.ch/de/job-finden/stellen", "kind": "swiss", "options": {"platform": "solique", "board": "https://job.zfv.ch/zfv/", "location": "Schweiz"}},
   {"id": "zuehlke", "name": "Zühlke", "url": "https://careers.zuehlke.com/search/", "kind": "enterprise", "options": {"platform": "successfactors", "locales": ["en_US"]}},
   {"id": "zhdk", "name": "Zürcher Hochschule der Künste (ZHdK)", "url": "https://www.zhdk.ch/jobs", "kind": "swiss", "options": {"platform": "refline", "code": "788531"}},
-  {"id": "askantis", "name": "Askantis GmbH", "url": "https://askantis.ch/de/career", "kind": "pages", "options": {"structured": true, "empty": "keine offenen Stellen"}}
+  {"id": "askantis", "name": "Askantis GmbH", "url": "https://askantis.ch/de/career", "kind": "pages", "options": {"structured": true, "empty": "keine offenen Stellen"}},
+  {"id": "aurigin_ai", "name": "Aurigin.ai", "url": "https://aurigin.ai/careers", "kind": "pages", "options": {"structured": true, "empty": "No open roles right now"}}
 ]
