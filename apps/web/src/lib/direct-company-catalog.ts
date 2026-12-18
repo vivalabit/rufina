@@ -5743,6 +5743,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "askantis",
+    name: "Askantis GmbH",
+    zurichGroup: "watch",
+    careersUrl: "https://askantis.ch/de/career",
+    logoSrc: "/company-logos/askantis.svg",
+    logoAlt: "Askantis GmbH initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
