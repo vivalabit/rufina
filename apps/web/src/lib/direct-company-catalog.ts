@@ -5763,6 +5763,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "avolut",
+    name: "avolut AG",
+    zurichGroup: "watch",
+    careersUrl: "https://avolut.ch/de/jobs/",
+    logoSrc: "/company-logos/avolut.svg",
+    logoAlt: "avolut AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

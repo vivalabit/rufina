@@ -599,6 +599,7 @@ vacancy-search API key.
 | Zürcher Hochschule der Künste (ZHdK) | [Careers](https://www.zhdk.ch/jobs) | Refline vacancy catalog |
 | Askantis GmbH | [Careers](https://askantis.ch/de/career) | Confirmed empty board. Monitors for structured JobPosting data |
 | Aurigin.ai | [Careers](https://aurigin.ai/careers) | Confirmed empty board. Monitors for structured JobPosting data |
+| avolut AG | [Careers](https://avolut.ch/de/jobs/) | Confirmed empty board. Monitors for structured JobPosting data |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
