@@ -5773,6 +5773,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "ayyah",
+    name: "Ayyah AG",
+    zurichGroup: "watch",
+    careersUrl: "https://www.ayyah.com/jobs",
+    logoSrc: "/company-logos/ayyah.svg",
+    logoAlt: "Ayyah AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
