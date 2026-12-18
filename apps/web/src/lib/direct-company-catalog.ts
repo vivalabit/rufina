@@ -5623,6 +5623,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "winterthur_gas_diesel_wingd",
+    name: "Winterthur Gas & Diesel (WinGD)",
+    zurichGroup: "catalog",
+    careersUrl: "https://wingd.com/about-wingd/careers/",
+    logoSrc: "/company-logos/winterthur_gas_diesel_wingd.svg",
+    logoAlt: "Winterthur Gas & Diesel (WinGD) initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

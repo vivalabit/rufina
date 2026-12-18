@@ -585,6 +585,7 @@ vacancy-search API key.
 | wetalkwithyou AG | [Careers](https://wetalkwithyou.com/jobs) | Embedded vacancy cards with individual text links |
 | Wincasa | [Careers](https://jobs.implenia.com/wincasa/search/?q=&locationsearch=&searchResultView=LIST) | SuccessFactors vacancy catalog |
 | Wingtra | [Careers](https://jobs.lever.co/wingtra-2) | Lever vacancy catalog |
+| Winterthur Gas & Diesel (WinGD) | [Careers](https://wingd.com/about-wingd/careers/) | Wingd vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
