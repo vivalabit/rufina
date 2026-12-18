@@ -5833,6 +5833,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "finesolutions",
+    name: "FineSolutions AG",
+    zurichGroup: "watch",
+    careersUrl: "https://finesolutions.ch/ueber-uns/stellen/",
+    logoSrc: "/company-logos/finesolutions.svg",
+    logoAlt: "FineSolutions AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

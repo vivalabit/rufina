@@ -606,6 +606,7 @@ vacancy-search API key.
 | careCoach by topCare Management AG | [Careers](https://www.topcare.ch/unternehmen#jobs) | Confirmed empty board. Monitors for structured JobPosting data |
 | ClearMedia AG | [Careers](https://www.clearmedia.ch/de/unternehmen/jobs) | Confirmed empty board. Monitors for structured JobPosting data |
 | Fahrländer Partner Raumentwicklung | [Careers](https://fpre.ch/ueber-uns/#jobs) | Confirmed empty board. Monitors for structured JobPosting data |
+| FineSolutions AG | [Careers](https://finesolutions.ch/ueber-uns/stellen/) | Confirmed empty board. Monitors for structured JobPosting data |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
