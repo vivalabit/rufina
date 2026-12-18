@@ -395,5 +395,6 @@
   {"id": "wincasa", "name": "Wincasa", "url": "https://jobs.implenia.com/wincasa/search/?q=&locationsearch=&searchResultView=LIST", "kind": "enterprise", "options": {"platform": "successfactors", "locales": ["de_DE", "fr_FR"], "filter": "all"}},
   {"id": "wingtra", "name": "Wingtra", "url": "https://jobs.lever.co/wingtra-2", "kind": "feeds", "options": {"provider": "lever", "feed_url": "https://api.lever.co/v0/postings/wingtra-2?mode=json"}},
   {"id": "winterthur_gas_diesel_wingd", "name": "Winterthur Gas & Diesel (WinGD)", "url": "https://wingd.com/about-wingd/careers/", "kind": "swiss", "options": {"platform": "wingd", "board": "https://jobs.wingd.com/search/?locationsearch=Switzerland&startrow=0", "host": "jobs.wingd.com", "content": "//*[@itemprop=\"description\"]"}},
-  {"id": "wipro", "name": "Wipro", "url": "https://careers.wipro.com/search/", "kind": "enterprise", "options": {"platform": "successfactors", "locales": ["en_US"]}}
+  {"id": "wipro", "name": "Wipro", "url": "https://careers.wipro.com/search/", "kind": "enterprise", "options": {"platform": "successfactors", "locales": ["en_US"]}},
+  {"id": "worldline_schweiz", "name": "Worldline Schweiz", "url": "https://jobs.worldline.com/", "kind": "enterprise", "options": {"platform": "successfactors", "locales": ["en_US", "de_DE", "fr_FR"]}}
 ]

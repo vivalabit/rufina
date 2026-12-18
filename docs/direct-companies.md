@@ -587,6 +587,7 @@ vacancy-search API key.
 | Wingtra | [Careers](https://jobs.lever.co/wingtra-2) | Lever vacancy catalog |
 | Winterthur Gas & Diesel (WinGD) | [Careers](https://wingd.com/about-wingd/careers/) | Wingd vacancy catalog |
 | Wipro | [Careers](https://careers.wipro.com/search/) | SuccessFactors vacancy catalog |
+| Worldline Schweiz | [Careers](https://jobs.worldline.com/) | SuccessFactors vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

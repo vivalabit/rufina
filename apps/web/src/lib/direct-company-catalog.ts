@@ -5643,6 +5643,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "worldline_schweiz",
+    name: "Worldline Schweiz",
+    zurichGroup: "catalog",
+    careersUrl: "https://jobs.worldline.com/",
+    logoSrc: "/company-logos/worldline_schweiz.svg",
+    logoAlt: "Worldline Schweiz initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
