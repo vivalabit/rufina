@@ -596,6 +596,7 @@ vacancy-search API key.
 | Zentralbibliothek Zürich | [Careers](https://www.zb.uzh.ch/de/ueber-uns/die-zb-als-arbeitgeberin) | Refline vacancy catalog |
 | ZFV | [Careers](https://www.zfv.ch/de/job-finden/stellen) | Solique vacancy catalog |
 | Zühlke | [Careers](https://careers.zuehlke.com/search/) | SuccessFactors vacancy catalog |
+| Zürcher Hochschule der Künste (ZHdK) | [Careers](https://www.zhdk.ch/jobs) | Refline vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

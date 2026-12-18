@@ -404,5 +404,6 @@
   {"id": "zense", "name": "Zense", "url": "https://www.zense.ch/jobs", "kind": "pages", "options": {"match": "/medialibrary/.*\\.pdf", "use_label": true, "location": "Zürich"}},
   {"id": "zentralbibliothek_zuerich", "name": "Zentralbibliothek Zürich", "url": "https://www.zb.uzh.ch/de/ueber-uns/die-zb-als-arbeitgeberin", "kind": "swiss", "options": {"platform": "refline", "code": "357291"}},
   {"id": "zfv", "name": "ZFV", "url": "https://www.zfv.ch/de/job-finden/stellen", "kind": "swiss", "options": {"platform": "solique", "board": "https://job.zfv.ch/zfv/", "location": "Schweiz"}},
-  {"id": "zuehlke", "name": "Zühlke", "url": "https://careers.zuehlke.com/search/", "kind": "enterprise", "options": {"platform": "successfactors", "locales": ["en_US"]}}
+  {"id": "zuehlke", "name": "Zühlke", "url": "https://careers.zuehlke.com/search/", "kind": "enterprise", "options": {"platform": "successfactors", "locales": ["en_US"]}},
+  {"id": "zhdk", "name": "Zürcher Hochschule der Künste (ZHdK)", "url": "https://www.zhdk.ch/jobs", "kind": "swiss", "options": {"platform": "refline", "code": "788531"}}
 ]

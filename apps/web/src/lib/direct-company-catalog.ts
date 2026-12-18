@@ -5733,6 +5733,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "zhdk",
+    name: "Zürcher Hochschule der Künste (ZHdK)",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.zhdk.ch/jobs",
+    logoSrc: "/company-logos/zhdk.svg",
+    logoAlt: "Zürcher Hochschule der Künste (ZHdK) initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
