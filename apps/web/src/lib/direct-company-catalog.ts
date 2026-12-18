@@ -5683,6 +5683,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "zattoo",
+    name: "Zattoo",
+    zurichGroup: "watch",
+    careersUrl: "https://zattoo.com/ch/company/jobs",
+    logoSrc: "/company-logos/zattoo.svg",
+    logoAlt: "Zattoo initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
