@@ -595,6 +595,7 @@ vacancy-search API key.
 | Zense | [Careers](https://www.zense.ch/jobs) | Official vacancy listings and detailed job postings |
 | Zentralbibliothek Zürich | [Careers](https://www.zb.uzh.ch/de/ueber-uns/die-zb-als-arbeitgeberin) | Refline vacancy catalog |
 | ZFV | [Careers](https://www.zfv.ch/de/job-finden/stellen) | Solique vacancy catalog |
+| Zühlke | [Careers](https://careers.zuehlke.com/search/) | SuccessFactors vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

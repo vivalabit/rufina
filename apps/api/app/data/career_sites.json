@@ -403,5 +403,6 @@
   {"id": "zattoo", "name": "Zattoo", "url": "https://zattoo.com/ch/company/jobs", "kind": "feeds", "options": {"provider": "greenhouse", "feed_url": "https://boards-api.greenhouse.io/v1/boards/zattoo/jobs"}},
   {"id": "zense", "name": "Zense", "url": "https://www.zense.ch/jobs", "kind": "pages", "options": {"match": "/medialibrary/.*\\.pdf", "use_label": true, "location": "Zürich"}},
   {"id": "zentralbibliothek_zuerich", "name": "Zentralbibliothek Zürich", "url": "https://www.zb.uzh.ch/de/ueber-uns/die-zb-als-arbeitgeberin", "kind": "swiss", "options": {"platform": "refline", "code": "357291"}},
-  {"id": "zfv", "name": "ZFV", "url": "https://www.zfv.ch/de/job-finden/stellen", "kind": "swiss", "options": {"platform": "solique", "board": "https://job.zfv.ch/zfv/", "location": "Schweiz"}}
+  {"id": "zfv", "name": "ZFV", "url": "https://www.zfv.ch/de/job-finden/stellen", "kind": "swiss", "options": {"platform": "solique", "board": "https://job.zfv.ch/zfv/", "location": "Schweiz"}},
+  {"id": "zuehlke", "name": "Zühlke", "url": "https://careers.zuehlke.com/search/", "kind": "enterprise", "options": {"platform": "successfactors", "locales": ["en_US"]}}
 ]

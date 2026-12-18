@@ -5723,6 +5723,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "zuehlke",
+    name: "Zühlke",
+    zurichGroup: "catalog",
+    careersUrl: "https://careers.zuehlke.com/search/",
+    logoSrc: "/company-logos/zuehlke.svg",
+    logoAlt: "Zühlke initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
