@@ -5813,6 +5813,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "clearmedia",
+    name: "ClearMedia AG",
+    zurichGroup: "watch",
+    careersUrl: "https://www.clearmedia.ch/de/unternehmen/jobs",
+    logoSrc: "/company-logos/clearmedia.svg",
+    logoAlt: "ClearMedia AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

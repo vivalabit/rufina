@@ -604,6 +604,7 @@ vacancy-search API key.
 | Batix Schweiz AG | [Careers](https://batix.swiss/jobs) | Confirmed empty board. Monitors for structured JobPosting data |
 | BEN Energy AG | [Careers](https://www.enerlytica.com/de/jobs/) | Confirmed empty board. Monitors for structured JobPosting data |
 | careCoach by topCare Management AG | [Careers](https://www.topcare.ch/unternehmen#jobs) | Confirmed empty board. Monitors for structured JobPosting data |
+| ClearMedia AG | [Careers](https://www.clearmedia.ch/de/unternehmen/jobs) | Confirmed empty board. Monitors for structured JobPosting data |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
