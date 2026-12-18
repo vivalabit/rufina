@@ -5803,6 +5803,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "carecoach",
+    name: "careCoach by topCare Management AG",
+    zurichGroup: "watch",
+    careersUrl: "https://www.topcare.ch/unternehmen#jobs",
+    logoSrc: "/company-logos/carecoach.svg",
+    logoAlt: "careCoach by topCare Management AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
