@@ -5703,6 +5703,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "zentralbibliothek_zuerich",
+    name: "Zentralbibliothek Zürich",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.zb.uzh.ch/de/ueber-uns/die-zb-als-arbeitgeberin",
+    logoSrc: "/company-logos/zentralbibliothek_zuerich.svg",
+    logoAlt: "Zentralbibliothek Zürich initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

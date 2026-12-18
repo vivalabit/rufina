@@ -593,6 +593,7 @@ vacancy-search API key.
 | Zalando | [Careers](https://jobs.zalando.com/en/where-we-work/zurich) | Official vacancy listings and detailed job postings |
 | Zattoo | [Careers](https://zattoo.com/ch/company/jobs) | Greenhouse vacancy catalog |
 | Zense | [Careers](https://www.zense.ch/jobs) | Official vacancy listings and detailed job postings |
+| Zentralbibliothek Zürich | [Careers](https://www.zb.uzh.ch/de/ueber-uns/die-zb-als-arbeitgeberin) | Refline vacancy catalog |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

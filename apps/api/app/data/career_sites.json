@@ -401,5 +401,6 @@
   {"id": "xorlab", "name": "xorlab AG", "url": "https://www.xorlab.com/en/careers", "kind": "swiss", "options": {"platform": "join", "code": "xorlab"}},
   {"id": "zalando", "name": "Zalando", "url": "https://jobs.zalando.com/en/where-we-work/zurich", "kind": "pages", "options": {"match": "/en/jobs/[0-9]", "location": "Zürich"}},
   {"id": "zattoo", "name": "Zattoo", "url": "https://zattoo.com/ch/company/jobs", "kind": "feeds", "options": {"provider": "greenhouse", "feed_url": "https://boards-api.greenhouse.io/v1/boards/zattoo/jobs"}},
-  {"id": "zense", "name": "Zense", "url": "https://www.zense.ch/jobs", "kind": "pages", "options": {"match": "/medialibrary/.*\\.pdf", "use_label": true, "location": "Zürich"}}
+  {"id": "zense", "name": "Zense", "url": "https://www.zense.ch/jobs", "kind": "pages", "options": {"match": "/medialibrary/.*\\.pdf", "use_label": true, "location": "Zürich"}},
+  {"id": "zentralbibliothek_zuerich", "name": "Zentralbibliothek Zürich", "url": "https://www.zb.uzh.ch/de/ueber-uns/die-zb-als-arbeitgeberin", "kind": "swiss", "options": {"platform": "refline", "code": "357291"}}
 ]
