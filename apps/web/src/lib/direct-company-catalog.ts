@@ -5663,6 +5663,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "xorlab",
+    name: "xorlab AG",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.xorlab.com/en/careers",
+    logoSrc: "/company-logos/xorlab.svg",
+    logoAlt: "xorlab AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
