@@ -588,6 +588,7 @@ vacancy-search API key.
 | simpego | [Careers](https://www.simpego.ch/jobs) | JOIN vacancy catalog |
 | SKOOR GmbH | [Careers](https://skoor.com/unternehmen/karriere/offene-stellen/) | Official vacancy listings and detailed job postings |
 | Skribble AG | [Careers](https://www.skribble.com/de-de/karriere/) | JOIN vacancy catalog |
+| Smallpdf | [Careers](https://smallpdf.com/careers) | Ashby vacancy catalog |
 | SMG Swiss Marketplace Group | [Careers](https://swissmarketplace.group/career/switzerland/) | SmartRecruiters vacancy catalog |
 | Sobrado Software AG | [Careers](https://landing.sobrado.ch/de/career/) | JOIN vacancy catalog |
 | Solcept AG | [Careers](https://www.solcept.ch/de/ueber-uns/job-karriere/) | Official vacancy listings and detailed job postings |

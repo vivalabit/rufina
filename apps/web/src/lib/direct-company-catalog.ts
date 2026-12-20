@@ -5654,6 +5654,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "smallpdf",
+    name: "Smallpdf",
+    zurichGroup: "watch",
+    careersUrl: "https://smallpdf.com/careers",
+    logoSrc: "/company-logos/smallpdf.svg",
+    logoAlt: "Smallpdf initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "smg_swiss_marketplace",
     name: "SMG Swiss Marketplace Group",
     zurichGroup: "catalog",
