@@ -5634,6 +5634,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "skoor",
+    name: "SKOOR GmbH",
+    zurichGroup: "watch",
+    careersUrl: "https://skoor.com/unternehmen/karriere/offene-stellen/",
+    logoSrc: "/company-logos/skoor.svg",
+    logoAlt: "SKOOR GmbH initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "skribble",
     name: "Skribble AG",
     zurichGroup: "watch",
