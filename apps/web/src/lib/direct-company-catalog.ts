@@ -5924,6 +5924,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "swisssign",
+    name: "SwissSign AG",
+    zurichGroup: "watch",
+    careersUrl: "https://www.swisssign.com/ueber-uns/jobs.html",
+    logoSrc: "/company-logos/swisssign.svg",
+    logoAlt: "SwissSign AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "symbiocommerce_symbionet",
     name: "SYMBIOCOMMERCE (symbionet)",
     zurichGroup: "watch",
