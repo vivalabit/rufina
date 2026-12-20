@@ -6154,6 +6154,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "vlot",
+    name: "vlot AG",
+    zurichGroup: "watch",
+    careersUrl: "https://www.vlot.ch/en/about#careers",
+    logoSrc: "/company-logos/vlot.svg",
+    logoAlt: "vlot AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "voicepoint",
     name: "Voicepoint AG",
     zurichGroup: "watch",

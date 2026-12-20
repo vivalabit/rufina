@@ -638,6 +638,7 @@ vacancy-search API key.
 | UpCircle Technology AG | [Careers](https://www.upcircle.ai/careers) | Upcircle vacancy catalog |
 | Uster Technologies | [Careers](https://www.uster.com/jobs-career/switzerland/) | Umantis vacancy catalog |
 | Verity | [Careers](https://www.verity.net/careers) | Breezy vacancy catalog |
+| vlot AG | [Careers](https://www.vlot.ch/en/about#careers) | Official vacancy listings and detailed job postings |
 | Voicepoint AG | [Careers](https://voicepoint.ch/karriere/jobs/) | Official vacancy listings and detailed job postings |
 | Voliro | [Careers](https://voliro.com/careers/) | BambooHR vacancy catalog |
 | VP Bank (Schweiz) | [Careers](https://jobs.vpbank.com/) | Prospective vacancy catalog |
