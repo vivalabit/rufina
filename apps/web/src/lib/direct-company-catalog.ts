@@ -6024,6 +6024,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "tocco",
+    name: "Tocco AG",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.tocco.ch/Unternehmen/Stellen",
+    logoSrc: "/company-logos/tocco.svg",
+    logoAlt: "Tocco AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "transa",
     name: "Transa",
     zurichGroup: "catalog",

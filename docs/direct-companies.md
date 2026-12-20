@@ -625,6 +625,7 @@ vacancy-search API key.
 | Tecan | [Careers](https://careers.tecan.com/go/HQ-Switzerland/4365401) | SuccessFactors vacancy catalog |
 | Temenos | [Careers](https://www.temenos.com/about-us/careers/) | Workday vacancy catalog |
 | Tinubu Innoveo Switzerland AG | [Careers](https://innoveo.com/careers/) | Breezy vacancy catalog |
+| Tocco AG | [Careers](https://www.tocco.ch/Unternehmen/Stellen) | Tocco vacancy catalog |
 | Transa | [Careers](https://www.transa.ch/de/jobs/) | Official vacancy listings and detailed job postings |
 | Trenda AG | [Careers](https://trenda.ch/en/company/careers) | Confirmed empty board. Monitors for structured JobPosting data |
 | TwinCap First AG | [Careers](https://twincapfirst.ch/jobs/) | Confirmed empty board. Monitors for structured JobPosting data |
