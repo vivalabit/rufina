@@ -630,6 +630,7 @@ vacancy-search API key.
 | treibauf AG | [Careers](https://www.treibauf.ch/karriere/) | Official vacancy listings and detailed job postings |
 | Trenda AG | [Careers](https://trenda.ch/en/company/careers) | Confirmed empty board. Monitors for structured JobPosting data |
 | TwinCap First AG | [Careers](https://twincapfirst.ch/jobs/) | Confirmed empty board. Monitors for structured JobPosting data |
+| u-blox | [Careers](https://www.u-blox.com/en/job-openings) | Ublox vacancy catalog |
 | Unic AG | [Careers](https://www.unic.com/de/jobs) | Confirmed empty board. Monitors for structured JobPosting data |
 | Universitäts-Kinderspital Zürich (Kispi) | [Careers](https://www.kispi.uzh.ch/jobs/offene-stellen) | Prospective html vacancy catalog |
 | Universitätsklinik Balgrist | [Careers](https://jobs.balgrist.ch/?lang=de) | Prospective vacancy catalog |

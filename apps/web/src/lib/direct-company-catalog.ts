@@ -6074,6 +6074,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "u_blox",
+    name: "u-blox",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.u-blox.com/en/job-openings",
+    logoSrc: "/company-logos/u_blox.svg",
+    logoAlt: "u-blox initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "unic",
     name: "Unic AG",
     zurichGroup: "watch",
