@@ -446,6 +446,7 @@
   {"id": "unomed", "name": "Unomed AG", "url": "https://www.unomed.ch/ueber-uns#jobs", "kind": "pages", "options": {"structured": true}},
   {"id": "upcircle_technology", "name": "UpCircle Technology AG", "url": "https://www.upcircle.ai/careers", "kind": "recover_swiss", "options": {"platform": "upcircle"}},
   {"id": "uster_technologies", "name": "Uster Technologies", "url": "https://www.uster.com/jobs-career/switzerland/", "kind": "swiss", "options": {"platform": "umantis", "board": "https://recruitingapp-2853.umantis.com/Jobs/All?lang=eng", "location": "Uster"}},
+  {"id": "verity", "name": "Verity", "url": "https://www.verity.net/careers", "kind": "recover_feeds", "options": {"platform": "breezy", "board": "https://verity-ag.breezy.hr"}},
   {"id": "voicepoint", "name": "Voicepoint AG", "url": "https://voicepoint.ch/karriere/jobs/", "kind": "pages", "options": {"match": "jobs.dualoo.com/link/", "hosts": ["jobs.dualoo.com"]}},
   {"id": "voliro", "name": "Voliro", "url": "https://voliro.com/careers/", "kind": "feeds", "options": {"provider": "bamboohr", "feed_url": "https://voliroar.bamboohr.com/careers/list"}},
   {"id": "vp_bank_schweiz", "name": "VP Bank (Schweiz)", "url": "https://jobs.vpbank.com/", "kind": "swiss", "options": {"platform": "prospective", "board": "https://www.vpbank.com/api/jobs/jobs"}},

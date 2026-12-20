@@ -6144,6 +6144,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "verity",
+    name: "Verity",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.verity.net/careers",
+    logoSrc: "/company-logos/verity.svg",
+    logoAlt: "Verity initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "voicepoint",
     name: "Voicepoint AG",
     zurichGroup: "watch",

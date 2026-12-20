@@ -637,6 +637,7 @@ vacancy-search API key.
 | Unomed AG | [Careers](https://www.unomed.ch/ueber-uns#jobs) | Structured JobPosting data |
 | UpCircle Technology AG | [Careers](https://www.upcircle.ai/careers) | Upcircle vacancy catalog |
 | Uster Technologies | [Careers](https://www.uster.com/jobs-career/switzerland/) | Umantis vacancy catalog |
+| Verity | [Careers](https://www.verity.net/careers) | Breezy vacancy catalog |
 | Voicepoint AG | [Careers](https://voicepoint.ch/karriere/jobs/) | Official vacancy listings and detailed job postings |
 | Voliro | [Careers](https://voliro.com/careers/) | BambooHR vacancy catalog |
 | VP Bank (Schweiz) | [Careers](https://jobs.vpbank.com/) | Prospective vacancy catalog |
