@@ -621,6 +621,7 @@ vacancy-search API key.
 | synaforce Schweiz AG | [Careers](https://synaforce.ch/karriere) | Personio HTML vacancy catalog |
 | Synpulse / Synpulse8 | [Careers](https://www.synpulse.com/en/career) | Hibob vacancy catalog |
 | Tata Communications | [Careers](https://jobs.tatacommunications.com/) | Tata vacancy catalog |
+| Tata Consultancy Services (TCS) | [Careers](https://www.tcs.com/careers) | Tcs vacancy catalog |
 | Tecan | [Careers](https://careers.tecan.com/go/HQ-Switzerland/4365401) | SuccessFactors vacancy catalog |
 | Tinubu Innoveo Switzerland AG | [Careers](https://innoveo.com/careers/) | Breezy vacancy catalog |
 | Transa | [Careers](https://www.transa.ch/de/jobs/) | Official vacancy listings and detailed job postings |

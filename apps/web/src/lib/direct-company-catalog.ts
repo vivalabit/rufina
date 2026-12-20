@@ -5984,6 +5984,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "tata_consultancy_services_tcs",
+    name: "Tata Consultancy Services (TCS)",
+    zurichGroup: "watch",
+    careersUrl: "https://www.tcs.com/careers",
+    logoSrc: "/company-logos/tata_consultancy_services_tcs.svg",
+    logoAlt: "Tata Consultancy Services (TCS) initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "tecan",
     name: "Tecan",
     zurichGroup: "catalog",

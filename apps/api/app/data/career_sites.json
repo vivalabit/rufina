@@ -430,6 +430,7 @@
   {"id": "synaforce_schweiz", "name": "synaforce Schweiz AG", "url": "https://synaforce.ch/karriere", "kind": "feeds", "options": {"provider": "personio_html", "feed_url": "https://synaforce-ch.jobs.personio.com/"}},
   {"id": "synpulse_synpulse8", "name": "Synpulse / Synpulse8", "url": "https://www.synpulse.com/en/career", "kind": "recover_feeds", "options": {"platform": "hibob", "board": "https://synpulse.careers.hibob.com/jobs"}},
   {"id": "tata_communications", "name": "Tata Communications", "url": "https://jobs.tatacommunications.com/", "kind": "enterprise", "options": {"platform": "tata"}},
+  {"id": "tata_consultancy_services_tcs", "name": "Tata Consultancy Services (TCS)", "url": "https://www.tcs.com/careers", "kind": "recover_enterprise", "options": {"platform": "tcs", "scrapling_defaults": true}},
   {"id": "tecan", "name": "Tecan", "url": "https://careers.tecan.com/go/HQ-Switzerland/4365401", "kind": "enterprise", "options": {"platform": "successfactors"}},
   {"id": "tinubu_innoveo_switzerland", "name": "Tinubu Innoveo Switzerland AG", "url": "https://innoveo.com/careers/", "kind": "extra", "options": {"provider": "breezy", "feed_url": "https://innoveo.breezy.hr/json"}},
   {"id": "transa", "name": "Transa", "url": "https://www.transa.ch/de/jobs/", "kind": "pages", "options": {"listing": "https://transa-portal.rexx-systems.com/stellenangebote.html?id=8", "match": "-de-j\\d+\\.html"}},
