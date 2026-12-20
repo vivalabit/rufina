@@ -444,6 +444,7 @@
   {"id": "kispi_zuerich", "name": "Universitäts-Kinderspital Zürich (Kispi)", "url": "https://www.kispi.uzh.ch/jobs/offene-stellen", "kind": "swiss", "options": {"platform": "prospective_html", "board": "https://stellen.kispi-jobs.ch/", "location": "Zürich"}},
   {"id": "universitaetsklinik_balgrist", "name": "Universitätsklinik Balgrist", "url": "https://jobs.balgrist.ch/?lang=de", "kind": "swiss", "options": {"platform": "prospective", "code": "1002177"}},
   {"id": "unomed", "name": "Unomed AG", "url": "https://www.unomed.ch/ueber-uns#jobs", "kind": "pages", "options": {"structured": true}},
+  {"id": "upcircle_technology", "name": "UpCircle Technology AG", "url": "https://www.upcircle.ai/careers", "kind": "recover_swiss", "options": {"platform": "upcircle"}},
   {"id": "uster_technologies", "name": "Uster Technologies", "url": "https://www.uster.com/jobs-career/switzerland/", "kind": "swiss", "options": {"platform": "umantis", "board": "https://recruitingapp-2853.umantis.com/Jobs/All?lang=eng", "location": "Uster"}},
   {"id": "voicepoint", "name": "Voicepoint AG", "url": "https://voicepoint.ch/karriere/jobs/", "kind": "pages", "options": {"match": "jobs.dualoo.com/link/", "hosts": ["jobs.dualoo.com"]}},
   {"id": "voliro", "name": "Voliro", "url": "https://voliro.com/careers/", "kind": "feeds", "options": {"provider": "bamboohr", "feed_url": "https://voliroar.bamboohr.com/careers/list"}},

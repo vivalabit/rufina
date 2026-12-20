@@ -6124,6 +6124,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "upcircle_technology",
+    name: "UpCircle Technology AG",
+    zurichGroup: "watch",
+    careersUrl: "https://www.upcircle.ai/careers",
+    logoSrc: "/company-logos/upcircle_technology.svg",
+    logoAlt: "UpCircle Technology AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "uster_technologies",
     name: "Uster Technologies",
     zurichGroup: "watch",

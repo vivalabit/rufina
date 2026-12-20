@@ -635,6 +635,7 @@ vacancy-search API key.
 | Universitäts-Kinderspital Zürich (Kispi) | [Careers](https://www.kispi.uzh.ch/jobs/offene-stellen) | Prospective html vacancy catalog |
 | Universitätsklinik Balgrist | [Careers](https://jobs.balgrist.ch/?lang=de) | Prospective vacancy catalog |
 | Unomed AG | [Careers](https://www.unomed.ch/ueber-uns#jobs) | Structured JobPosting data |
+| UpCircle Technology AG | [Careers](https://www.upcircle.ai/careers) | Upcircle vacancy catalog |
 | Uster Technologies | [Careers](https://www.uster.com/jobs-career/switzerland/) | Umantis vacancy catalog |
 | Voicepoint AG | [Careers](https://voicepoint.ch/karriere/jobs/) | Official vacancy listings and detailed job postings |
 | Voliro | [Careers](https://voliro.com/careers/) | BambooHR vacancy catalog |
