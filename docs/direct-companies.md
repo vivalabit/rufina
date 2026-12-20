@@ -597,6 +597,7 @@ vacancy-search API key.
 | Spital Limmattal | [Careers](https://www.spital-limmattal.ch/jobs-karriere/offene-stellen/) | Refline vacancy catalog |
 | Spital Männedorf | [Careers](https://karriere.spitalmaennedorf.ch/stellenboerse/) | Umantis vacancy catalog |
 | Spital Uster | [Careers](https://www.spitaluster.ch/Karriere-und-Jobs/Offene-Stellen.41.html) | Prospective vacancy catalog |
+| Spitch | [Careers](https://spitch.ai/company/#career) | Spitch vacancy catalog |
 | Squirro | [Careers](https://squirro.com/careers) | BambooHR vacancy catalog |
 | Stadt Dietikon | [Careers](https://www.dietikon.ch/arbeitenbeiderstadt) | Refline vacancy catalog |
 | Stadt Dübendorf | [Careers](https://jobs.duebendorf.ch/) | Abacus vacancy catalog |

@@ -5744,6 +5744,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "spitch",
+    name: "Spitch",
+    zurichGroup: "watch",
+    careersUrl: "https://spitch.ai/company/#career",
+    logoSrc: "/company-logos/spitch.svg",
+    logoAlt: "Spitch initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "squirro",
     name: "Squirro",
     zurichGroup: "catalog",
