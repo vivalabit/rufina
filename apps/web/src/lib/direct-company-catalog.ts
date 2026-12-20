@@ -6194,6 +6194,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "vshn",
+    name: "VSHN AG",
+    zurichGroup: "watch",
+    careersUrl: "https://www.vshn.ch/jobs/",
+    logoSrc: "/company-logos/vshn.svg",
+    logoAlt: "VSHN AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "w_w_immo_informatik",
     name: "W&W Immo Informatik",
     zurichGroup: "watch",

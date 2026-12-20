@@ -451,6 +451,7 @@
   {"id": "voicepoint", "name": "Voicepoint AG", "url": "https://voicepoint.ch/karriere/jobs/", "kind": "pages", "options": {"match": "jobs.dualoo.com/link/", "hosts": ["jobs.dualoo.com"]}},
   {"id": "voliro", "name": "Voliro", "url": "https://voliro.com/careers/", "kind": "feeds", "options": {"provider": "bamboohr", "feed_url": "https://voliroar.bamboohr.com/careers/list"}},
   {"id": "vp_bank_schweiz", "name": "VP Bank (Schweiz)", "url": "https://jobs.vpbank.com/", "kind": "swiss", "options": {"platform": "prospective", "board": "https://www.vpbank.com/api/jobs/jobs"}},
+  {"id": "vshn", "name": "VSHN AG", "url": "https://www.vshn.ch/jobs/", "kind": "feeds", "options": {"provider": "recruitee", "feed_url": "https://jobs.vshn.ch/api/offers/", "exclude_title": "didn.t find the job you were looking for"}},
   {"id": "w_w_immo_informatik", "name": "W&W Immo Informatik", "url": "https://www.wwimmo.ch/ueber-ww/jobs/", "kind": "pages", "options": {"structured": true, "empty": "alle (?:unsere )?Stellen besetzt"}},
   {"id": "wallee", "name": "Wallee Group", "url": "https://join.com/companies/wallee", "kind": "swiss", "options": {"platform": "join", "code": "wallee"}},
   {"id": "warscher", "name": "Warscher GmbH", "url": "https://www.warscher.ch/karriere", "kind": "pages", "options": {"cards": ".karriere_item", "title": ".karriere_top", "location": "Horgen"}},

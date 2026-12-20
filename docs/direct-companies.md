@@ -642,6 +642,7 @@ vacancy-search API key.
 | Voicepoint AG | [Careers](https://voicepoint.ch/karriere/jobs/) | Official vacancy listings and detailed job postings |
 | Voliro | [Careers](https://voliro.com/careers/) | BambooHR vacancy catalog |
 | VP Bank (Schweiz) | [Careers](https://jobs.vpbank.com/) | Prospective vacancy catalog |
+| VSHN AG | [Careers](https://www.vshn.ch/jobs/) | Recruitee vacancy catalog |
 | W&W Immo Informatik | [Careers](https://www.wwimmo.ch/ueber-ww/jobs/) | Confirmed empty board. Monitors for structured JobPosting data |
 | Wallee Group | [Careers](https://join.com/companies/wallee) | JOIN vacancy catalog |
 | Warscher GmbH | [Careers](https://www.warscher.ch/karriere) | Embedded vacancy cards with individual text links |
