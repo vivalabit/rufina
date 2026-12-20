@@ -651,6 +651,7 @@ vacancy-search API key.
 | Wingtra | [Careers](https://jobs.lever.co/wingtra-2) | Lever vacancy catalog |
 | Winterthur Gas & Diesel (WinGD) | [Careers](https://wingd.com/about-wingd/careers/) | Wingd vacancy catalog |
 | Wipro | [Careers](https://careers.wipro.com/search/) | SuccessFactors vacancy catalog |
+| Wittwer IT Services | [Careers](https://wittwer-it.ch/karriere/) | Official vacancy listings and detailed job postings |
 | Worldline Schweiz | [Careers](https://jobs.worldline.com/) | SuccessFactors vacancy catalog |
 | Wüest Partner | [Careers](https://careers.smartrecruiters.com/wuestpartner) | SmartRecruiters vacancy catalog |
 | xorlab AG | [Careers](https://www.xorlab.com/en/careers) | JOIN vacancy catalog |

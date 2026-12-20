@@ -6284,6 +6284,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "wittwer_it_services",
+    name: "Wittwer IT Services",
+    zurichGroup: "watch",
+    careersUrl: "https://wittwer-it.ch/karriere/",
+    logoSrc: "/company-logos/wittwer_it_services.svg",
+    logoAlt: "Wittwer IT Services initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "worldline_schweiz",
     name: "Worldline Schweiz",
     zurichGroup: "catalog",
