@@ -6044,6 +6044,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "treibauf",
+    name: "treibauf AG",
+    zurichGroup: "watch",
+    careersUrl: "https://www.treibauf.ch/karriere/",
+    logoSrc: "/company-logos/treibauf.svg",
+    logoAlt: "treibauf AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "trenda",
     name: "Trenda AG",
     zurichGroup: "watch",

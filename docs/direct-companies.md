@@ -627,6 +627,7 @@ vacancy-search API key.
 | Tinubu Innoveo Switzerland AG | [Careers](https://innoveo.com/careers/) | Breezy vacancy catalog |
 | Tocco AG | [Careers](https://www.tocco.ch/Unternehmen/Stellen) | Tocco vacancy catalog |
 | Transa | [Careers](https://www.transa.ch/de/jobs/) | Official vacancy listings and detailed job postings |
+| treibauf AG | [Careers](https://www.treibauf.ch/karriere/) | Official vacancy listings and detailed job postings |
 | Trenda AG | [Careers](https://trenda.ch/en/company/careers) | Confirmed empty board. Monitors for structured JobPosting data |
 | TwinCap First AG | [Careers](https://twincapfirst.ch/jobs/) | Confirmed empty board. Monitors for structured JobPosting data |
 | Unic AG | [Careers](https://www.unic.com/de/jobs) | Confirmed empty board. Monitors for structured JobPosting data |

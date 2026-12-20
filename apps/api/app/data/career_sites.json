@@ -436,6 +436,7 @@
   {"id": "tinubu_innoveo_switzerland", "name": "Tinubu Innoveo Switzerland AG", "url": "https://innoveo.com/careers/", "kind": "extra", "options": {"provider": "breezy", "feed_url": "https://innoveo.breezy.hr/json"}},
   {"id": "tocco", "name": "Tocco AG", "url": "https://www.tocco.ch/Unternehmen/Stellen", "kind": "recover_swiss", "options": {"platform": "tocco"}},
   {"id": "transa", "name": "Transa", "url": "https://www.transa.ch/de/jobs/", "kind": "pages", "options": {"listing": "https://transa-portal.rexx-systems.com/stellenangebote.html?id=8", "match": "-de-j\\d+\\.html"}},
+  {"id": "treibauf", "name": "treibauf AG", "url": "https://www.treibauf.ch/karriere/", "kind": "pages", "options": {"watch": true, "empty": "Jetzt die ganze Story lesen Initiativbewerbung, Praktika & Masterarbeiten", "match": "/(?:jobs?|careers?|karriere|stellen?|offene-stellen|positions?)/[^#?/]+|/(?:job|stelle|vacancy|career)-[^/?]+|/(?:[^/]*)(?:job|stelle|inserat|vacancy|entwickler|engineer)[^/]*\\.pdf(?:\\?|$)", "location": "Zürich"}},
   {"id": "trenda", "name": "Trenda AG", "url": "https://trenda.ch/en/company/careers", "kind": "pages", "options": {"structured": true, "empty": "No job openings at the moment"}},
   {"id": "twincap_first", "name": "TwinCap First AG", "url": "https://twincapfirst.ch/jobs/", "kind": "pages", "options": {"structured": true, "empty": "keine Stellen"}},
   {"id": "unic", "name": "Unic AG", "url": "https://www.unic.com/de/jobs", "kind": "pages", "options": {"structured": true, "empty": "Zurzeit ist keine Stelle ausgeschrieben"}},
