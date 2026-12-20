@@ -5964,6 +5964,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "synpulse_synpulse8",
+    name: "Synpulse / Synpulse8",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.synpulse.com/en/career",
+    logoSrc: "/company-logos/synpulse_synpulse8.svg",
+    logoAlt: "Synpulse / Synpulse8 initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "tata_communications",
     name: "Tata Communications",
     zurichGroup: "watch",

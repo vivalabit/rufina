@@ -619,6 +619,7 @@ vacancy-search API key.
 | Sygnum Bank | [Careers](https://www.sygnum.com/careers-portal/) | Sygnum vacancy catalog |
 | SYMBIOCOMMERCE (symbionet) | [Careers](https://symbiocommerce.ch/jobs/) | Embedded vacancy cards with individual text links |
 | synaforce Schweiz AG | [Careers](https://synaforce.ch/karriere) | Personio HTML vacancy catalog |
+| Synpulse / Synpulse8 | [Careers](https://www.synpulse.com/en/career) | Hibob vacancy catalog |
 | Tata Communications | [Careers](https://jobs.tatacommunications.com/) | Tata vacancy catalog |
 | Tecan | [Careers](https://careers.tecan.com/go/HQ-Switzerland/4365401) | SuccessFactors vacancy catalog |
 | Tinubu Innoveo Switzerland AG | [Careers](https://innoveo.com/careers/) | Breezy vacancy catalog |
