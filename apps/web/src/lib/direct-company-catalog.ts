@@ -6004,6 +6004,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "temenos",
+    name: "Temenos",
+    zurichGroup: "watch",
+    careersUrl: "https://www.temenos.com/about-us/careers/",
+    logoSrc: "/company-logos/temenos.svg",
+    logoAlt: "Temenos initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "tinubu_innoveo_switzerland",
     name: "Tinubu Innoveo Switzerland AG",
     zurichGroup: "watch",

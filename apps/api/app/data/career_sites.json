@@ -432,6 +432,7 @@
   {"id": "tata_communications", "name": "Tata Communications", "url": "https://jobs.tatacommunications.com/", "kind": "enterprise", "options": {"platform": "tata"}},
   {"id": "tata_consultancy_services_tcs", "name": "Tata Consultancy Services (TCS)", "url": "https://www.tcs.com/careers", "kind": "recover_enterprise", "options": {"platform": "tcs", "scrapling_defaults": true}},
   {"id": "tecan", "name": "Tecan", "url": "https://careers.tecan.com/go/HQ-Switzerland/4365401", "kind": "enterprise", "options": {"platform": "successfactors"}},
+  {"id": "temenos", "name": "Temenos", "url": "https://www.temenos.com/about-us/careers/", "kind": "enterprise", "options": {"platform": "workday", "board": "https://temenos.wd103.myworkdayjobs.com/Temenoscareers", "request_interval": 1.5}},
   {"id": "tinubu_innoveo_switzerland", "name": "Tinubu Innoveo Switzerland AG", "url": "https://innoveo.com/careers/", "kind": "extra", "options": {"provider": "breezy", "feed_url": "https://innoveo.breezy.hr/json"}},
   {"id": "transa", "name": "Transa", "url": "https://www.transa.ch/de/jobs/", "kind": "pages", "options": {"listing": "https://transa-portal.rexx-systems.com/stellenangebote.html?id=8", "match": "-de-j\\d+\\.html"}},
   {"id": "trenda", "name": "Trenda AG", "url": "https://trenda.ch/en/company/careers", "kind": "pages", "options": {"structured": true, "empty": "No job openings at the moment"}},
