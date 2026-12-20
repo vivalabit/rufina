@@ -616,6 +616,7 @@ vacancy-search API key.
 | swissQuant | [Careers](https://swissquant.com/de/karriere/offene-stellen/) | BambooHR vacancy catalog |
 | Swissquote | [Careers](https://www.swissquote.com/en/careers/tech-jobs) | SmartRecruiters vacancy catalog |
 | SwissSign AG | [Careers](https://www.swisssign.com/ueber-uns/jobs.html) | Swisssign vacancy catalog |
+| Sygnum Bank | [Careers](https://www.sygnum.com/careers-portal/) | Sygnum vacancy catalog |
 | SYMBIOCOMMERCE (symbionet) | [Careers](https://symbiocommerce.ch/jobs/) | Embedded vacancy cards with individual text links |
 | synaforce Schweiz AG | [Careers](https://synaforce.ch/karriere) | Personio HTML vacancy catalog |
 | Tata Communications | [Careers](https://jobs.tatacommunications.com/) | Tata vacancy catalog |

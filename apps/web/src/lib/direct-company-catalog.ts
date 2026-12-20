@@ -5934,6 +5934,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "sygnum_bank",
+    name: "Sygnum Bank",
+    zurichGroup: "catalog",
+    careersUrl: "https://www.sygnum.com/careers-portal/",
+    logoSrc: "/company-logos/sygnum_bank.svg",
+    logoAlt: "Sygnum Bank initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "symbiocommerce_symbionet",
     name: "SYMBIOCOMMERCE (symbionet)",
     zurichGroup: "watch",
