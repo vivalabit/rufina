@@ -584,6 +584,7 @@ vacancy-search API key.
 | SCOR | [Careers](https://fa-errt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/jobs) | Oracle vacancy catalog |
 | Sherpany AG | [Careers](https://sherpany.com/en/careers) | Workday vacancy catalog |
 | SIB Swiss Institute of Bioinformatics | [Careers](https://www.sib.swiss/careers) | Refline vacancy catalog |
+| SimCorp | [Careers](https://www.simcorp.com/about-us/career/open-positions) | Workday vacancy catalog |
 | simpego | [Careers](https://www.simpego.ch/jobs) | JOIN vacancy catalog |
 | Skribble AG | [Careers](https://www.skribble.com/de-de/karriere/) | JOIN vacancy catalog |
 | SMG Swiss Marketplace Group | [Careers](https://swissmarketplace.group/career/switzerland/) | SmartRecruiters vacancy catalog |

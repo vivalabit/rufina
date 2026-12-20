@@ -5614,6 +5614,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoHeight: 24,
   },
   {
+    id: "simcorp",
+    name: "SimCorp",
+    zurichGroup: "watch",
+    careersUrl: "https://www.simcorp.com/about-us/career/open-positions",
+    logoSrc: "/company-logos/simcorp.svg",
+    logoAlt: "SimCorp initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
+  {
     id: "simpego",
     name: "simpego",
     zurichGroup: "catalog",
