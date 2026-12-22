@@ -5953,6 +5953,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "pomcanys_marketing",
+    name: "POMCANYS Marketing AG",
+    zurichGroup: "watch",
+    careersUrl: "https://pomcanys.ch/agentur-kultur-jobs/",
+    logoSrc: "/company-logos/pomcanys_marketing.svg",
+    logoAlt: "POMCANYS Marketing AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
