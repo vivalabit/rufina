@@ -5993,6 +5993,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "somedia_learning",
+    name: "Somedia Learning AG",
+    zurichGroup: "watch",
+    careersUrl: "https://somedia-learning.ch/ueber-uns/#jobs",
+    logoSrc: "/company-logos/somedia_learning.svg",
+    logoAlt: "Somedia Learning AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
