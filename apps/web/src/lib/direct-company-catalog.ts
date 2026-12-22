@@ -5883,6 +5883,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "insor",
+    name: "INSOR AG",
+    zurichGroup: "watch",
+    careersUrl: "https://www.insor.ch/ueber-uns/jobs-stellen",
+    logoSrc: "/company-logos/insor.svg",
+    logoAlt: "INSOR AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
