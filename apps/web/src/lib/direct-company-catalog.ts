@@ -5863,6 +5863,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "heypatient",
+    name: "heyPatient AG",
+    zurichGroup: "watch",
+    careersUrl: "https://www.heypatient.com/karriere",
+    logoSrc: "/company-logos/heypatient.svg",
+    logoAlt: "heyPatient AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
