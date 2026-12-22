@@ -5873,6 +5873,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "inplan_staffgenius",
+    name: "inplan (Staffgenius)",
+    zurichGroup: "watch",
+    careersUrl: "https://www.inplan.ch/careers",
+    logoSrc: "/company-logos/inplan_staffgenius.svg",
+    logoAlt: "inplan (Staffgenius) initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
