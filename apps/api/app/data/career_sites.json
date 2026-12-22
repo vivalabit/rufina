@@ -429,5 +429,6 @@
   {"id": "polynorm_software", "name": "Polynorm Software AG", "url": "https://www.polynorm.ch/de/unternehmen/jobs/", "kind": "pages", "options": {"structured": true, "empty": "keine offene Stelle"}},
   {"id": "pomcanys_marketing", "name": "POMCANYS Marketing AG", "url": "https://pomcanys.ch/agentur-kultur-jobs/", "kind": "pages", "options": {"structured": true, "empty": "keine vakanten Stellen"}},
   {"id": "renuo", "name": "Renuo AG", "url": "https://www.renuo.ch/jobs", "kind": "pages", "options": {"structured": true, "empty": "keine offenen Stellen"}},
-  {"id": "sly", "name": "Sly AG", "url": "https://sly.ch/careers", "kind": "pages", "options": {"structured": true, "empty": "no positions open at this time"}}
+  {"id": "sly", "name": "Sly AG", "url": "https://sly.ch/careers", "kind": "pages", "options": {"structured": true, "empty": "no positions open at this time"}},
+  {"id": "smartive", "name": "smartive AG", "url": "https://smartive.ch/de/agentur/jobs", "kind": "pages", "options": {"structured": true, "empty": "wir suchen jedoch nicht aktiv nach neuen Talenten"}}
 ]

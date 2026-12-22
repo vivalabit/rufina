@@ -5983,6 +5983,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "smartive",
+    name: "smartive AG",
+    zurichGroup: "watch",
+    careersUrl: "https://smartive.ch/de/agentur/jobs",
+    logoSrc: "/company-logos/smartive.svg",
+    logoAlt: "smartive AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

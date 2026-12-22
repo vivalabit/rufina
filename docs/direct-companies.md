@@ -621,6 +621,7 @@ vacancy-search API key.
 | POMCANYS Marketing AG | [Careers](https://pomcanys.ch/agentur-kultur-jobs/) | Confirmed empty board. Monitors for structured JobPosting data |
 | Renuo AG | [Careers](https://www.renuo.ch/jobs) | Confirmed empty board. Monitors for structured JobPosting data |
 | Sly AG | [Careers](https://sly.ch/careers) | Confirmed empty board. Monitors for structured JobPosting data |
+| smartive AG | [Careers](https://smartive.ch/de/agentur/jobs) | Confirmed empty board. Monitors for structured JobPosting data |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
