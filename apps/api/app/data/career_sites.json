@@ -415,5 +415,6 @@
   {"id": "carecoach", "name": "careCoach by topCare Management AG", "url": "https://www.topcare.ch/unternehmen#jobs", "kind": "pages", "options": {"structured": true, "empty": "keine offenen Stellen"}},
   {"id": "clearmedia", "name": "ClearMedia AG", "url": "https://www.clearmedia.ch/de/unternehmen/jobs", "kind": "pages", "options": {"structured": true, "empty": "keine offenen Stellen"}},
   {"id": "fahrlaender_partner", "name": "Fahrländer Partner Raumentwicklung", "url": "https://fpre.ch/ueber-uns/#jobs", "kind": "pages", "options": {"structured": true, "empty": "keine offenen Stellen"}},
-  {"id": "finesolutions", "name": "FineSolutions AG", "url": "https://finesolutions.ch/ueber-uns/stellen/", "kind": "pages", "options": {"structured": true, "empty": "keine offenen Stellen"}}
+  {"id": "finesolutions", "name": "FineSolutions AG", "url": "https://finesolutions.ch/ueber-uns/stellen/", "kind": "pages", "options": {"structured": true, "empty": "keine offenen Stellen"}},
+  {"id": "fluxim", "name": "Fluxim AG", "url": "https://www.fluxim.com/jobs", "kind": "pages", "options": {"structured": true, "empty": "no open positions at the moment"}}
 ]

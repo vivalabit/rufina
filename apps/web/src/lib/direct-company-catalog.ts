@@ -5843,6 +5843,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "fluxim",
+    name: "Fluxim AG",
+    zurichGroup: "watch",
+    careersUrl: "https://www.fluxim.com/jobs",
+    logoSrc: "/company-logos/fluxim.svg",
+    logoAlt: "Fluxim AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
