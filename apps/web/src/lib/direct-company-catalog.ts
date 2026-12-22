@@ -5973,6 +5973,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "sly",
+    name: "Sly AG",
+    zurichGroup: "watch",
+    careersUrl: "https://sly.ch/careers",
+    logoSrc: "/company-logos/sly.svg",
+    logoAlt: "Sly AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
