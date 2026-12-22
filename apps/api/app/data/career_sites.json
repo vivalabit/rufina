@@ -425,5 +425,6 @@
   {"id": "moser_healthcare_solutions", "name": "Moser Healthcare Solutions AG", "url": "https://mhs-ag.com/jobs/", "kind": "pages", "options": {"structured": true, "empty": "No jobs found"}},
   {"id": "onway", "name": "onway ag", "url": "https://www.onway.ch/de/firma/jobs", "kind": "pages", "options": {"structured": true, "empty": "keine offenen Stellen"}},
   {"id": "ops_one", "name": "Ops One AG", "url": "https://opsone.ch/de/jobs", "kind": "pages", "options": {"structured": true, "empty": "keine offene Stelle"}},
-  {"id": "opten", "name": "OPTEN AG", "url": "https://www.opten.ch/de/karriere/", "kind": "pages", "options": {"structured": true, "empty": "keine offenen Stellen"}}
+  {"id": "opten", "name": "OPTEN AG", "url": "https://www.opten.ch/de/karriere/", "kind": "pages", "options": {"structured": true, "empty": "keine offenen Stellen"}},
+  {"id": "polynorm_software", "name": "Polynorm Software AG", "url": "https://www.polynorm.ch/de/unternehmen/jobs/", "kind": "pages", "options": {"structured": true, "empty": "keine offene Stelle"}}
 ]

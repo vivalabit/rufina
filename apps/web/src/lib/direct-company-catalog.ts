@@ -5943,6 +5943,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "polynorm_software",
+    name: "Polynorm Software AG",
+    zurichGroup: "watch",
+    careersUrl: "https://www.polynorm.ch/de/unternehmen/jobs/",
+    logoSrc: "/company-logos/polynorm_software.svg",
+    logoAlt: "Polynorm Software AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
