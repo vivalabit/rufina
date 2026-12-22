@@ -6003,6 +6003,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "strawblond",
+    name: "STRAWBLOND GmbH",
+    zurichGroup: "watch",
+    careersUrl: "https://blond.swiss/de/jobs",
+    logoSrc: "/company-logos/strawblond.svg",
+    logoAlt: "STRAWBLOND GmbH initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
