@@ -5923,6 +5923,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "ops_one",
+    name: "Ops One AG",
+    zurichGroup: "watch",
+    careersUrl: "https://opsone.ch/de/jobs",
+    logoSrc: "/company-logos/ops_one.svg",
+    logoAlt: "Ops One AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
