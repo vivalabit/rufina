@@ -5933,6 +5933,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "opten",
+    name: "OPTEN AG",
+    zurichGroup: "watch",
+    careersUrl: "https://www.opten.ch/de/karriere/",
+    logoSrc: "/company-logos/opten.svg",
+    logoAlt: "OPTEN AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
