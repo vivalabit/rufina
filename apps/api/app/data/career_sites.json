@@ -434,5 +434,6 @@
   {"id": "somedia_learning", "name": "Somedia Learning AG", "url": "https://somedia-learning.ch/ueber-uns/#jobs", "kind": "pages", "options": {"structured": true, "empty": "keine offene Stelle"}},
   {"id": "strawblond", "name": "STRAWBLOND GmbH", "url": "https://blond.swiss/de/jobs", "kind": "pages", "options": {"structured": true, "empty": "keine offenen Stellen"}},
   {"id": "swiss_moonshot_ag_aiaibot", "name": "swiss moonshot AG / aiaibot", "url": "https://www.aiaibot.com/de/offene-stellen", "kind": "pages", "options": {"structured": true, "empty": "keine offene Stelle"}},
-  {"id": "synerma", "name": "Synerma GmbH", "url": "https://www.synerma.ch/jobs", "kind": "pages", "options": {"structured": true, "empty": "keine offenen Stellen"}}
+  {"id": "synerma", "name": "Synerma GmbH", "url": "https://www.synerma.ch/jobs", "kind": "pages", "options": {"structured": true, "empty": "keine offenen Stellen"}},
+  {"id": "the_i_engineers", "name": "the i-engineers AG", "url": "https://www.tie.ch/the-i-engineers/#jobs", "kind": "pages", "options": {"structured": true, "empty": "alle (?:unsere )?Stellen besetzt"}}
 ]

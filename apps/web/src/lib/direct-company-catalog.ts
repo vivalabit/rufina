@@ -6033,6 +6033,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "the_i_engineers",
+    name: "the i-engineers AG",
+    zurichGroup: "watch",
+    careersUrl: "https://www.tie.ch/the-i-engineers/#jobs",
+    logoSrc: "/company-logos/the_i_engineers.svg",
+    logoAlt: "the i-engineers AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
