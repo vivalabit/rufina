@@ -614,6 +614,7 @@ vacancy-search API key.
 | INSOR AG | [Careers](https://www.insor.ch/ueber-uns/jobs-stellen) | JOIN vacancy catalog |
 | Luota AG | [Careers](https://luota.ch/jobs-und-karriere/) | Confirmed empty board. Monitors for structured JobPosting data |
 | Moser Healthcare Solutions AG | [Careers](https://mhs-ag.com/jobs/) | Confirmed empty board. Monitors for structured JobPosting data |
+| onway ag | [Careers](https://www.onway.ch/de/firma/jobs) | Confirmed empty board. Monitors for structured JobPosting data |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

@@ -5913,6 +5913,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "onway",
+    name: "onway ag",
+    zurichGroup: "watch",
+    careersUrl: "https://www.onway.ch/de/firma/jobs",
+    logoSrc: "/company-logos/onway.svg",
+    logoAlt: "onway ag initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
