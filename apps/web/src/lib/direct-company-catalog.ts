@@ -5853,6 +5853,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "gartenmann_software",
+    name: "Gartenmann Software AG",
+    zurichGroup: "watch",
+    careersUrl: "https://www.gartenmann.ch/jobs",
+    logoSrc: "/company-logos/gartenmann_software.svg",
+    logoAlt: "Gartenmann Software AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

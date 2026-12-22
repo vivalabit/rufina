@@ -608,6 +608,7 @@ vacancy-search API key.
 | Fahrländer Partner Raumentwicklung | [Careers](https://fpre.ch/ueber-uns/#jobs) | Confirmed empty board. Monitors for structured JobPosting data |
 | FineSolutions AG | [Careers](https://finesolutions.ch/ueber-uns/stellen/) | Confirmed empty board. Monitors for structured JobPosting data |
 | Fluxim AG | [Careers](https://www.fluxim.com/jobs) | Confirmed empty board. Monitors for structured JobPosting data |
+| Gartenmann Software AG | [Careers](https://www.gartenmann.ch/jobs) | Confirmed empty board. Monitors for structured JobPosting data |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
