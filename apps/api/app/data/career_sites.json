@@ -432,5 +432,6 @@
   {"id": "sly", "name": "Sly AG", "url": "https://sly.ch/careers", "kind": "pages", "options": {"structured": true, "empty": "no positions open at this time"}},
   {"id": "smartive", "name": "smartive AG", "url": "https://smartive.ch/de/agentur/jobs", "kind": "pages", "options": {"structured": true, "empty": "wir suchen jedoch nicht aktiv nach neuen Talenten"}},
   {"id": "somedia_learning", "name": "Somedia Learning AG", "url": "https://somedia-learning.ch/ueber-uns/#jobs", "kind": "pages", "options": {"structured": true, "empty": "keine offene Stelle"}},
-  {"id": "strawblond", "name": "STRAWBLOND GmbH", "url": "https://blond.swiss/de/jobs", "kind": "pages", "options": {"structured": true, "empty": "keine offenen Stellen"}}
+  {"id": "strawblond", "name": "STRAWBLOND GmbH", "url": "https://blond.swiss/de/jobs", "kind": "pages", "options": {"structured": true, "empty": "keine offenen Stellen"}},
+  {"id": "swiss_moonshot_ag_aiaibot", "name": "swiss moonshot AG / aiaibot", "url": "https://www.aiaibot.com/de/offene-stellen", "kind": "pages", "options": {"structured": true, "empty": "keine offene Stelle"}}
 ]

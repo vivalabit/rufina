@@ -6013,6 +6013,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "swiss_moonshot_ag_aiaibot",
+    name: "swiss moonshot AG / aiaibot",
+    zurichGroup: "watch",
+    careersUrl: "https://www.aiaibot.com/de/offene-stellen",
+    logoSrc: "/company-logos/swiss_moonshot_ag_aiaibot.svg",
+    logoAlt: "swiss moonshot AG / aiaibot initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

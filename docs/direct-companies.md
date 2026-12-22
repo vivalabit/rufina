@@ -624,6 +624,7 @@ vacancy-search API key.
 | smartive AG | [Careers](https://smartive.ch/de/agentur/jobs) | Confirmed empty board. Monitors for structured JobPosting data |
 | Somedia Learning AG | [Careers](https://somedia-learning.ch/ueber-uns/#jobs) | Confirmed empty board. Monitors for structured JobPosting data |
 | STRAWBLOND GmbH | [Careers](https://blond.swiss/de/jobs) | Confirmed empty board. Monitors for structured JobPosting data |
+| swiss moonshot AG / aiaibot | [Careers](https://www.aiaibot.com/de/offene-stellen) | Confirmed empty board. Monitors for structured JobPosting data |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory
