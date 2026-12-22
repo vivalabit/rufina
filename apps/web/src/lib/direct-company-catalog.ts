@@ -6043,6 +6043,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "veezoo",
+    name: "Veezoo AG",
+    zurichGroup: "watch",
+    careersUrl: "https://www.veezoo.com/careers",
+    logoSrc: "/company-logos/veezoo.svg",
+    logoAlt: "Veezoo AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

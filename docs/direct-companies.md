@@ -627,6 +627,7 @@ vacancy-search API key.
 | swiss moonshot AG / aiaibot | [Careers](https://www.aiaibot.com/de/offene-stellen) | Confirmed empty board. Monitors for structured JobPosting data |
 | Synerma GmbH | [Careers](https://www.synerma.ch/jobs) | Confirmed empty board. Monitors for structured JobPosting data |
 | the i-engineers AG | [Careers](https://www.tie.ch/the-i-engineers/#jobs) | Confirmed empty board. Monitors for structured JobPosting data |
+| Veezoo AG | [Careers](https://www.veezoo.com/careers) | Confirmed empty board. Monitors for structured JobPosting data |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

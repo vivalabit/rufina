@@ -435,5 +435,6 @@
   {"id": "strawblond", "name": "STRAWBLOND GmbH", "url": "https://blond.swiss/de/jobs", "kind": "pages", "options": {"structured": true, "empty": "keine offenen Stellen"}},
   {"id": "swiss_moonshot_ag_aiaibot", "name": "swiss moonshot AG / aiaibot", "url": "https://www.aiaibot.com/de/offene-stellen", "kind": "pages", "options": {"structured": true, "empty": "keine offene Stelle"}},
   {"id": "synerma", "name": "Synerma GmbH", "url": "https://www.synerma.ch/jobs", "kind": "pages", "options": {"structured": true, "empty": "keine offenen Stellen"}},
-  {"id": "the_i_engineers", "name": "the i-engineers AG", "url": "https://www.tie.ch/the-i-engineers/#jobs", "kind": "pages", "options": {"structured": true, "empty": "alle (?:unsere )?Stellen besetzt"}}
+  {"id": "the_i_engineers", "name": "the i-engineers AG", "url": "https://www.tie.ch/the-i-engineers/#jobs", "kind": "pages", "options": {"structured": true, "empty": "alle (?:unsere )?Stellen besetzt"}},
+  {"id": "veezoo", "name": "Veezoo AG", "url": "https://www.veezoo.com/careers", "kind": "pages", "options": {"structured": true, "empty": "No open roles right now"}}
 ]
