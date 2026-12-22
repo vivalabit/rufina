@@ -6023,6 +6023,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "synerma",
+    name: "Synerma GmbH",
+    zurichGroup: "watch",
+    careersUrl: "https://www.synerma.ch/jobs",
+    logoSrc: "/company-logos/synerma.svg",
+    logoAlt: "Synerma GmbH initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {
