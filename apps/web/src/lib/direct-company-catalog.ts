@@ -5893,6 +5893,16 @@ export const directCompanyCatalog: readonly DirectCompanyDefinition[] = [
     logoWidth: 24,
     logoHeight: 24,
   },
+  {
+    id: "luota",
+    name: "Luota AG",
+    zurichGroup: "watch",
+    careersUrl: "https://luota.ch/jobs-und-karriere/",
+    logoSrc: "/company-logos/luota.svg",
+    logoAlt: "Luota AG initials",
+    logoWidth: 24,
+    logoHeight: 24,
+  },
 ];
 
 export function getDirectCompanyByJobId(jobId: string) {

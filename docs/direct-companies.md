@@ -612,6 +612,7 @@ vacancy-search API key.
 | heyPatient AG | [Careers](https://www.heypatient.com/karriere) | Confirmed empty board. Monitors for structured JobPosting data |
 | inplan (Staffgenius) | [Careers](https://www.inplan.ch/careers) | Confirmed empty board. Monitors for structured JobPosting data |
 | INSOR AG | [Careers](https://www.insor.ch/ueber-uns/jobs-stellen) | JOIN vacancy catalog |
+| Luota AG | [Careers](https://luota.ch/jobs-und-karriere/) | Confirmed empty board. Monitors for structured JobPosting data |
 
 During a search, Rufina scans all vacancies exposed by the selected company
 source. Every result is saved in the private `discovered_vacancies` inventory

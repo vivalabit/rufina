@@ -420,5 +420,6 @@
   {"id": "gartenmann_software", "name": "Gartenmann Software AG", "url": "https://www.gartenmann.ch/jobs", "kind": "pages", "options": {"structured": true, "empty": "keine offenen Stellen"}},
   {"id": "heypatient", "name": "heyPatient AG", "url": "https://www.heypatient.com/karriere", "kind": "pages", "options": {"structured": true, "empty": "keine offenen Stellen"}},
   {"id": "inplan_staffgenius", "name": "inplan (Staffgenius)", "url": "https://www.inplan.ch/careers", "kind": "pages", "options": {"structured": true, "empty": "Aktuell suchen wir niemanden"}},
-  {"id": "insor", "name": "INSOR AG", "url": "https://www.insor.ch/ueber-uns/jobs-stellen", "kind": "swiss", "options": {"platform": "join", "code": "insor"}}
+  {"id": "insor", "name": "INSOR AG", "url": "https://www.insor.ch/ueber-uns/jobs-stellen", "kind": "swiss", "options": {"platform": "join", "code": "insor"}},
+  {"id": "luota", "name": "Luota AG", "url": "https://luota.ch/jobs-und-karriere/", "kind": "pages", "options": {"structured": true, "empty": "keine offenen Stellen"}}
 ]
