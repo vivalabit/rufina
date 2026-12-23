@@ -13,6 +13,7 @@ import json
 import re
 from collections.abc import Collection, Iterable, Sequence
 from dataclasses import dataclass
+from datetime import UTC, date, datetime
 from typing import Any, Literal
 
 from pydantic import BaseModel, ConfigDict, ValidationError
@@ -25,8 +26,13 @@ from app.services.ats.planner import (
     TailoringPlan,
     mentions_term,
 )
-from app.services.ats.profile_index import ProfileIndex, split_statement_texts
+from app.services.ats.profile_index import (
+    ProfileIndex,
+    parse_profile_date,
+    split_statement_texts,
+)
 from app.services.ats.skill_dictionary import SkillDictionary, normalize_text
+from app.services.education_text import degree_text
 from app.services.resume_emphasis import valid_emphasis
 from app.services.swiss_locations import resolve_swiss_cantons
 
@@ -38,6 +44,16 @@ MAX_RESPONSIBILITIES_IN_PROMPT = 8
 MAX_PREFERENCES_CHARS = 2_000
 MAX_ROLE_FACTS_CHARS = 2_500
 MAX_ROLE_FACT_CHARS = 400
+# Below two full years a stated number ("1 year") undersells several internships
+# and reads as filler, so the summary and letter get no number at all.
+MIN_STATED_YEARS = 2
+MAX_EMPHASIS_PER_STATEMENT = 2
+SUMMARY_KEY_STATEMENTS = 6
+MAX_EMPHASIS_WORDS = 4
+_ONGOING_END_WORDS = frozenset({
+    "present", "current", "now", "ongoing", "today", "heute", "aktuell", "laufend",
+    "actuel", "aujourd'hui",
+})
 _NUMBER = re.compile(r"\d+(?:[.,'’]\d+)*")
 _GROUPED_THOUSANDS = re.compile(r"\d{1,3}(?:[.,'’]\d{3})+")
 # Tokens that look like a product, protocol or acronym: two or more capitals,
@@ -426,6 +442,77 @@ def years_of_experience(index: ProfileIndex) -> int:
     return index.total_months // 12
 
 
+def headline_role(headline: str) -> str:
+    """The role part of a headline such as "Backend Developer | Python, SQL"."""
+    return re.split(r"\s+[|·]\s+", headline.strip(), maxsplit=1)[0].strip()
+
+
+def stated_years(index: ProfileIndex) -> int | None:
+    """Whole years worth stating in a summary or letter, or None below two years."""
+    years = years_of_experience(index)
+    return years if years >= MIN_STATED_YEARS else None
+
+
+def education_facts(master: MasterResume, today: date | None = None) -> list[dict[str, str]]:
+    """Degrees with their status, so a summary or letter can say "student, graduating ..."."""
+    today = today or datetime.now(UTC).date()
+    facts: list[dict[str, str]] = []
+    for item in master.education[:2]:
+        end_text = " ".join(item.end_date.split())
+        ongoing = end_text.casefold() in _ONGOING_END_WORDS
+        end = None if ongoing else parse_profile_date(end_text, end=True) if end_text else None
+        studying = ongoing or (end is not None and end > today)
+        if studying:
+            status = f"studying, graduating in {end_text}" if end and end_text else "studying"
+        else:
+            status = f"completed {end_text}" if end_text else ""
+        facts.append(
+            {
+                "degree": degree_text(item.credential, item.field_of_study),
+                "subject": degree_subject(item.credential, item.field_of_study),
+                "school": item.institution,
+                "status": status,
+            }
+        )
+    return facts
+
+
+def degree_subject(credential: str, field_of_study: str) -> str:
+    """What the candidate studies, for prose: "Software Engineering", not "B.S. in ..."."""
+    credential = " ".join(credential.split())
+    if match := re.search(r"\s(?:in|im|en|of)\s+(.+)$", credential, re.IGNORECASE):
+        return match[1].strip()
+    return " ".join(field_of_study.split()) or credential
+
+
+def education_context(master: MasterResume) -> list[str]:
+    """Education text a summary or letter may quote: degrees, schools and dates."""
+    return [
+        " ".join(
+            part
+            for part in (
+                item.credential,
+                item.field_of_study,
+                item.institution,
+                item.start_date,
+                item.end_date,
+            )
+            if part
+        )
+        for item in master.education
+    ]
+
+
+def short_emphasis(text: str, phrases: Sequence[str]) -> tuple[str, ...]:
+    """At most two short bold phrases per bullet; long or extra ones are dropped."""
+    kept = [
+        phrase
+        for phrase in valid_emphasis(text, phrases)
+        if len(phrase.split()) <= MAX_EMPHASIS_WORDS
+    ]
+    return tuple(kept[:MAX_EMPHASIS_PER_STATEMENT])
+
+
 def swiss_spelling(text: str, *, language: DocumentLanguage, swiss: bool) -> str:
     """Swiss Standard German writes "ss" for "ß"; other German texts stay as written."""
     if language == "de" and swiss:
@@ -456,6 +543,8 @@ def build_wording_prompt(
     retry_issues: dict[str, Sequence[str]] | None = None,
     include_summary: bool = True,
     swiss: bool = False,
+    today: date | None = None,
+    summary_issues: Sequence[str] = (),
 ) -> str:
     roles = {experience.id: experience for experience in master.experiences}
     items = []
@@ -477,18 +566,36 @@ def build_wording_prompt(
         if retry_issues and planned.statement.id in retry_issues:
             item["previousAttemptRejectedBecause"] = list(retry_issues[planned.statement.id])
         items.append(item)
-    years = years_of_experience(index)
     summary_facts = {
-        "currentHeadline": plan.headline,
-        "yearsOfExperience": years if years >= 1 else None,
+        "currentRole": headline_role(plan.headline),
+        "yearsOfExperience": stated_years(index),
         "profileSummary": master.summary.text if master.summary else "",
+        "education": education_facts(master, today),
+        "vacancyLevel": target.seniority,
+        # The strongest statements, so a summary written in a retry round (where
+        # every bullet was already accepted) still knows what the candidate did.
+        "keyStatements": [
+            planned.statement.text
+            for planned in sorted(plan.statements, key=lambda item: -item.score)[
+                :SUMMARY_KEY_STATEMENTS
+            ]
+        ]
+        if include_summary
+        else [],
     }
     language = LANGUAGE_NAMES[plan.language]
     summary_rule = (
         "8. summary: at most two sentences and "
         f"{MAX_SUMMARY_CHARS - 40} characters, without \"I\", that position the candidate for "
-        "this vacancy. Use only summaryFacts, skillsTheCandidateHas and the statements. "
-        "State years of experience only if yearsOfExperience is given. No new numbers."
+        "this vacancy, written as natural prose. Write exactly two sentences. Sentence 1: "
+        "who the candidate is, based on currentRole; when an education status says "
+        "studying and vacancyLevel is intern, junior or unknown, it also says that the "
+        "candidate studies the education subject and when the studies end. Sentence 2: "
+        "the work from the statements that matters most for this vacancy, naming up to "
+        "three technologies from skillsTheCandidateHas. Never a bare list of skills or "
+        "generic words, never a \"|\". Use only summaryFacts, skillsTheCandidateHas and "
+        "the statements. State years of experience only if yearsOfExperience is a "
+        "number. No other new numbers."
         if include_summary
         else '8. summary: return an empty string "".'
     )
@@ -532,11 +639,20 @@ def build_wording_prompt(
             "names stay in their original spelling in every language."
         ),
         (
-            "7. emphasis: up to three short phrases copied verbatim from your rewritten text "
-            "that a recruiter should notice first, such as a metric or a key technology."
+            "7. emphasis: one or two phrases of at most four words, copied verbatim from "
+            "your rewritten text, that a recruiter should notice first: preferably one "
+            "metric and one key technology."
         ),
         summary_rule,
     ]
+    if include_summary and summary_issues:
+        lines += [
+            "",
+            "Your previous summary was rejected because: "
+            + "; ".join(summary_issues)
+            + ". Write a new summary that avoids this; name only technologies from "
+            "skillsTheCandidateHas.",
+        ]
     if preferences:
         lines += ["", "The candidate's style wishes (they never add facts): " + preferences]
     lines += [
@@ -600,7 +716,8 @@ def build_translation_prompt(
             "exactly as written. Add nothing and leave nothing out."
         ),
         "3. Stay within maxChars. Return every id exactly once and nothing else.",
-        "4. emphasis: up to three short phrases copied verbatim from your translation.",
+        ("4. emphasis: one or two phrases of at most four words, copied verbatim from your "
+        "translation."),
         (
             "5. summary: the translation of summarySource, or an empty string \"\" when "
             "summarySource is empty."
@@ -881,7 +998,7 @@ def evaluate_wording(
             accepted[statement.id] = WordedStatement(
                 statement_id=statement.id,
                 text=text,
-                emphasis=tuple(valid_emphasis(text, proposal.emphasis)[:3]),
+                emphasis=short_emphasis(text, proposal.emphasis),
                 origin="model",
             )
         else:
@@ -918,6 +1035,7 @@ def evaluate_summary(
     vacancy_text: str,
     vacancy_location: str = "",
     max_chars: int = MAX_SUMMARY_CHARS,
+    today: date | None = None,
 ) -> tuple[str, tuple[str, ...]]:
     """Return the accepted summary, or an empty string with the reasons it was rejected."""
     text = swiss_spelling(
@@ -927,12 +1045,14 @@ def evaluate_summary(
     )
     if not text:
         return "", ()
-    years = years_of_experience(index)
+    years = stated_years(index)
     context = "\n".join(
         [
             master.summary.text if master.summary else "",
             plan.headline,
-            str(years) if years >= 1 else "",
+            str(years) if years else "",
+            *education_context(master),
+            *(fact["status"] for fact in education_facts(master, today)),
             *(skill.name for skill in master.skills),
             *(planned.statement.text for planned in plan.statements),
             *(experience.title for experience in master.experiences),
@@ -972,11 +1092,15 @@ __all__ = [
     "build_wording_prompt",
     "check_free_text",
     "check_statement",
+    "degree_subject",
+    "education_context",
+    "education_facts",
     "evaluate_structure_translation",
     "evaluate_summary",
     "evaluate_wording",
     "german_spelling_rule",
     "has_structure_to_translate",
+    "headline_role",
     "language_code",
     "master_wording",
     "name_tokens",
@@ -985,6 +1109,8 @@ __all__ = [
     "number_tokens",
     "parse_structure_translation",
     "parse_wording_draft",
+    "short_emphasis",
+    "stated_years",
     "statement_char_limit",
     "structure_translation_source",
     "swiss_spelling",

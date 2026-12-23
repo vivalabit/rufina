@@ -929,7 +929,7 @@ class JobSourceConfigPayload(BaseModel):
 class JobSearchPresetCreateRequest(BaseModel):
     name: str = Field(min_length=1, max_length=240)
     config_id: str = Field(min_length=1, max_length=36, alias="configId")
-    sources: list[JobSearchSource] = Field(min_length=1, max_length=500)
+    sources: list[JobSearchSource] = Field(min_length=1, max_length=1000)
     source_config_ids: dict[str, str] = Field(
         default_factory=dict,
         alias="sourceConfigIds",
@@ -964,7 +964,7 @@ class JobSearchPresetUpdateRequest(BaseModel):
     sources: list[JobSearchSource] | None = Field(
         default=None,
         min_length=1,
-        max_length=500,
+        max_length=1000,
     )
     source_config_ids: dict[str, str] | None = Field(
         default=None,
@@ -1101,7 +1101,7 @@ class JobSearchManualRunRequest(BaseModel):
         alias="configId",
     )
     config: JobSearchConfigCreateRequest | None = None
-    sources: list[JobSearchSource] = Field(default_factory=list, max_length=500)
+    sources: list[JobSearchSource] = Field(default_factory=list, max_length=1000)
     source_config_ids: dict[str, str] = Field(
         default_factory=dict,
         alias="sourceConfigIds",
@@ -1178,7 +1178,7 @@ class JobSearchScheduleCreateRequest(BaseModel):
         max_length=36,
         alias="configId",
     )
-    sources: list[JobSearchSource] = Field(default_factory=list, max_length=500)
+    sources: list[JobSearchSource] = Field(default_factory=list, max_length=1000)
     source_config_ids: dict[str, str] = Field(
         default_factory=dict,
         alias="sourceConfigIds",
@@ -1236,7 +1236,7 @@ class JobSearchScheduleUpdateRequest(BaseModel):
         max_length=36,
         alias="presetId",
     )
-    sources: list[JobSearchSource] | None = Field(default=None, min_length=1, max_length=500)
+    sources: list[JobSearchSource] | None = Field(default=None, min_length=1, max_length=1000)
     source_config_ids: dict[str, str] | None = Field(
         default=None,
         alias="sourceConfigIds",

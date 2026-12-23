@@ -9,6 +9,7 @@ import { expect, it, vi } from "vitest";
 
 import HomePage from "@/app/page";
 import { assistantPrompts } from "@/features/app-shell/model/assistant-prompts";
+import { directCompanyCatalog } from "@/lib/direct-company-catalog";
 import { formatParserFailure } from "@/lib/parser-errors";
 import { installApplicationWorkspaceApiMock } from "@/test/application-workspace-harness";
 
@@ -3948,6 +3949,9 @@ it("shows direct-company vacancies with their company logos", async () => {
   );
 
   expect(screen.getByText("Direct company pages")).toBeInTheDocument();
+  while (!screen.queryByText("smino AG")) {
+    fireEvent.click(screen.getByRole("button", { name: /Show more companies/ }));
+  }
   expect(screen.getByText("SBB CFF FFS")).toBeInTheDocument();
   expect(screen.getByText("Swisscom")).toBeInTheDocument();
   expect(screen.getByText("Gilead Sciences Switzerland")).toBeInTheDocument();
@@ -4123,7 +4127,11 @@ it("shows direct-company vacancies with their company logos", async () => {
   expect(screen.getByRole("button", { name: "Select all" })).toBeEnabled();
   expect(screen.queryByRole("button", { name: "Add company" })).toBeNull();
   fireEvent.click(screen.getByRole("button", { name: "Select all" }));
-  expect(screen.getByText("Direct companies (177)")).toBeInTheDocument();
+  expect(
+    screen.getByText(`Direct companies (${directCompanyCatalog.length})`),
+  ).toBeInTheDocument();
+  // This fixture returns the pre-existing company catalog only.
+  fireEvent.click(screen.getByRole("button", { name: /Clear Zürich group/ }));
   fireEvent.click(screen.getByRole("checkbox", { name: /SBB CFF FFS/ }));
   fireEvent.click(screen.getByRole("checkbox", { name: /Swisscom/ }));
   fireEvent.click(screen.getByRole("checkbox", { name: /Galaxus/ }));

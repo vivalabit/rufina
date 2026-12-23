@@ -16,6 +16,7 @@ const companies: DirectCompanyDefinition[] = [
   {
     id: "beta",
     name: "Beta Systems",
+    zurichGroup: "catalog",
     careersUrl: "https://jobs.beta.example",
     logoSrc: "/company-logos/beta.svg",
     logoAlt: "Beta Systems logo",
@@ -23,6 +24,7 @@ const companies: DirectCompanyDefinition[] = [
   {
     id: "gamma",
     name: "Gamma AG",
+    zurichGroup: "watch",
     careersUrl: "https://gamma.example/jobs",
     logoSrc: "/company-logos/gamma.svg",
     logoAlt: "Gamma AG logo",
@@ -39,6 +41,18 @@ function DirectCompaniesHarness() {
     />
   );
 }
+
+it("adds and clears Zürich employers without losing other selections", () => {
+  render(<DirectCompaniesHarness />);
+  const alpha = screen.getByRole("checkbox", { name: /Alpha Labs/ });
+  fireEvent.click(alpha);
+  fireEvent.click(screen.getByRole("button", { name: /Add Zürich group/ }));
+  expect(screen.getByText("3/3 selected")).toBeInTheDocument();
+  expect(screen.getByText("No Swiss openings at setup")).toBeInTheDocument();
+  fireEvent.click(screen.getByRole("button", { name: /Clear Zürich group/ }));
+  expect(alpha).toBeChecked();
+  expect(screen.getByText("1/3 selected")).toBeInTheDocument();
+});
 
 it("filters configured companies and supports selecting or clearing all", () => {
   render(<DirectCompaniesHarness />);
@@ -58,4 +72,25 @@ it("filters configured companies and supports selecting or clearing all", () => 
   fireEvent.click(screen.getByRole("button", { name: "Clear all" }));
   expect(screen.getByText("0/3 selected")).toBeInTheDocument();
   expect(screen.getByRole("checkbox", { name: /Beta Systems/ })).not.toBeChecked();
+});
+
+it("searches the whole registry while progressively displaying large lists", () => {
+  const catalog = Array.from({ length: 80 }, (_, index) => ({
+    ...companies[0],
+    id: String(index),
+    name: `Company ${index}`,
+  }));
+  render(
+    <DirectCompaniesSource
+      companies={catalog}
+      selectedCompanyIds={["79"]}
+      onSelectedCompanyIdsChange={() => {}}
+    />,
+  );
+  expect(screen.queryByText("Company 79")).toBeNull();
+  fireEvent.click(screen.getByRole("button", { name: /Show more companies/ }));
+  expect(screen.getByText("Company 79")).toBeInTheDocument();
+  fireEvent.change(screen.getByRole("searchbox"), { target: { value: "Company 79" } });
+  expect(screen.getByRole("checkbox", { name: /Company 79/ })).toBeChecked();
+  expect(screen.getAllByRole("checkbox")).toHaveLength(1);
 });

@@ -22,6 +22,36 @@ The frontend catalog containing company names and logos is in
 These two catalogs and the documentation must remain synchronized when a source
 is added.
 
+## Zürich employer group
+
+Use **Add Zürich group** under **Direct company pages** in either a manual
+search or a schedule. This keeps earlier selections. Select **Information
+Technology** and enable **Zürich (ZH)** in the canton filter to screen for
+local IT roles. Leave specializations empty to include the full direction.
+The group identifies employers with a local presence. A Swiss catalog may
+cover other cantons, and a job without an unambiguous location remains
+available for screening.
+
+The API loads the group's entries from `apps/api/app/data/career_sites.json`.
+Each entry provides a stable source ID, display name, careers URL, reader and
+public board settings. Keep credentials and applicant data out of these settings.
+Readers in `app/services/parsers/careers` return vacancy records for the normal
+search, inventory and application workflow. The web catalog marks verified
+empty or Swiss-empty sources as `watch` and uses local monograms.
+
+On a site first seen without openings, a structured reader recognizes the
+employer's empty message and checks for Schema.org JobPosting entries on each
+scan. A change to unrecognized content raises a source error. Verify the first
+live posting before relying on such a site for unattended discovery. A few
+global boards expose Swiss listings only through their own search filters.
+Some job descriptions use a configured office location when the source omits
+the city. Check the linked vacancy for the actual working arrangement.
+
+Run `python -m pytest tests/test_careers*.py` from `apps/api` to check the readers
+and inventory contract. A live check should also inspect individual detail
+pages, application links, board totals and the source's warnings. Bechtle and
+DXC use the application's Playwright Chromium installation.
+
 
 ## Stack
 

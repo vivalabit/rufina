@@ -86,11 +86,6 @@ PRESENT_LABELS: dict[DocumentLanguage, str] = {"en": "Present", "de": "heute", "
 UNDATED_PERIOD = "–"
 # Free-form profile notes are context for the candidate, not resume sections.
 PRIVATE_SECTION_IDS = frozenset({"profile-additional_notes", "profile-personal_site"})
-_SECTION_PRIORITY = {
-    section: index
-    for index, section in enumerate(("summary", "experience", "education", "languages", "skills"))
-}
-
 RequestKind = Literal["wording", "translation", "structure", "cover_letter"]
 
 
@@ -352,7 +347,9 @@ def assemble_resume(
         section_order.insert(0, "summary")
     if experiences and "experience" not in section_order:
         section_order.append("experience")
-    section_order.sort(key=lambda section: _SECTION_PRIORITY.get(section, len(_SECTION_PRIORITY)))
+    # The profile's own order wins (a developer may want Skills before Education);
+    # only the summary is pinned to the top.
+    section_order.sort(key=lambda section: section != "summary")
 
     payload: dict[str, Any] = {
         "schemaVersion": "1.0",
@@ -677,6 +674,8 @@ class TailoringSession:
                 retry_issues=retry_issues,
                 include_summary=include_summary,
                 swiss=self.swiss,
+                today=self.today,
+                summary_issues=self.summary_issues if retry_issues is not None else (),
             ),
             response_model=WordingDraft,
             statement_ids=tuple(planned.statement.id for planned in statements),
@@ -700,6 +699,7 @@ class TailoringSession:
                 user_preferences=self.user_preferences,
                 retry_issues=retry_issues or None,
                 swiss=self.swiss,
+                today=self.today,
             ),
             response_model=LetterDraft,
         )
@@ -758,6 +758,7 @@ class TailoringSession:
                 vacancy_location=self.vacancy.location,
                 # A translation keeps the whole profile summary, however long.
                 max_chars=max(MAX_SUMMARY_CHARS, int(len(source) * STATEMENT_GROWTH)),
+                today=self.today,
             )
             self.summary_issues = issues
             if summary:
@@ -800,6 +801,7 @@ class TailoringSession:
             company=self.vacancy.company,
             location=self.vacancy.location,
             vacancy_text=self.vacancy.text,
+            today=self.today,
         )
         self.letter_issues = evaluation.issues
         if evaluation.letter is not None:

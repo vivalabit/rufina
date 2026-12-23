@@ -17,6 +17,8 @@ def create_direct_company_parsers(settings: Settings) -> dict[str, Any]:
         kwargs = {
             argument: getattr(settings, setting) for argument, setting in definition.settings_map
         }
+        if definition.reader:
+            kwargs["definition"] = definition
         parsers[definition.id] = parser_class(**kwargs)
     return parsers
 

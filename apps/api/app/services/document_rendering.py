@@ -484,7 +484,9 @@ def cover_letter_view_model(
 
 
 def _short_url(value: str) -> str:
-    return re.sub(r"^https?://(www\.)?", "", value.strip()).rstrip("/")
+    """Display form of a profile link: no scheme, "www.", query string or fragment."""
+    text = re.sub(r"^https?://(www\.)?", "", value.strip())
+    return re.split(r"[?#]", text, maxsplit=1)[0].rstrip("/")
 
 
 def cover_letter_stylesheet(template: ResolvedResumeTemplate, *, fit_scale: float = 1.0) -> str:

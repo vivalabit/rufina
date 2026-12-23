@@ -32,6 +32,16 @@ DocumentLanguage = Literal["en", "de", "fr"]
 MAX_STATEMENTS_PER_ROLE = 8
 MAX_TERMS_PER_STATEMENT = 2
 MAX_HEADLINE_SKILLS = 3
+# A headline names concrete technologies. Concepts ("REST API"), methods and
+# everyday tools ("Git", "Jira") say little about a candidate there.
+HEADLINE_SKILL_CATEGORIES = frozenset({
+    "language", "framework", "library", "data", "database", "cloud", "devops", "ml",
+    "platform",
+})
+LOW_SIGNAL_HEADLINE_SKILLS = frozenset({
+    "git", "github", "gitlab", "bitbucket", "jira", "confluence", "excel", "cicd",
+    "data_analysis", "data_engineering", "etl", "data_warehouse", "statistics",
+})
 MAX_HEADLINE_CHARS = 90
 _IMPORTANCE_WEIGHT = {"required": 3.0, "preferred": 1.5}
 _COVERAGE_WEIGHT = {"required": 3.0, "preferred": 1.0}
@@ -263,6 +273,7 @@ def plan_headline(
     master: MasterResume,
     target: JobTarget,
     matches: Sequence[SkillMatch],
+    dictionary: SkillDictionary | None = None,
 ) -> str:
     """Adopt the vacancy title only when the candidate has held that kind of role.
 
@@ -285,14 +296,20 @@ def plan_headline(
         candidate = " ".join(kept).strip()
         if len(candidate) >= 3:
             base = candidate
+    dictionary = dictionary or default_skill_dictionary()
     extras: list[str] = []
     for match in matches:
         if len(extras) >= MAX_HEADLINE_SKILLS:
             break
+        entry = dictionary.get(match.canonical_id) if match.canonical_id else None
         if (
-            match.importance == "required"
+            entry is not None
+            and entry.category in HEADLINE_SKILL_CATEGORIES
+            and entry.id not in LOW_SIGNAL_HEADLINE_SKILLS
+            and match.importance == "required"
             and match.support == "experience"
             and not mentions_term(base, match.label)
+            and not any(mentions_term(extra, match.label) for extra in extras)
             and len(match.label) <= 24
         ):
             extras.append(match.label)
@@ -383,7 +400,7 @@ def build_tailoring_plan(
     )
     return TailoringPlan(
         language=resolve_document_language(language, target=target, master=master),
-        headline=plan_headline(master, target, matches),
+        headline=plan_headline(master, target, matches, dictionary),
         experiences=tuple(experiences),
         skill_order=plan_skill_order(master, target, dictionary=dictionary),
         matches=matches,

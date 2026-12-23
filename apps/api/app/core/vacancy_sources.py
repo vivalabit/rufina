@@ -1,4 +1,7 @@
+import json
 from dataclasses import dataclass
+from pathlib import Path
+from typing import Any
 
 AGGREGATOR_SOURCE_IDS = ("linkedin", "indeed", "jobs_ch")
 
@@ -13,6 +16,23 @@ class DirectCompanyParserDefinition:
     parser_path: str
     settings_map: tuple[tuple[str, str], ...] = ()
     full_catalog: bool = True
+    reader: str | None = None
+    options: dict[str, Any] | None = None
+
+
+def _career_sites() -> tuple[DirectCompanyParserDefinition, ...]:
+    path = Path(__file__).resolve().parents[1] / "data" / "career_sites.json"
+    return tuple(
+        DirectCompanyParserDefinition(
+            id=site["id"],
+            name=site["name"],
+            careers_url=site["url"],
+            parser_path="app.services.parsers.careers:CareerSiteParser",
+            reader=site["kind"],
+            options=site["options"],
+        )
+        for site in json.loads(path.read_text(encoding="utf-8"))
+    )
 
 
 # Keep company-specific imports out of the central search runner. Adding a company
@@ -2931,6 +2951,7 @@ DIRECT_COMPANY_PARSERS = (
     ),
 )
 
+DIRECT_COMPANY_PARSERS += _career_sites()
 DIRECT_COMPANY_SOURCE_IDS = tuple(item.id for item in DIRECT_COMPANY_PARSERS)
 SUPPORTED_VACANCY_SOURCE_IDS = (
     *AGGREGATOR_SOURCE_IDS,

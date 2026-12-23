@@ -22,6 +22,7 @@ from docx.shared import Mm, Pt, RGBColor
 from app.models.generation_workflow import CoverLetterDraft
 from app.models.resume import FinalResume, ResumeBasics
 from app.services.document_rendering import cover_letter_view_model
+from app.services.education_text import degree_text
 from app.services.resume_pdf_renderer import ResolvedResumeTemplate, resume_view_model
 
 DOCX_CONTENT_TYPE = "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
@@ -251,9 +252,7 @@ def build_resume_docx(resume: FinalResume, *, template: ResolvedResumeTemplate) 
         elif section == "education" and view["education"]:
             _section_heading(document, style, titles["education"])
             for index, education in enumerate(view["education"]):  # type: ignore[arg-type]
-                credential = education["credential"]
-                if education["field_of_study"]:
-                    credential = f"{credential} in {education['field_of_study']}"
+                credential = degree_text(education["credential"], education["field_of_study"])
                 _two_sided_line(
                     document,
                     style,

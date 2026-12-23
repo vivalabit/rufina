@@ -6,13 +6,22 @@ import pytest
 
 from app.models.generation_workflow import DraftBundle
 from app.models.resume import MasterResume
-from app.services.ats.cover_letter import letter_salutation, letter_subject
+from app.services.ats.cover_letter import (
+    letter_salutation,
+    letter_subject,
+    misattributed_employers,
+)
 from app.services.ats.job_target import (
     VacancyInput,
     extract_job_target_without_model,
     text_without_requirements,
 )
-from app.services.ats.planner import build_tailoring_plan, coverage_score, plan_headline
+from app.services.ats.planner import (
+    SkillMatch,
+    build_tailoring_plan,
+    coverage_score,
+    plan_headline,
+)
 from app.services.ats.profile_index import (
     build_profile_index,
     parse_profile_date,
@@ -29,10 +38,17 @@ from app.services.ats.tailoring import (
 from app.services.ats.wording import (
     check_free_text,
     check_statement,
+    degree_subject,
+    education_facts,
+    evaluate_summary,
+    headline_role,
     number_tokens,
+    short_emphasis,
+    stated_years,
     swiss_spelling,
     uses_swiss_spelling,
 )
+from app.services.education_text import degree_text
 from app.services.generation_grounding import validate_grounded_bundle
 from tests.tailoring_fixtures import VACANCY_TEXT, master_resume, master_resume_payload
 
@@ -881,3 +897,244 @@ def test_profile_language_level_reads_cefr_and_wording() -> None:
     assert profile_language_level(master, "en") == "C1"
     assert profile_language_level(master, "de") == "B1"
     assert profile_language_level(master, "fr") is None
+
+
+# --- Summary, headline and letter quality ---------------------------------------
+
+
+def _student_master(*, end_date: str = "June 2027", order=None) -> MasterResume:
+    payload = master_resume_payload()
+    payload["education"][0]["credential"] = "B.S. in Software Engineering"
+    payload["education"][0]["endDate"] = end_date
+    if order is not None:
+        payload["sectionOrder"] = order
+    return MasterResume.model_validate(payload)
+
+
+def test_degree_text_never_repeats_a_preposition_or_the_field() -> None:
+    assert degree_text("B.S. in Software Engineering", "Computer Science") == (
+        "B.S. in Software Engineering, Computer Science"
+    )
+    assert degree_text("BSc", "Computer Science") == "BSc in Computer Science"
+    assert degree_text("MSc Computer Science", "computer science") == "MSc Computer Science"
+    assert degree_text("", "Informatik") == "Informatik"
+    assert degree_subject("B.S. in Software Engineering", "Computer Science") == (
+        "Software Engineering"
+    )
+    assert degree_subject("BSc", "Computer Science") == "Computer Science"
+
+
+def test_education_facts_mark_studies_in_progress() -> None:
+    facts = education_facts(_student_master(), today=TODAY)
+    assert facts == [
+        {
+            "degree": "B.S. in Software Engineering, Computer Science",
+            "subject": "Software Engineering",
+            "school": "Example University of Applied Sciences",
+            "status": "studying, graduating in June 2027",
+        }
+    ]
+    assert education_facts(_student_master(end_date="2025"), today=TODAY)[0]["status"] == (
+        "completed 2025"
+    )
+    assert education_facts(_student_master(end_date="Present"), today=TODAY)[0]["status"] == (
+        "studying"
+    )
+
+
+def test_summary_prompt_states_no_years_below_two_and_passes_the_studies() -> None:
+    session = _session(master=_student_master(), today=date(2026, 3, 1))
+    assert stated_years(session.index) is None
+    prompt = session.first_round()[0].prompt
+    assert '"yearsOfExperience": null' in prompt
+    assert "studying, graduating in June 2027" in prompt
+    assert "Never a bare list of skills" in prompt
+
+
+def test_summary_may_name_the_degree_and_the_expected_graduation() -> None:
+    session = _session(master=_student_master())
+    summary, issues = evaluate_summary(
+        "Software Engineering student (B.S., expected June 2027) who builds Python services "
+        "with FastAPI and PostgreSQL.",
+        master=session.master,
+        index=session.index,
+        plan=session.plan,
+        dictionary=default_skill_dictionary(),
+        vacancy_text=VACANCY_TEXT,
+        today=TODAY,
+    )
+    assert issues == ()
+    assert summary.startswith("Software Engineering student")
+
+
+def test_headline_names_technologies_not_concepts_or_everyday_tools() -> None:
+    def match(label: str, canonical_id: str | None) -> SkillMatch:
+        return SkillMatch(
+            key=label.casefold(),
+            label=label,
+            canonical_id=canonical_id,
+            importance="required",
+            support="experience",
+            statement_ids=("role-atlas-bullet-1",),
+            months=12,
+        )
+
+    matches = (
+        match("Git", "git"),
+        match("search", None),
+        match("REST APIs", "rest_api"),
+        match("Python", "python"),
+        match("PostgreSQL", "postgresql"),
+    )
+    assert plan_headline(master_resume(), _target(), matches) == (
+        "Backend Engineer | Python, PostgreSQL"
+    )
+
+
+def test_emphasis_keeps_at_most_two_short_phrases() -> None:
+    text = (
+        "Reduced triage time by 80% by developing a Python automation tool that used "
+        "the VirusTotal REST APIs and JSON."
+    )
+    assert short_emphasis(
+        text,
+        ["80%", "developing a Python automation tool that used", "REST APIs", "JSON"],
+    ) == ("80%", "REST APIs")
+
+
+def test_resume_keeps_the_section_order_of_the_profile() -> None:
+    order = ["summary", "experience", "skills", "education", "languages"]
+    session = _session(master=_student_master(order=order))
+    requests = session.first_round()
+    session.apply(requests, [_echo_wording(session, requests[0])])
+    resume = session.finish().resume
+    assert resume is not None
+    assert list(resume.section_order) == order
+
+
+def test_openai_api_counts_as_large_language_model_experience() -> None:
+    assert default_skill_dictionary().lookup("OpenAI API") == "llm"
+
+
+_TWO_EMPLOYERS = {"role-atlas": "Atlas Data GmbH", "role-borealis": "Borealis Shop AG"}
+
+
+def test_letter_flags_a_result_placed_after_another_employer() -> None:
+    master = master_resume()
+    index = build_profile_index(master, today=TODAY)
+    atlas = index.statement("role-atlas-bullet-1")
+    borealis = index.statement("role-borealis-bullet-1")
+    assert atlas is not None and borealis is not None
+    wrong = (
+        "At Atlas Data GmbH I cut report generation time by 40%. I also served 10,000+ "
+        "requests per day with a Django REST module."
+    )
+    assert misattributed_employers(wrong, [atlas, borealis], _TWO_EMPLOYERS) == [
+        "a result from Borealis Shop AG appears next to Atlas Data GmbH"
+    ]
+    right = (
+        "At Atlas Data GmbH I cut report generation time by 40%. At Borealis Shop AG I "
+        "served 10,000+ requests per day with a Django REST module."
+    )
+    assert misattributed_employers(right, [atlas, borealis], _TWO_EMPLOYERS) == []
+    # Citing a statement without using it, or naming no employer, is not an error.
+    assert misattributed_employers(
+        "At Atlas Data GmbH I cut report generation time by 40%.", [atlas, borealis],
+        _TWO_EMPLOYERS,
+    ) == []
+    assert misattributed_employers(
+        "I served 10,000+ requests per day.", [atlas, borealis], _TWO_EMPLOYERS
+    ) == []
+
+
+def test_cover_letter_with_a_misattributed_result_is_sent_back_for_a_retry() -> None:
+    session = _session(("tailored_resume", "cover_letter"))
+    requests = session.first_round()
+    session.apply(
+        requests,
+        [
+            _echo_wording(session, requests[0]),
+            _letter_response(
+                [
+                    {"text": "Your Backend Engineer role at Northwind Analytics AG matches the "
+                     "Python services I build today.", "statement_ids": []},
+                    {"text": "At Atlas Data GmbH I cut report generation time by 40%. I also "
+                     "served 10,000+ requests per day with a Django REST module.",
+                     "statement_ids": ["role-atlas-bullet-1", "role-borealis-bullet-1"]},
+                    {"text": "I would welcome a conversation about your data platform.",
+                     "statement_ids": []},
+                ]
+            ),
+        ],
+    )
+    assert session.letter is None
+    assert any("wrong employer" in reason for reason in session.letter_issues[2])
+    retry = [request for request in session.retry_round() if request.kind == "cover_letter"]
+    assert retry and "wrong employer" in retry[0].prompt
+
+
+def test_letter_prompt_passes_the_studies_and_the_vacancy_level() -> None:
+    session = _session(("cover_letter",), master=_student_master())
+    prompt = session.first_round()[0].prompt
+    assert "studying, graduating in June 2027" in prompt
+    assert '"level":' in prompt
+    assert "Name the employer of every achievement" in prompt
+
+
+def test_a_wrapped_line_inside_a_bullet_stays_one_statement() -> None:
+    text = (
+        "• Accelerated the preparation of investigative materials by 30% by analyzing "
+        "1,000+ domains and IP\naddresses and identifying 30+ infrastructure clusters.\n"
+        "• Reduced triage time by 80%.\n"
+        "Standalone line one.\nStandalone line two."
+    )
+    assert split_statement_texts(text) == [
+        (
+            "Accelerated the preparation of investigative materials by 30% by analyzing "
+            "1,000+ domains and IP addresses and identifying 30+ infrastructure clusters."
+        ),
+        "Reduced triage time by 80%.",
+        "Standalone line one.",
+        "Standalone line two.",
+    ]
+
+
+def test_summary_gets_the_role_without_the_headline_skills() -> None:
+    assert headline_role("Backend Developer | Python, SQL") == "Backend Developer"
+    session = _session(master=_student_master())
+    assert "|" in session.plan.headline
+    prompt = session.first_round()[0].prompt
+    assert f'"currentRole": "{headline_role(session.plan.headline)}"' in prompt
+    assert "Write exactly two sentences" in prompt
+
+
+def test_summary_retry_tells_the_model_why_the_first_summary_failed() -> None:
+    session = _session()
+    requests = session.first_round()
+    session.apply(
+        requests,
+        [_echo_wording(session, requests[0], summary="Data engineer skilled in Snowflake.")],
+    )
+    assert session.summary_issues
+    retry = session.retry_round()
+    assert retry and "Your previous summary was rejected because" in retry[0].prompt
+
+
+def test_summary_retry_keeps_the_key_statements_as_context() -> None:
+    session = _session()
+    requests = session.first_round()
+    session.apply(requests, [_echo_wording(session, requests[0], summary="Snowflake expert.")])
+    retry = session.retry_round()
+    assert retry and retry[0].statement_ids == ()
+    assert '"keyStatements": [' in retry[0].prompt
+    assert "Cut report generation time by 40%" in retry[0].prompt
+
+
+def test_letter_knows_whether_the_latest_role_has_ended() -> None:
+    payload = master_resume_payload()
+    payload["experiences"][0]["isCurrent"] = False
+    payload["experiences"][0]["endDate"] = "09/2026"
+    session = _session(("cover_letter",), master=MasterResume.model_validate(payload))
+    prompt = session.first_round()[0].prompt
+    assert '"latestRoleIsCurrent": false' in prompt
+    assert "currentRole" not in prompt
