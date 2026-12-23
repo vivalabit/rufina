@@ -11,6 +11,7 @@ import httpx
 
 from app.models.parsers import LinkedInSearchRequest, ParsedJob, ParserSearchResponse
 from app.services.parsers.companies.base import DirectCompanyRequestError
+from app.services.parsers.scrapling_client import ScraplingClient
 
 NTT_GLOBAL_DATA_CENTERS_SWITZERLAND_JOBS_URL = (
     "https://nttglobaldatacenters.wd501.myworkdayjobs.com/en-US/External/jobs?"
@@ -73,7 +74,7 @@ class NttGlobalDataCentersSwitzerlandJobsParser:
         records: list[dict[str, Any]] = []
         seen_paths: set[str] = set()
         try:
-            with httpx.Client(
+            with ScraplingClient(
                 headers={
                     **NTT_HEADERS,
                     "Origin": origin(self.base_url),

@@ -31,6 +31,10 @@ class RdmSwitzerlandParseError(DirectCompanyRequestError):
     pass
 
 
+class IncompleteCatalog(RdmSwitzerlandParseError):
+    """The server counter exceeds the number of rendered cards."""
+
+
 class RdmSwitzerlandJobsParser:
     """Collect R&M's complete Cloudflare-protected Swiss vacancy catalog."""
 
@@ -123,11 +127,11 @@ class RdmSwitzerlandJobsParser:
                     record["detail"] = detail
 
     def _collect_public_catalog(self) -> list[dict[str, Any]]:
-        # The unfiltered public catalog is accessible without the protected query string.
-        # Reconcile every card with the global counter before selecting Swiss locations.
+        # Prefer a complete global catalog. Some pages only render the first twelve cards.
         with CareerHttpClient(
             timeout=self.timeout_seconds,
             follow_redirects=True,
+            scrapling_defaults=True,
             transport=self.transport,
             headers={
                 "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
@@ -141,13 +145,22 @@ class RdmSwitzerlandJobsParser:
                     "verified from this network"
                 )
             response.raise_for_status()
-            records = parse_listing_page(
-                Selector(response.text),
-                page_url=str(response.url),
-                expected_url=RDM_CAREERS_CANONICAL_URL,
-                max_jobs=self.max_jobs,
-                global_catalog=True,
-            )
+            try:
+                records = parse_listing_page(
+                    Selector(response.text),
+                    page_url=str(response.url),
+                    expected_url=RDM_CAREERS_CANONICAL_URL,
+                    max_jobs=self.max_jobs,
+                    global_catalog=True,
+                )
+            except IncompleteCatalog:
+                filtered = client.get(self.base_url).raise_for_status()
+                records = parse_listing_page(
+                    Selector(filtered.text),
+                    page_url=str(filtered.url),
+                    expected_url=self.base_url,
+                    max_jobs=self.max_jobs,
+                )
 
             def detail_fetch(url: str) -> ScraplingResponse:
                 detail = client.get(url)
@@ -205,9 +218,7 @@ def parse_listing_page(
 
     links = page.css(".jobs.card-col > .card-wrapper.tiles-default > a[href]")
     if len(links) != filtered_total:
-        raise RdmSwitzerlandParseError(
-            "R&M careers catalog does not match its filtered result count"
-        )
+        raise IncompleteCatalog("R&M careers catalog does not match its filtered result count")
 
     records: list[dict[str, Any]] = []
     seen_ids: set[str] = set()

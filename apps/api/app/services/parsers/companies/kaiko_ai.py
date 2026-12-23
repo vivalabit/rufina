@@ -13,6 +13,7 @@ from scrapling import Selector
 
 from app.models.parsers import LinkedInSearchRequest, ParsedJob, ParserSearchResponse
 from app.services.parsers.companies.base import DirectCompanyRequestError
+from app.services.parsers.scrapling_client import ScraplingClient
 
 KAIKO_AI_JOBS_URL = "https://jobs.kaiko.ai/jobs?location=Z%C3%BCrich"
 KAIKO_AI_FEED_URL = "https://jobs.kaiko.ai/jobs.json?location=Z%C3%BCrich"
@@ -68,7 +69,7 @@ class KaikoAiJobsParser:
 
     def search(self, request: LinkedInSearchRequest) -> ParserSearchResponse:
         try:
-            with httpx.Client(
+            with ScraplingClient(
                 headers={**KAIKO_AI_HEADERS, "Referer": self.base_url},
                 timeout=self.timeout_seconds,
                 follow_redirects=True,

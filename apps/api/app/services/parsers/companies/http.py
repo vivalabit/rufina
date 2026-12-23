@@ -10,6 +10,8 @@ from typing import Any
 import httpx
 from curl_cffi.requests.exceptions import Timeout as CurlTimeout
 
+from app.services.parsers.scrapling_client import ScraplingClient
+
 RETRYABLE_STATUSES = {408, 429, 500, 502, 503, 504}
 MAX_ATTEMPTS = 3
 MAX_RETRY_DELAY = 30.0
@@ -76,7 +78,7 @@ def fetch_with_retry[T](fetch: Callable[[], T], *, retryable_statuses: set[int] 
     raise AssertionError("Retry loop exhausted without a response")
 
 
-class CareerHttpClient(httpx.Client):
+class CareerHttpClient(ScraplingClient):
     """Retry GET/HEAD; explicitly opt in read-only catalog POSTs per call."""
 
     def __init__(self, *args: Any, request_interval_seconds: float = 0.0, **kwargs: Any) -> None:

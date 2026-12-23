@@ -11,6 +11,7 @@ import httpx
 
 from app.models.parsers import LinkedInSearchRequest, ParsedJob, ParserSearchResponse
 from app.services.parsers.companies.base import DirectCompanyRequestError
+from app.services.parsers.scrapling_client import ScraplingClient
 
 CROSSING_JOBS_BASE_URL = "https://crossing.recruitee.com/?jobs-c88dea0d%5Bcountry%5D%5B%5D=CH"
 CROSSING_JOBS_API_URL = "https://crossing.recruitee.com/api/offers/"
@@ -73,7 +74,7 @@ class CrossingSwitzerlandJobsParser:
 
     def search(self, request: LinkedInSearchRequest) -> ParserSearchResponse:
         try:
-            with httpx.Client(
+            with ScraplingClient(
                 headers={**CROSSING_HEADERS, "Referer": self.base_url},
                 timeout=self.timeout_seconds,
                 follow_redirects=True,

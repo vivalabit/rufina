@@ -8,7 +8,7 @@ from urllib.parse import urljoin, urlsplit
 import httpx
 from lxml import etree, html
 
-from .common import Source, Vacancy, clean_text, swiss_location
+from .common import Source, Vacancy, clean_text, document, swiss_location
 from .feeds import _address, _fetch, _join, _rows
 
 
@@ -95,14 +95,14 @@ def _sitemap(client: httpx.Client, url: str) -> list[str]:
 
 def _srtechnics(client: httpx.Client, url: str) -> list[Vacancy]:
     def detail(link):
-        return _structured(_posting(html.fromstring(_fetch(client, link).text)), link)
+        return _structured(_posting(document(_fetch(client, link))), link)
 
     return _parallel(_sitemap(client, url), detail)
 
 
 def _ipt(client: httpx.Client, url: str) -> list[Vacancy]:
     def detail(link):
-        page = html.fromstring(_fetch(client, link).text)
+        page = document(_fetch(client, link))
         title = page.xpath("//header//h1")[0]
         sections = page.cssselect("main .ckedit")
         if not sections:
@@ -134,7 +134,7 @@ def _luxoft(client: httpx.Client, url: str) -> list[Vacancy]:
     links = {}
     number = 1
     while True:
-        page = html.fromstring(_fetch(client, httpx.URL(url).copy_set_param("page", number)).text)
+        page = document(_fetch(client, httpx.URL(url).copy_set_param("page", number)))
         paths = page.xpath('//a[@class="jobs__list__job"]/@href')
         expected = int(re.search(r"(\d+)\s+open roles?", page.text_content())[1])
         before = len(links)
@@ -147,7 +147,7 @@ def _luxoft(client: httpx.Client, url: str) -> list[Vacancy]:
 
     def detail(path):
         link = urljoin(url, path)
-        return _structured(_posting(html.fromstring(_fetch(client, link).text)), link)
+        return _structured(_posting(document(_fetch(client, link))), link)
 
     return _parallel(links, detail)
 
@@ -156,7 +156,7 @@ def _lgt(client: httpx.Client, url: str) -> list[Vacancy]:
     links = {}
     page = last = 0
     while page <= last:
-        doc = html.fromstring(_fetch(client, httpx.URL(url).copy_set_param("pageNum", page)).text)
+        doc = document(_fetch(client, httpx.URL(url).copy_set_param("pageNum", page)))
         cards = doc.cssselect(".lgt-teaser--job")
         if not cards:
             raise ValueError("Missing LGT vacancy list")
@@ -172,7 +172,7 @@ def _lgt(client: httpx.Client, url: str) -> list[Vacancy]:
         page += 1
 
     def detail(link):
-        doc = html.fromstring(_fetch(client, link).text)
+        doc = document(_fetch(client, link))
         body = "\n".join(
             html.tostring(b, encoding="unicode") for b in doc.cssselect("main > .lgt-intro")
         )
@@ -201,7 +201,7 @@ def _hitachi(client: httpx.Client, url: str) -> list[Vacancy]:
 
     def detail(link):
         item = jobs[link]
-        doc = html.fromstring(_fetch(client, link).text)
+        doc = document(_fetch(client, link))
         description = doc.find_class("cmp-job-details__description-block")
         return Vacancy(
             title=item["title"],
@@ -296,7 +296,7 @@ def _phenom(client: httpx.Client, url: str) -> list[Vacancy]:
     def detail(key):
         job = jobs[key]
         link = urljoin(url, f"job/{key}")
-        doc = html.fromstring(_fetch(client, link).text)
+        doc = document(_fetch(client, link))
         vacancy = _posting(doc)
         return Vacancy(
             title=job["title"],
@@ -313,13 +313,13 @@ def _phenom(client: httpx.Client, url: str) -> list[Vacancy]:
 
 
 def _bmw(client: httpx.Client, url: str) -> list[Vacancy]:
-    page = html.fromstring(_fetch(client, url).text)
+    page = document(_fetch(client, url))
     path = page.xpath("//*[@data-jobfinder-path]/@data-jobfinder-path")[0]
     endpoint = url.removesuffix(".html") + path
     jobs = {}
     while True:
         params = {"filterSearch": "location_CH", "rowIndex": len(jobs), "blockCount": 50}
-        table = html.fromstring(client.get(endpoint, params=params).raise_for_status().text)
+        table = document(client.get(endpoint, params=params).raise_for_status())
         total = int(table.get("data-counter"))
         before = len(jobs)
         for link in table.find_class("grp-jobfinder__link-jobdescription"):
@@ -334,7 +334,7 @@ def _bmw(client: httpx.Client, url: str) -> list[Vacancy]:
 
     def detail(link):
         item = jobs[link]
-        doc = html.fromstring(_fetch(client, link).text)
+        doc = document(_fetch(client, link))
         body = doc.find_class("grp-jobdescription__content")[0]
         apply = doc.xpath('//a[contains(@href,"career_job_req_id=")]/@href')
         return Vacancy(
@@ -356,7 +356,7 @@ def _thoughtworks(client: httpx.Client, url: str) -> list[Vacancy]:
     def detail(job):
         key = job["sourceSystemId"]
         link = f"{url}/{key}"
-        doc = html.fromstring(_fetch(client, link).text)
+        doc = document(_fetch(client, link))
         body = doc.find_class("cmp-job-details__main")[0]
         return Vacancy(
             job["name"],
@@ -381,7 +381,7 @@ def _breezy(client: httpx.Client, url: str) -> list[Vacancy]:
             raise ValueError("Unexpected Breezy vacancy host")
         description = job.get("description")
         if not description:
-            description = _posting(html.fromstring(_fetch(client, link).text))["description"]
+            description = _posting(document(_fetch(client, link)))["description"]
         vacancies.append(Vacancy(job["name"], link, location, description, external_id=job["id"]))
     return vacancies
 
@@ -401,7 +401,7 @@ def _all_pages(fetch, id_field: str) -> list[dict]:
 
 
 def _mckinsey(client: httpx.Client, url: str) -> list[Vacancy]:
-    page = html.fromstring(_fetch(client, url).text)
+    page = document(_fetch(client, url))
     config = json.loads(page.get_element_by_id("__NEXT_DATA__").text)["runtimeConfig"]
     gateway = config["GLOBAL_SEARCH_API_GATEWAY_ID"]
     if not re.fullmatch(r"[a-zA-Z0-9]+", gateway):
@@ -502,7 +502,7 @@ def _publicis(client: httpx.Client, url: str) -> list[Vacancy]:
         if not path.startswith("/job-details/"):
             raise ValueError("Unexpected Publicis job URL")
         link = urljoin(url, path)
-        data = _posting(html.fromstring(_fetch(client, link).text))
+        data = _posting(document(_fetch(client, link)))
         return Vacancy(
             item["name"],
             link,

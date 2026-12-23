@@ -13,6 +13,7 @@ from scrapling import Selector
 
 from app.models.parsers import LinkedInSearchRequest, ParsedJob, ParserSearchResponse
 from app.services.parsers.companies.base import DirectCompanyRequestError
+from app.services.parsers.scrapling_client import ScraplingClient
 
 ETH_ZURICH_JOBS_BASE_URL = "https://jobs.ethz.ch/"
 ETH_ZURICH_HEADERS = {
@@ -57,7 +58,7 @@ class EthZurichJobsParser:
 
     def search(self, request: LinkedInSearchRequest) -> ParserSearchResponse:
         try:
-            with httpx.Client(
+            with ScraplingClient(
                 headers=ETH_ZURICH_HEADERS,
                 timeout=self.timeout_seconds,
                 follow_redirects=True,

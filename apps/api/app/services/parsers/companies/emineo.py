@@ -13,6 +13,7 @@ from scrapling import Selector
 
 from app.models.parsers import LinkedInSearchRequest, ParsedJob, ParserSearchResponse
 from app.services.parsers.companies.base import DirectCompanyRequestError
+from app.services.parsers.scrapling_client import ScraplingClient
 
 EMINEO_CAREERS_URL = "https://emineo.ch/en/career/open-positions/"
 EMINEO_EXPORT_URL = "https://recruitingapp-2895.umantis.com/XMLExport/136"
@@ -61,7 +62,7 @@ class EmineoJobsParser:
 
     def search(self, request: LinkedInSearchRequest) -> ParserSearchResponse:
         try:
-            with httpx.Client(
+            with ScraplingClient(
                 headers={**EMINEO_HEADERS, "Referer": self.base_url},
                 timeout=self.timeout_seconds,
                 follow_redirects=True,

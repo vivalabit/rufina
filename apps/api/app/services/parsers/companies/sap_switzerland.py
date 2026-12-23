@@ -15,6 +15,7 @@ from scrapling import Selector
 
 from app.models.parsers import LinkedInSearchRequest, ParsedJob, ParserSearchResponse
 from app.services.parsers.companies.base import DirectCompanyRequestError
+from app.services.parsers.scrapling_client import ScraplingClient
 
 SAP_SWITZERLAND_JOBS_BASE_URL = "https://jobs.sap.com/go/SAP-Jobs-in-Switzerland/915101/"
 SAP_LEGACY_CATALOG_URL = "https://careers.sap.com/go/SAP-Jobs-in-Switzerland/915101/"
@@ -70,7 +71,7 @@ class SapSwitzerlandJobsParser:
 
     def search(self, request: LinkedInSearchRequest) -> ParserSearchResponse:
         try:
-            with httpx.Client(
+            with ScraplingClient(
                 headers={**SAP_SWITZERLAND_HEADERS, "Referer": self.base_url},
                 timeout=self.timeout_seconds,
                 follow_redirects=True,

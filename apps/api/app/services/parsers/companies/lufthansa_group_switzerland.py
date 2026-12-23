@@ -15,6 +15,7 @@ from scrapling import Selector
 
 from app.models.parsers import LinkedInSearchRequest, ParsedJob, ParserSearchResponse
 from app.services.parsers.companies.base import DirectCompanyRequestError
+from app.services.parsers.scrapling_client import ScraplingClient
 
 LUFTHANSA_GROUP_SWITZERLAND_JOBS_URL = (
     "https://apply.lufthansagroup.careers/index.php?ac=search_result"
@@ -97,7 +98,7 @@ class LufthansaGroupSwitzerlandJobsParser:
 
     def search(self, request: LinkedInSearchRequest) -> ParserSearchResponse:
         try:
-            with httpx.Client(
+            with ScraplingClient(
                 headers={**LUFTHANSA_HEADERS, "Referer": self.base_url},
                 timeout=self.timeout_seconds,
                 follow_redirects=True,

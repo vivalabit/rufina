@@ -14,7 +14,7 @@ import httpx
 from lxml import html
 
 from . import swiss_boards
-from .common import Source, Vacancy, clean_text, swiss_location
+from .common import Source, Vacancy, clean_text, document, swiss_location
 
 _prospective_lock = Lock()
 _next_request = 0.0
@@ -65,7 +65,7 @@ def _details(
             response = (
                 _prospective_page(client, record.url) if prospective else _get(client, record.url)
             )
-            result = reader(record, html.document_fromstring(response.text))
+            result = reader(record, document(response))
             if result and not clean_text(result.description):
                 raise ValueError("Missing job description")
             return result
@@ -136,7 +136,7 @@ def _posting(record: Vacancy, doc: html.HtmlElement) -> Vacancy | None:
 
 
 def _softgarden(source: Source, client: httpx.Client) -> list[Vacancy]:
-    doc = html.fromstring(_get(client, source.url).text)
+    doc = document(_get(client, source.url))
     items = next((s for s in _schemas(doc) if s.get("@type") == "ItemList"), None)
     if not items or len(items["itemListElement"]) != items["numberOfItems"]:
         raise ValueError("Incomplete Softgarden job list")
@@ -163,7 +163,7 @@ def _board(source: Source, client: httpx.Client) -> list[Vacancy]:
     while True:
         page_url = httpx.URL(url).copy_merge_params({"offset": offset}) if offset else url
         response = _get(client, page_url)
-        doc = html.document_fromstring(response.text)
+        doc = document(response)
         if not offset:
             counts = doc.xpath('//*[contains(@class, "jobs-total")]//span/text()|//h1/text()')
             for value in counts:
@@ -250,7 +250,7 @@ def _join(source: Source, client: httpx.Client) -> list[Vacancy]:
     records = {}
     page = 1
     while True:
-        data = _join_data(html.fromstring(_get(client, base, params={"page": page}).text))
+        data = _join_data(document(_get(client, base, params={"page": page})))
         jobs = data["jobs"]
         paging = jobs["pagination"]
         if paging["page"] != page:
@@ -297,7 +297,7 @@ def _solique(source: Source, client: httpx.Client) -> list[Vacancy]:
                 )
             )
     elif source.options.get("format") == "html":
-        doc = html.fromstring(_get(client, base).text)
+        doc = document(_get(client, base))
         for node in doc.cssselect(".job"):
             if not swiss_location(node.cssselect(".job-country")[0].text_content()):
                 continue

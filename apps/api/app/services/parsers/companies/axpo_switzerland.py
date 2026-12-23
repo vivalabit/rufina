@@ -10,6 +10,7 @@ import httpx
 
 from app.models.parsers import LinkedInSearchRequest, ParsedJob, ParserSearchResponse
 from app.services.parsers.companies.base import DirectCompanyRequestError
+from app.services.parsers.scrapling_client import ScraplingClient
 
 AXPO_SWITZERLAND_JOBS_BASE_URL = (
     "https://careers.axpo.com/jobs?split_view=true&query=&country=Switzerland"
@@ -89,7 +90,7 @@ class AxpoSwitzerlandJobsParser:
         pages_scanned = 0
         filtered_total = 0
 
-        with httpx.Client(
+        with ScraplingClient(
             headers={**AXPO_HEADERS, "Referer": self.base_url},
             timeout=self.timeout_seconds,
             follow_redirects=True,

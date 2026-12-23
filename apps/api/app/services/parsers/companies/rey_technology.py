@@ -12,6 +12,7 @@ from scrapling import Selector
 
 from app.models.parsers import LinkedInSearchRequest, ParsedJob, ParserSearchResponse
 from app.services.parsers.companies.base import DirectCompanyRequestError
+from app.services.parsers.scrapling_client import ScraplingClient
 
 REY_CAREERS_URL = "https://www.rey-technology.com/en/career/vacancies/"
 REY_APPLICATION_URL = (
@@ -62,7 +63,7 @@ class ReyTechnologyJobsParser:
 
     def search(self, request: LinkedInSearchRequest) -> ParserSearchResponse:
         try:
-            with httpx.Client(
+            with ScraplingClient(
                 headers=REY_HEADERS,
                 timeout=self.timeout_seconds,
                 follow_redirects=True,

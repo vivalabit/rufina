@@ -11,6 +11,7 @@ import httpx
 
 from app.models.parsers import LinkedInSearchRequest, ParsedJob, ParserSearchResponse
 from app.services.parsers.companies.base import DirectCompanyRequestError
+from app.services.parsers.scrapling_client import ScraplingClient
 
 LOGITECH_SWITZERLAND_JOBS_BASE_URL = (
     "https://logitech.wd5.myworkdayjobs.com/Logitech?"
@@ -74,7 +75,7 @@ class LogitechSwitzerlandJobsParser:
         seen_paths: set[str] = set()
 
         try:
-            with httpx.Client(
+            with ScraplingClient(
                 headers={
                     **LOGITECH_SWITZERLAND_HEADERS,
                     "Origin": origin(self.base_url),

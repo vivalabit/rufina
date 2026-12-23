@@ -14,6 +14,7 @@ import httpx
 
 from app.models.parsers import LinkedInSearchRequest, ParsedJob, ParserSearchResponse
 from app.services.parsers.companies.base import DirectCompanyRequestError
+from app.services.parsers.scrapling_client import ScraplingClient
 
 TERADATA_JOBS_URL = "https://careers.teradata.com/jobs"
 TERADATA_JOBS_API_URL = "https://careers.teradata.com/graphql"
@@ -67,7 +68,7 @@ class TeradataSwitzerlandJobsParser:
         records: list[dict[str, Any]] = []
         seen_keys: set[str] = set()
         try:
-            with httpx.Client(
+            with ScraplingClient(
                 headers={**TERADATA_HEADERS, "Referer": self.base_url},
                 timeout=self.timeout_seconds,
                 follow_redirects=True,

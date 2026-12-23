@@ -15,6 +15,7 @@ from scrapling import Selector
 
 from app.models.parsers import LinkedInSearchRequest, ParsedJob, ParserSearchResponse
 from app.services.parsers.companies.base import DirectCompanyRequestError
+from app.services.parsers.scrapling_client import ScraplingClient
 
 PICTET_SWITZERLAND_JOBS_URL = (
     "https://career012.successfactors.eu/career?company=banquepict"
@@ -78,7 +79,7 @@ class PictetSwitzerlandJobsParser:
 
     def search(self, request: LinkedInSearchRequest) -> ParserSearchResponse:
         try:
-            with httpx.Client(
+            with ScraplingClient(
                 headers=PICTET_HEADERS,
                 timeout=self.timeout_seconds,
                 follow_redirects=True,

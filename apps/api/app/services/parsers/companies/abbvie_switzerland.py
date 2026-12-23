@@ -14,6 +14,7 @@ from scrapling import Selector
 
 from app.models.parsers import LinkedInSearchRequest, ParsedJob, ParserSearchResponse
 from app.services.parsers.companies.base import DirectCompanyRequestError
+from app.services.parsers.scrapling_client import ScraplingClient
 
 ABBVIE_SWITZERLAND_JOBS_URL = (
     "https://careers.abbvie.com/en/jobs?q=&options=&page=1&la=47.3768866&"
@@ -76,7 +77,7 @@ class AbbVieSwitzerlandJobsParser:
 
     def search(self, request: LinkedInSearchRequest) -> ParserSearchResponse:
         try:
-            with httpx.Client(
+            with ScraplingClient(
                 headers=ABBVIE_HEADERS,
                 timeout=self.timeout_seconds,
                 follow_redirects=True,

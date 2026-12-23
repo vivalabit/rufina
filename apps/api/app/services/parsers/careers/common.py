@@ -5,9 +5,24 @@ import re
 from dataclasses import dataclass
 from typing import Any
 
+import httpx
 from lxml import html as markup
+from scrapling import Selector
 
 from app.services.swiss_locations import resolve_swiss_cantons
+
+
+def document(response: httpx.Response) -> markup.HtmlElement:
+    """Use the DOM that Scrapling already parsed, retaining XPath support.
+
+    HTTP fixtures and browser captures without an attached selector use the
+    same Scrapling parser. Only this adapter depends on its backing lxml tree.
+    """
+    response.raise_for_status()
+    selector = getattr(response, "scrapling", None)
+    if selector is None:
+        selector = Selector(response.text, url=str(response.url))
+    return selector._root
 
 
 @dataclass(frozen=True)

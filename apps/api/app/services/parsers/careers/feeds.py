@@ -11,7 +11,7 @@ import httpx
 from lxml import etree, html
 
 from . import _OPEN_APPLICATION
-from .common import Source, Vacancy, swiss_location
+from .common import Source, Vacancy, document, swiss_location
 
 
 def _fetch(client: httpx.Client, url: str | httpx.URL) -> httpx.Response:
@@ -283,7 +283,7 @@ def _smartrecruiters(client: httpx.Client, url: str) -> Iterator[Vacancy]:
 
 def _personio_detail(client: httpx.Client, url: str, job_id: str) -> Vacancy:
     job_url = urljoin(url, f"/job/{job_id}")
-    page = html.fromstring(_fetch(client, job_url).text)
+    page = document(_fetch(client, job_url))
     title = page.find_class("job-position-title")
     info = page.find_class("jb-attribute")
     body = page.find_class("detail-content-block")
@@ -301,7 +301,7 @@ def _personio_detail(client: httpx.Client, url: str, job_id: str) -> Vacancy:
 
 
 def _personio_html(client: httpx.Client, url: str) -> Iterator[Vacancy]:
-    page = html.fromstring(_fetch(client, url).text)
+    page = document(_fetch(client, url))
     ids = dict.fromkeys(
         match[1]
         for link in page.xpath("//a/@href")
@@ -365,4 +365,12 @@ _READERS = {
 
 def collect(source: Source, client: httpx.Client) -> list[Vacancy]:
     reader = _READERS[source.options["provider"]]
-    return list(reader(client, source.options.get("feed_url", source.url)))
+    try:
+        return list(reader(client, source.options.get("feed_url", source.url)))
+    except httpx.HTTPStatusError as exc:
+        # Smallpdf still embeds a removed Ashby board. Prefer it again if
+        # restored. Do not hide rate limits, server outages or schema changes.
+        alternate = source.options.get("workable_if_missing")
+        if exc.response.status_code != 404 or not alternate or reader is not _ashby:
+            raise
+        return list(_workable(client, alternate))

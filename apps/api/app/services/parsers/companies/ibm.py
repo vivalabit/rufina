@@ -11,6 +11,7 @@ import httpx
 
 from app.models.parsers import LinkedInSearchRequest, ParsedJob, ParserSearchResponse
 from app.services.parsers.companies.base import DirectCompanyRequestError
+from app.services.parsers.scrapling_client import ScraplingClient
 
 IBM_JOBS_BASE_URL = "https://www.ibm.com/de-de/careers/search?field_keyword_05[0]=Switzerland"
 IBM_JOBS_API_URL = "https://www-api.ibm.com/search/api/v1/ibmcom/appid/careers/responseFormat/json"
@@ -56,7 +57,7 @@ class IbmJobsParser:
 
     def search(self, request: LinkedInSearchRequest) -> ParserSearchResponse:
         try:
-            with httpx.Client(
+            with ScraplingClient(
                 headers={**IBM_HEADERS, "Referer": self.base_url},
                 timeout=self.timeout_seconds,
                 follow_redirects=True,

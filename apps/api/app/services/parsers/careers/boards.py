@@ -9,14 +9,14 @@ from lxml import html
 from scrapling import Selector
 
 from ..companies import electrosuisse
-from .common import Source, Vacancy, clean_text, swiss_location
+from .common import Source, Vacancy, clean_text, document, swiss_location
 
 
 def _zoho(source: Source, client: httpx.Client) -> list[Vacancy]:
     # Zoho renders the list client-side from a JSON array in a hidden input.
     # The array includes the full descriptions, also for off-screen cards.
     board = source.options["board"].rstrip("/")
-    doc = html.fromstring(client.get(board).raise_for_status().text)
+    doc = document(client.get(board).raise_for_status())
     encoded = doc.xpath('//input[@id="jobs"]/@value')
     if len(encoded) != 1:
         raise ValueError("Missing Zoho Recruit job list")
@@ -49,7 +49,7 @@ def _zoho(source: Source, client: httpx.Client) -> list[Vacancy]:
 
 
 def _ostendis(source: Source, client: httpx.Client) -> list[Vacancy]:
-    doc = html.fromstring(client.get(source.url).raise_for_status().text)
+    doc = document(client.get(source.url).raise_for_status())
     tokens = doc.xpath('//script[@id="ostendisLoader"]/@data-token')
     if not tokens or not re.fullmatch(r"[0-9a-f]{32}", tokens[0]):
         raise ValueError("Missing Ostendis job publisher")
@@ -110,7 +110,7 @@ def _pinus(source: Source, client: httpx.Client) -> list[Vacancy]:
     jobs = []
     for key, item in records.items():
         url = item["link"]
-        page = html.fromstring(client.get(url).raise_for_status().text)
+        page = document(client.get(url).raise_for_status())
         sections = page.xpath(
             '//main//div[contains(concat(" ",normalize-space(@class)," ")," text-block ")]'
         )

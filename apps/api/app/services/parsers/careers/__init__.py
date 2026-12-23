@@ -9,12 +9,13 @@ import httpx
 from app.core.vacancy_sources import DirectCompanyParserDefinition
 from app.models.parsers import LinkedInSearchRequest, ParsedJob, ParserSearchResponse
 from app.services.parsers.companies.base import DirectCompanyRequestError
+from app.services.parsers.scrapling_client import ScraplingClient
 
 from .common import Source, Vacancy, clean_text, swiss_location
 
 _OPEN_APPLICATION = re.compile(
-    r"\b(?:open application|general application|spontaneous application|"
-    r"unsolicited application|spontanbewerbung|initiativbewerbung|"
+    r"\b(?:open applications?|general applications?|spontaneous applications?|"
+    r"unsolicited applications?|spontanbewerbung(?:en)?|initiativbewerbung(?:en)?|"
     r"candidature spontanée|talent (?:pool|community))\b",
     re.IGNORECASE,
 )
@@ -36,7 +37,10 @@ def normalize(source: Source, items: list[Vacancy]) -> ParserSearchResponse:
         if not title or not _web_url(item.url):
             warnings.append("Omitted a posting with no usable title or public job URL")
             continue
-        if _OPEN_APPLICATION.search(title):
+        if _OPEN_APPLICATION.search(title) or (
+            source.options.get("exclude_title")
+            and re.search(source.options["exclude_title"], title, re.IGNORECASE)
+        ):
             continue
         if source.kind == "feeds" and not swiss_location(item.location):
             continue
@@ -88,7 +92,17 @@ class CareerSiteParser:
         self.transport = transport
         self.timeout_seconds = timeout_seconds
         reader = definition.reader
-        if reader not in {"feeds", "enterprise", "swiss", "pages", "extra", "boards"}:
+        if reader not in {
+            "feeds",
+            "enterprise",
+            "swiss",
+            "pages",
+            "extra",
+            "boards",
+            "recover_swiss",
+            "recover_feeds",
+            "recover_enterprise",
+        }:
             raise ValueError(f"Unsupported career site reader for {definition.id}")
         self.source = Source(
             definition.id,
@@ -101,7 +115,8 @@ class CareerSiteParser:
 
     def search(self, request: LinkedInSearchRequest) -> ParserSearchResponse:
         try:
-            with httpx.Client(
+            with ScraplingClient(
+                scrapling_defaults=self.source.options.get("scrapling_defaults", False),
                 headers={
                     "User-Agent": "Mozilla/5.0 (compatible; Rufina/1.0; public vacancies)",
                     "Accept-Language": "de-CH,de;q=0.9,en;q=0.8",

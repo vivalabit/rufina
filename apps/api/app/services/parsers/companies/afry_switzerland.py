@@ -12,6 +12,7 @@ import httpx
 
 from app.models.parsers import LinkedInSearchRequest, ParsedJob, ParserSearchResponse
 from app.services.parsers.companies.base import DirectCompanyRequestError
+from app.services.parsers.scrapling_client import ScraplingClient
 
 AFRY_JOBS_BASE_URL = "https://afry.com/de-ch/karriere/verfugbare-stellen"
 AFRY_JOBS_CATALOG_URL = "https://afry.com/de-ch/api/afp-hr-smartrecruiteres-job-list"
@@ -64,7 +65,7 @@ class AfrySwitzerlandJobsParser:
 
     def search(self, request: LinkedInSearchRequest) -> ParserSearchResponse:
         try:
-            with httpx.Client(
+            with ScraplingClient(
                 headers={**AFRY_HEADERS, "Referer": self.base_url},
                 timeout=self.timeout_seconds,
                 follow_redirects=True,

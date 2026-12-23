@@ -298,6 +298,7 @@ vacancy-search API key.
 | Netlight | [Careers](https://jobs.lever.co/netlight) | Lever vacancy catalog |
 | Nomagic | [Careers](https://jobs.lever.co/Nomagic) | Lever vacancy catalog |
 | NTT DATA Business Solutions | [Careers](https://careers.nttdata-solutions.com/) | SuccessFactors vacancy catalog |
+| NVIDIA | [Careers](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite) | Workday vacancy catalog |
 | Odyssey | [Careers](https://jobs.ashbyhq.com/odysseyml) | Ashby vacancy catalog |
 | OEKO-TEX | [Careers](https://www.oeko-tex.com/en/jobs/) | Official vacancy listings and detailed job postings |
 | Olymp AG | [Careers](https://landing.olymp.swiss/karriere/) | Embedded vacancy cards with individual text links |
@@ -321,9 +322,11 @@ vacancy-search API key.
 | Scalera | [Careers](https://jobs.ashbyhq.com/scalera) | Ashby vacancy catalog |
 | Scopely | [Careers](https://careers.scopely.com/) | Greenhouse vacancy catalog |
 | Sereact | [Careers](https://jobs.ashbyhq.com/sereact) | Ashby vacancy catalog |
+| ServiceNow | [Careers](https://careers.servicenow.com/locations/emea/switzerland/) | Servicenow vacancy catalog |
 | sizeless | [Careers](https://join.com/companies/sizelessco) | JOIN vacancy catalog |
 | Skydio | [Careers](https://jobs.ashbyhq.com/skydio) | Ashby vacancy catalog |
 | Snowflake | [Careers](https://careers.snowflake.com/us/en/emea-jobs) | Ashby vacancy catalog |
+| Sony | [Careers](https://sonyglobal.wd1.myworkdayjobs.com/sonyglobalcareers) | Workday vacancy catalog |
 | SR Technics | [Careers](https://careers.srtechnics.com/) | Srtechnics vacancy catalog |
 | Swisscard AECS | [Careers](https://jobs.swisscard.ch/go/Alle-Stellen/5504701/) | SuccessFactors vacancy catalog |
 | Tenstorrent | [Careers](https://job-boards.greenhouse.io/tenstorrent) | Greenhouse vacancy catalog |
@@ -346,11 +349,14 @@ vacancy-search API key.
 | EPAM Systems | [Careers](https://careers.epam.com/en/jobs) | Epam vacancy catalog |
 | Increo | [Careers](https://increo.swiss/karriere) | Confirmed empty board. Monitors for structured JobPosting data |
 | Oepfelbaum IT Management | [Careers](https://oepfelbaum.com/arbeiten-bei-oepfelbaum/) | Recruitee vacancy catalog |
+| Planzer Transport | [Careers](https://www.planzer.ch/de/jobs/) | Planzer vacancy catalog |
+| Sitrox | [Careers](https://www.sitrox.com/web/en/jobs.html) | Official vacancy listings and detailed job postings |
 | Vision-Inside | [Careers](https://jobs.vision-inside.ch/karriere) | Official vacancy listings and detailed job postings |
 | Air Apps | [Careers](https://jobs.ashbyhq.com/airapps) | Ashby vacancy catalog |
 | Athebio | [Careers](https://athebio.jobs.personio.com/) | Personio vacancy catalog |
 | Check Point Software | [Careers](https://careers.checkpoint.com/) | SmartRecruiters vacancy catalog |
 | Cisco / Splunk | [Careers](https://careers.cisco.com/global/en/search-results) | Phenom vacancy catalog |
+| Comparis | [Careers](https://www.comparis.ch/people/jobs) | Personio vacancy catalog |
 | Domera Labs | [Careers](https://jobs.ashbyhq.com/domera-labs) | Ashby vacancy catalog |
 | FELFEL | [Careers](https://felfel.jobs.personio.com/) | Personio vacancy catalog |
 | FINMA | [Careers](https://jobs.finma.ch/?lang=en) | Prospective html vacancy catalog |
@@ -365,6 +371,7 @@ vacancy-search API key.
 | MongoDB | [Careers](https://www.mongodb.com/company/careers/teams) | Greenhouse vacancy catalog |
 | NTT DATA | [Careers](https://careers.nttdata.com/de/de/search-results) | Phenom vacancy catalog |
 | rewoso | [Careers](https://rewoso.jobs.personio.com/) | Personio HTML vacancy catalog |
+| Rheinmetall Air Defence | [Careers](https://www.rheinmetall.com/de/karriere/aktuelle-stellenangebote) | Rheinmetall vacancy catalog |
 | Robotics and AI Institute | [Careers](https://rai-inst.com/careers/) | Lever vacancy catalog |
 | SAEKI | [Careers](https://saeki.jobs.personio.com/) | Personio vacancy catalog |
 | Sensirion | [Careers](https://sensirion.com/career/locations/switzerland) | Prospective vacancy catalog |
@@ -382,11 +389,16 @@ vacancy-search API key.
 | additiv | [Careers](https://additiv.com/careers/) | Personio vacancy catalog |
 | Adfinis | [Careers](https://www.adfinis.com/en/career) | JOIN vacancy catalog |
 | Advellence Solutions AG | [Careers](https://advellence.com/karriere) | Official vacancy listings and detailed job postings |
+| AEB Schweiz | [Careers](https://www.aeb.com/en/work-at-aeb/jobs.php) | Aeb vacancy catalog |
 | Alphasys AG | [Careers](https://alphasys.ch/jobs) | Confirmed empty board. Monitors for structured JobPosting data |
+| ALTEN Switzerland | [Careers](https://www.alten.ch/career/) | Alten vacancy catalog |
+| Amberg Technologies | [Careers](https://ambergtechnologies.com/career) | Amberg vacancy catalog |
 | amnis | [Careers](https://amnis-europe-ag.jobs.personio.com/) | Personio HTML vacancy catalog |
 | apm consulting (schweiz) ag | [Careers](https://apmconsulting.ch/karriere-jetzt-bewerben-apm-consulting/) | JOIN vacancy catalog |
 | Arcplace | [Careers](https://career.arcplace.ch/) | Softgarden vacancy catalog |
+| Arendi AG | [Careers](https://www.arendi.ch/firma) | Official vacancy listings and detailed job postings |
 | ASE | [Careers](https://ase.ch/about-ase/jobs/) | JOIN vacancy catalog |
+| ASPARAGUS ENGINEERING AG | [Careers](https://www.asparagus.engineering/karriere/) | Asparagus vacancy catalog |
 | ATEGRA AG | [Careers](https://ategra.ch/jobs/) | Official vacancy listings and detailed job postings |
 | Audi Revolut F1 Team | [Careers](https://www.audif1.com/en/careers) | Personio vacancy catalog |
 | Auterion | [Careers](https://auterion.com/company/careers/) | Greenhouse vacancy catalog |
@@ -397,13 +409,16 @@ vacancy-search API key.
 | Barry Callebaut | [Careers](https://jobs.barry-callebaut.com/) | SuccessFactors vacancy catalog |
 | bbv Software Services | [Careers](https://bbv.ch/career/jobs/) | Official vacancy listings and detailed job postings |
 | Bechtle Schweiz | [Careers](https://jobs.bechtle.com/search/) | SuccessFactors vacancy catalog |
+| Bitforge AG | [Careers](https://bitforge.ch/jobs/) | Official vacancy listings and detailed job postings |
 | BlackRock | [Careers](https://careers.blackrock.com/en/search-jobs) | Official vacancy listings and detailed job postings |
 | BMW Schweiz | [Careers](https://www.bmwgroup.jobs/ch/de/jobs.html) | Bmw vacancy catalog |
 | braintec | [Careers](https://braintec.com/en/jobs) | Official vacancy listings and detailed job postings |
 | Bring! Labs | [Careers](https://www.bringlabs.com/karriere) | Personio vacancy catalog |
+| Bucher Industries | [Careers](https://www.bucherindustries.com/de/karriere/offene-stellen) | Bucher vacancy catalog |
 | Burckhardt Compression | [Careers](https://careers.burckhardtcompression.com/) | SuccessFactors vacancy catalog |
 | Camptocamp | [Careers](https://camptocamp.com/en/company/career#openpositions) | Official vacancy listings and detailed job postings |
 | Cembra Money Bank | [Careers](https://careers.cembra.ch/) | Softgarden vacancy catalog |
+| Certifaction AG | [Careers](https://certifaction.com/careers/) | Official vacancy listings and detailed job postings |
 | Chili Digital AG | [Careers](https://www.chili.ch/about-us/jobs) | Official vacancy listings and detailed job postings |
 | CISTEC AG | [Careers](https://www.cistec.com/jobs/) | Abacus vacancy catalog |
 | Clienia Schlössli AG | [Careers](https://www.clienia.ch/de/jobs-karriere/jobs/) | Official vacancy listings and detailed job postings |
@@ -416,8 +431,10 @@ vacancy-search API key.
 | Computacenter | [Careers](https://jobs.computacenter.com/) | SuccessFactors vacancy catalog |
 | Consor AG | [Careers](https://consor.ch/jobs/) | Personio vacancy catalog |
 | CouponPlus AG | [Careers](https://www.couponplus.ch/jobs) | Official vacancy listings and detailed job postings |
+| dacadoo ag | [Careers](https://www.dacadoo.com/about/careers/) | Confirmed empty board. Monitors for structured JobPosting data |
 | Datascale GmbH | [Careers](https://datascale.ch/jobs) | Confirmed empty board. Monitors for structured JobPosting data |
 | DEPT | [Careers](https://www.dept.global/de-dach/careers/) | Greenhouse vacancy catalog |
+| Deutsche Bank | [Careers](https://careers.db.com/explore-the-bank/careers-in-technology/) | Workday vacancy catalog |
 | Devoteam | [Careers](https://careers.smartrecruiters.com/Devoteam) | SmartRecruiters vacancy catalog |
 | Digicomp | [Careers](https://digicomp.ch/ueber-digicomp/jobs) | Digicomp vacancy catalog |
 | Digio AG | [Careers](https://www.digio.swiss/karriere) | Official vacancy listings and detailed job postings |
@@ -429,6 +446,7 @@ vacancy-search API key.
 | dnata Switzerland | [Careers](https://jobs.dnata.ch/de) | Official vacancy listings and detailed job postings |
 | Doodle | [Careers](https://careers.doodle.com/) | Teamtailor vacancy catalog |
 | DQ Solutions | [Careers](https://www.dq-solutions.ch/de/unternehmen/stellenangebote/dq-als-arbeitgeber) | Abacus vacancy catalog |
+| Dswiss AG | [Careers](https://dswiss.careers.hibob.com/) | Hibob vacancy catalog |
 | DXC Technology | [Careers](https://careers.dxc.com/) | Dxc vacancy catalog |
 | EF Education First | [Careers](https://careers.ef.com/locations/europe/zurich/) | Oracle vacancy catalog |
 | EFG International | [Careers](https://fa-eqai-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs?location=Switzerland&locationId=300000000425282&locationLevel=country&mode=location) | Oracle vacancy catalog |
@@ -443,19 +461,33 @@ vacancy-search API key.
 | fenaco | [Careers](https://www.fenaco.com/karriere/offene-stellen) | Prospective vacancy catalog |
 | Ferag | [Careers](https://www.ferag.com/company/career/) | Umantis vacancy catalog |
 | FireStorm ISP GmbH | [Careers](https://www.firestorm.ch/offene-stellen/) | Embedded vacancy cards with individual text links |
+| Flatfox AG | [Careers](https://flatfox.ch/c/en/open-jobs/) | Official vacancy listings and detailed job postings |
+| FNZ (Appway) | [Careers](https://www.fnz.com/careers) | Workday vacancy catalog |
 | Futurae Technologies | [Careers](https://www.futurae.com/careers/) | Confirmed empty board. Monitors for structured JobPosting data |
+| Gartner | [Careers](https://jobs.gartner.com/jobs/) | Workday vacancy catalog |
 | gategroup | [Careers](https://www.gategroup.com/careers/) | Workday vacancy catalog |
 | Gemeinde Horgen | [Careers](https://jobs.horgen.ch/stellenangebote.html) | Official vacancy listings and detailed job postings |
+| Gesundheitswelt Zollikerberg | [Careers](https://gesundheitswelt-zollikerberg.ch/de/jobs-karriere/offene-stellen) | Zollikerberg vacancy catalog |
 | Glattwerk AG | [Careers](https://www.glattwerk.ch/ueber-uns/jobs) | Official vacancy listings and detailed job postings |
+| Global IT | [Careers](https://www.global-it.ch/jobs/) | Official vacancy listings and detailed job postings |
 | GObugfree AG | [Careers](https://gobugfree.com/jobs) | Official vacancy listings and detailed job postings |
 | Goldbach | [Careers](https://jobs.goldbach.com/) | Teamtailor vacancy catalog |
+| Goldman Sachs | [Careers](https://higher.gs.com/results) | Goldman vacancy catalog |
 | goTom AG | [Careers](https://gotom.io/about-us/career-opportunities/) | JOIN vacancy catalog |
+| Greenliff AG | [Careers](https://www.greenliff.swiss/en/career) | Official vacancy listings and detailed job postings |
+| Hapa / Coesia | [Careers](https://www.coesia.com/en/careers-hapa) | Hapa vacancy catalog |
 | helmedica AG / Rockethealth | [Careers](https://helmedica.com/ueber-uns/jobs/) | Confirmed empty board. Monitors for structured JobPosting data |
 | hosttech GmbH | [Careers](https://www.hosttech.ch/unternehmen/jobs/) | Confirmed empty board. Monitors for structured JobPosting data |
 | Houzy / swiss digital home | [Careers](https://join.com/companies/houzy) | JOIN vacancy catalog |
 | igeeks AG | [Careers](https://www.igeeks.ch/karriere/) | Zoho vacancy catalog |
 | inaffect AG | [Careers](https://www.inaffect.net/de/jobs) | Official vacancy listings and detailed job postings |
+| Incentage AG | [Careers](https://www.incentage.com/careers) | Official vacancy listings and detailed job postings |
+| Inetum Schweiz AG | [Careers](https://inetumschweiz.ch/karriere/) | SmartRecruiters vacancy catalog |
+| Infosys | [Careers](https://career.infosys.com/) | Infosys vacancy catalog |
 | Infosys Consulting Europe | [Careers](https://apply.workable.com/infosys-consulting-europe/) | Workable vacancy catalog |
+| Init7 | [Careers](https://www.init7.net/de/init7/jobs) | Init7 vacancy catalog |
+| InnoTix AG | [Careers](https://www.innotix.com/jobs) | Official vacancy listings and detailed job postings |
+| Integrierte Psychiatrie Winterthur – Zürcher Unterland (ipw) | [Careers](https://ipw.ch/karriere/jobs/job-portal) | Ipw vacancy catalog |
 | Interkantonale Hochschule für Heilpädagogik (HfH) | [Careers](https://www.hfh.ch/ueber-uns/teil-der-hfh-werden) | Refline vacancy catalog |
 | Inventage | [Careers](https://inventage.com/menschen/bewerberinfos) | Official vacancy listings and detailed job postings |
 | Inware AG | [Careers](https://www.inware.ch/de/talentsuche) | Confirmed empty board. Monitors for structured JobPosting data |
@@ -473,25 +505,33 @@ vacancy-search API key.
 | Kistler | [Careers](https://www.kistler.com/CH/de/jobs?country=CH) | Official vacancy listings and detailed job postings |
 | Kreativ Media GmbH | [Careers](https://www.kreativmedia.ch/de/ueber/jobs/) | Official vacancy listings and detailed job postings |
 | Kuhn Rikon | [Careers](https://kuhnrikon.com/ch_de/ueber-uns/karriere-bei-kuhn-rikon/jobs) | Official vacancy listings and detailed job postings |
+| Kyndryl | [Careers](https://www.kyndryl.com/ch/en/careers) | Kyndryl vacancy catalog |
 | Lightly | [Careers](https://lightly.ai/careers) | JOIN vacancy catalog |
 | Liip | [Careers](https://jobs.liip.ch/) | Teamtailor vacancy catalog |
 | LimeFlight AG | [Careers](https://career.limeflight.com/) | Recruitee vacancy catalog |
+| localsearch (Swisscom Directories) | [Careers](https://karriere.localsearch.ch/) | Jobylon vacancy catalog |
 | LocalStack | [Careers](https://jobs.ashbyhq.com/localstack) | Ashby vacancy catalog |
+| Loepfe Brothers | [Careers](https://www.loepfe.com/careers) | Official vacancy listings and detailed job postings |
 | Logifleet AG | [Careers](https://www.logifleet.ch/career) | Confirmed empty board. Monitors for structured JobPosting data |
 | Lowgile AG | [Careers](https://lowgile.com/career) | Official vacancy listings and detailed job postings |
 | Magazine zum Globus | [Careers](https://karriere.globus.ch/) | Official vacancy listings and detailed job postings |
 | Medbase | [Careers](https://jobs.medbase.ch/) | Workday vacancy catalog |
+| Meta / Reality Labs | [Careers](https://www.metacareers.com/jobsearch/) | Meta vacancy catalog |
 | METANET AG | [Careers](https://metanet.teamtailor.com/jobs) | Teamtailor vacancy catalog |
 | Migros Online | [Careers](https://jobs.migros.ch/de/unsere-unternehmen/migros-online/offene-stellen) | Migros vacancy catalog |
 | Migros Supermarkt AG | [Careers](https://jobs.migros.ch/de/unsere-unternehmen/migros-supermarkt-ag/offene-stellen) | Migros vacancy catalog |
 | MIND Kommunikation GmbH | [Careers](https://www.mind.ch/jobs/) | Confirmed empty board. Monitors for structured JobPosting data |
 | Mobatime | [Careers](https://www.mobatime.ch/de/offene-stellen) | Official vacancy listings and detailed job postings |
 | moneyland.ch | [Careers](https://www.moneyland.ch/de/jobs) | Confirmed empty board. Monitors for structured JobPosting data |
+| Morgan Stanley | [Careers](https://www.morganstanley.com/careers/career-opportunities-search) | Workday vacancy catalog |
 | Nagarro | [Careers](https://www.nagarro.com/en/careers/switzerland) | SmartRecruiters vacancy catalog |
+| Naveum AG | [Careers](https://naveum.ch/karriere/) | Personio HTML vacancy catalog |
 | neon Switzerland | [Careers](https://join.com/companies/neon-free) | JOIN vacancy catalog |
 | Nevis | [Careers](https://www.nevis.net/en/jobs) | Personio vacancy catalog |
 | Nine Internet Solutions AG | [Careers](https://nine.ch/en/careers/) | Personio vacancy catalog |
 | Nomasis | [Careers](https://nomasis.ch/karriere/) | Official vacancy listings and detailed job postings |
+| nordfen AG | [Careers](https://nordfen.ch/#hiring) | Official vacancy listings and detailed job postings |
+| Nordfold GmbH | [Careers](https://www.nordfold.ch/#careers) | Embedded vacancy cards with individual text links |
 | Noser Engineering AG | [Careers](https://www.noser.com/karriere/jobs/) | Noser vacancy catalog |
 | Noser Young | [Careers](https://www.noseryoung.ch/jobs/) | Official vacancy listings and detailed job postings |
 | NOVO Business Consultants | [Careers](https://www.novo-bc.ch/jobs-und-karriere) | SuccessFactors vacancy catalog |
@@ -501,8 +541,10 @@ vacancy-search API key.
 | NZZ | [Careers](https://unternehmen.nzz.ch/karriere/stellenangebote/) | Prospective vacancy catalog |
 | Ohev Tech | [Careers](https://www.ohevtech.ch/careers) | Embedded vacancy cards with individual text links |
 | On | [Careers](https://jobs.on.com/careers) | Eightfold vacancy catalog |
+| One Mental Hub | [Careers](https://onementalhub.com/careers/) | Official vacancy listings and detailed job postings |
 | Oneconsult | [Careers](https://www.oneconsult.com/de/karriere/) | Oneconsult vacancy catalog |
 | Oniva AG | [Careers](https://www.oniva.events/jobs) | Official vacancy listings and detailed job postings |
+| Open Systems | [Careers](https://www.open-systems.com/careers/) | BambooHR vacancy catalog |
 | OPTIML AG | [Careers](https://www.optiml.com/company/#careers) | JOIN vacancy catalog |
 | Orell Füssli | [Careers](https://orellfuessli.com/karriere) | Recruitee vacancy catalog |
 | PackSys Global | [Careers](https://jobs.brueckner-group.com/packsysglobal/go/Jobs-Packsys-Global/9695001/) | SuccessFactors vacancy catalog |
@@ -510,10 +552,13 @@ vacancy-search API key.
 | Perk (Yokoy) | [Careers](https://www.perk.com/de-ch/karriere/) | Ashby vacancy catalog |
 | pidas | [Careers](https://www.pidas.com/offene-stellen) | Official vacancy listings and detailed job postings |
 | Pinus AG | [Careers](https://pinus-buchhaltungssoftware.ch/offene-stellen/) | Pinus vacancy catalog |
+| Planet (Datatrans) | [Careers](https://www.weareplanet.com/careers) | Workday vacancy catalog |
 | pom+ | [Careers](https://www.pom.ch/de/jobs) | Pom vacancy catalog |
 | Prism Discovery AG | [Careers](https://www.prism-discovery.ch/de/unternehmen/karriere/) | Confirmed empty board. Monitors for structured JobPosting data |
 | Procivis AG | [Careers](https://careers.procivis.ch/) | Recruitee vacancy catalog |
 | Profidata AG | [Careers](https://www.profidata.com/karriere) | Teamtailor vacancy catalog |
+| ProNovia AG | [Careers](https://pronovia.ch/de/company/career/) | Official vacancy listings and detailed job postings |
+| Psychiatrische Universitätsklinik Zürich (PUK) | [Careers](https://www.pukzh.ch/karriere-bildung/offene-stellen/) | Refline vacancy catalog |
 | Publicis Sapient | [Careers](https://careers.publicissapient.com/job-search?country=Switzerland) | Publicis vacancy catalog |
 | Puzzle ITC | [Careers](https://www.puzzle.ch/stellen) | Puzzle vacancy catalog |
 | PXL Vision | [Careers](https://pxl-vision.jobs.personio.com/) | Personio vacancy catalog |
@@ -523,21 +568,27 @@ vacancy-search API key.
 | QuEra Computing | [Careers](https://job-boards.greenhouse.io/queracomputinginc) | Greenhouse vacancy catalog |
 | Razoon AG | [Careers](https://www.razoon.com/de/ueber-uns/jobs) | Confirmed empty board. Monitors for structured JobPosting data |
 | Redguard | [Careers](https://jobs.redguard.ch/) | Softgarden vacancy catalog |
+| Relai | [Careers](https://relai.app/career/) | Official vacancy listings and detailed job postings |
 | Rflect AG | [Careers](https://rflect.ch/careers#open-role) | Official vacancy listings and detailed job postings |
 | Rieter | [Careers](https://www.rieter.com/careers/open-positions) | Solique vacancy catalog |
 | RIZ AG | [Careers](https://www.rizag.ch/ueber-uns/jobs-karriere) | Confirmed empty board. Monitors for structured JobPosting data |
 | ROCKON Digital Evolution | [Careers](https://www.rockondigital.ch/careers) | Confirmed empty board. Monitors for structured JobPosting data |
+| Rothschild & Co | [Careers](https://www.rothschildandco.com/en-ch/careers/experienced-professionals/vacancies/) | Workday vacancy catalog |
 | RTP GmbH | [Careers](https://www.rtp.ch/jobs) | Official vacancy listings and detailed job postings |
 | Scandit | [Careers](https://www.scandit.com/careers/) | Greenhouse vacancy catalog |
 | Schonfeld | [Careers](https://job-boards.greenhouse.io/schonfeld) | Greenhouse vacancy catalog |
 | Schroders | [Careers](https://www.schroders.com/en-ch/ch/professional/about-us/careers/) | Oracle vacancy catalog |
 | Schulthess Klinik | [Careers](https://job.schulthess-klinik.ch/) | Prospective vacancy catalog |
+| Schulthess Maschinen | [Careers](https://www.schulthess.ch/uber-uns/karriere/) | Schulthess vacancy catalog |
 | Schweizerische Rettungsflugwacht Rega | [Careers](https://www.rega.ch/ueber-uns/arbeiten-bei-der-rega#stellenangebote) | Official vacancy listings and detailed job postings |
 | SCOR | [Careers](https://fa-errt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/jobs) | Oracle vacancy catalog |
 | Sherpany AG | [Careers](https://sherpany.com/en/careers) | Workday vacancy catalog |
 | SIB Swiss Institute of Bioinformatics | [Careers](https://www.sib.swiss/careers) | Refline vacancy catalog |
+| SimCorp | [Careers](https://www.simcorp.com/about-us/career/open-positions) | Workday vacancy catalog |
 | simpego | [Careers](https://www.simpego.ch/jobs) | JOIN vacancy catalog |
+| SKOOR GmbH | [Careers](https://skoor.com/unternehmen/karriere/offene-stellen/) | Official vacancy listings and detailed job postings |
 | Skribble AG | [Careers](https://www.skribble.com/de-de/karriere/) | JOIN vacancy catalog |
+| Smallpdf | [Careers](https://smallpdf.com/careers) | Ashby vacancy catalog |
 | SMG Swiss Marketplace Group | [Careers](https://swissmarketplace.group/career/switzerland/) | SmartRecruiters vacancy catalog |
 | Sobrado Software AG | [Careers](https://landing.sobrado.ch/de/career/) | JOIN vacancy catalog |
 | Solcept AG | [Careers](https://www.solcept.ch/de/ueber-uns/job-karriere/) | Official vacancy listings and detailed job postings |
@@ -546,6 +597,7 @@ vacancy-search API key.
 | Spital Limmattal | [Careers](https://www.spital-limmattal.ch/jobs-karriere/offene-stellen/) | Refline vacancy catalog |
 | Spital Männedorf | [Careers](https://karriere.spitalmaennedorf.ch/stellenboerse/) | Umantis vacancy catalog |
 | Spital Uster | [Careers](https://www.spitaluster.ch/Karriere-und-Jobs/Offene-Stellen.41.html) | Prospective vacancy catalog |
+| Spitch | [Careers](https://spitch.ai/company/#career) | Spitch vacancy catalog |
 | Squirro | [Careers](https://squirro.com/careers) | BambooHR vacancy catalog |
 | Stadt Dietikon | [Careers](https://www.dietikon.ch/arbeitenbeiderstadt) | Refline vacancy catalog |
 | Stadt Dübendorf | [Careers](https://jobs.duebendorf.ch/) | Abacus vacancy catalog |
@@ -563,22 +615,34 @@ vacancy-search API key.
 | Swissport | [Careers](https://jobs.swissport.com/default/) | SuccessFactors vacancy catalog |
 | swissQuant | [Careers](https://swissquant.com/de/karriere/offene-stellen/) | BambooHR vacancy catalog |
 | Swissquote | [Careers](https://www.swissquote.com/en/careers/tech-jobs) | SmartRecruiters vacancy catalog |
+| SwissSign AG | [Careers](https://www.swisssign.com/ueber-uns/jobs.html) | Swisssign vacancy catalog |
+| Sygnum Bank | [Careers](https://www.sygnum.com/careers-portal/) | Sygnum vacancy catalog |
 | SYMBIOCOMMERCE (symbionet) | [Careers](https://symbiocommerce.ch/jobs/) | Embedded vacancy cards with individual text links |
 | synaforce Schweiz AG | [Careers](https://synaforce.ch/karriere) | Personio HTML vacancy catalog |
+| Synpulse / Synpulse8 | [Careers](https://www.synpulse.com/en/career) | Hibob vacancy catalog |
 | Tata Communications | [Careers](https://jobs.tatacommunications.com/) | Tata vacancy catalog |
+| Tata Consultancy Services (TCS) | [Careers](https://www.tcs.com/careers) | Tcs vacancy catalog |
 | Tecan | [Careers](https://careers.tecan.com/go/HQ-Switzerland/4365401) | SuccessFactors vacancy catalog |
+| Temenos | [Careers](https://www.temenos.com/about-us/careers/) | Workday vacancy catalog |
 | Tinubu Innoveo Switzerland AG | [Careers](https://innoveo.com/careers/) | Breezy vacancy catalog |
+| Tocco AG | [Careers](https://www.tocco.ch/Unternehmen/Stellen) | Tocco vacancy catalog |
 | Transa | [Careers](https://www.transa.ch/de/jobs/) | Official vacancy listings and detailed job postings |
+| treibauf AG | [Careers](https://www.treibauf.ch/karriere/) | Official vacancy listings and detailed job postings |
 | Trenda AG | [Careers](https://trenda.ch/en/company/careers) | Confirmed empty board. Monitors for structured JobPosting data |
 | TwinCap First AG | [Careers](https://twincapfirst.ch/jobs/) | Confirmed empty board. Monitors for structured JobPosting data |
+| u-blox | [Careers](https://www.u-blox.com/en/job-openings) | Ublox vacancy catalog |
 | Unic AG | [Careers](https://www.unic.com/de/jobs) | Confirmed empty board. Monitors for structured JobPosting data |
 | Universitäts-Kinderspital Zürich (Kispi) | [Careers](https://www.kispi.uzh.ch/jobs/offene-stellen) | Prospective html vacancy catalog |
 | Universitätsklinik Balgrist | [Careers](https://jobs.balgrist.ch/?lang=de) | Prospective vacancy catalog |
 | Unomed AG | [Careers](https://www.unomed.ch/ueber-uns#jobs) | Structured JobPosting data |
+| UpCircle Technology AG | [Careers](https://www.upcircle.ai/careers) | Upcircle vacancy catalog |
 | Uster Technologies | [Careers](https://www.uster.com/jobs-career/switzerland/) | Umantis vacancy catalog |
+| Verity | [Careers](https://www.verity.net/careers) | Breezy vacancy catalog |
+| vlot AG | [Careers](https://www.vlot.ch/en/about#careers) | Official vacancy listings and detailed job postings |
 | Voicepoint AG | [Careers](https://voicepoint.ch/karriere/jobs/) | Official vacancy listings and detailed job postings |
 | Voliro | [Careers](https://voliro.com/careers/) | BambooHR vacancy catalog |
 | VP Bank (Schweiz) | [Careers](https://jobs.vpbank.com/) | Prospective vacancy catalog |
+| VSHN AG | [Careers](https://www.vshn.ch/jobs/) | Recruitee vacancy catalog |
 | W&W Immo Informatik | [Careers](https://www.wwimmo.ch/ueber-ww/jobs/) | Confirmed empty board. Monitors for structured JobPosting data |
 | Wallee Group | [Careers](https://join.com/companies/wallee) | JOIN vacancy catalog |
 | Warscher GmbH | [Careers](https://www.warscher.ch/karriere) | Embedded vacancy cards with individual text links |
@@ -587,6 +651,7 @@ vacancy-search API key.
 | Wingtra | [Careers](https://jobs.lever.co/wingtra-2) | Lever vacancy catalog |
 | Winterthur Gas & Diesel (WinGD) | [Careers](https://wingd.com/about-wingd/careers/) | Wingd vacancy catalog |
 | Wipro | [Careers](https://careers.wipro.com/search/) | SuccessFactors vacancy catalog |
+| Wittwer IT Services | [Careers](https://wittwer-it.ch/karriere/) | Official vacancy listings and detailed job postings |
 | Worldline Schweiz | [Careers](https://jobs.worldline.com/) | SuccessFactors vacancy catalog |
 | Wüest Partner | [Careers](https://careers.smartrecruiters.com/wuestpartner) | SmartRecruiters vacancy catalog |
 | xorlab AG | [Careers](https://www.xorlab.com/en/careers) | JOIN vacancy catalog |

@@ -11,6 +11,7 @@ import httpx
 
 from app.models.parsers import LinkedInSearchRequest, ParsedJob, ParserSearchResponse
 from app.services.parsers.companies.base import DirectCompanyRequestError
+from app.services.parsers.scrapling_client import ScraplingClient
 
 JULIUS_BAER_SWITZERLAND_JOBS_BASE_URL = (
     "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External?"
@@ -78,7 +79,7 @@ class JuliusBaerSwitzerlandJobsParser:
         seen_paths: set[str] = set()
 
         try:
-            with httpx.Client(
+            with ScraplingClient(
                 headers={
                     **JULIUS_BAER_HEADERS,
                     "Origin": origin(self.base_url),

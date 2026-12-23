@@ -15,6 +15,7 @@ import httpx
 
 from app.models.parsers import LinkedInSearchRequest, ParsedJob, ParserSearchResponse
 from app.services.parsers.companies.base import DirectCompanyRequestError
+from app.services.parsers.scrapling_client import ScraplingClient
 
 BOSCH_SWITZERLAND_JOBS_BASE_URL = "https://jobs.bosch.com/en/?pages=1&country=ch#"
 BOSCH_COUNTRY_CODE = "ch"
@@ -92,7 +93,7 @@ class BoschSwitzerlandJobsParser:
     def search(self, request: LinkedInSearchRequest) -> ParserSearchResponse:
         try:
             validate_base_url(self.base_url)
-            with httpx.Client(
+            with ScraplingClient(
                 headers={**BOSCH_HEADERS, "Referer": self.base_url},
                 timeout=self.timeout_seconds,
                 follow_redirects=True,

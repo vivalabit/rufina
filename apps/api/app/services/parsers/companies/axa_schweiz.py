@@ -10,6 +10,7 @@ import httpx
 
 from app.models.parsers import LinkedInSearchRequest, ParsedJob, ParserSearchResponse
 from app.services.parsers.companies.base import DirectCompanyRequestError
+from app.services.parsers.scrapling_client import ScraplingClient
 
 AXA_SCHWEIZ_JOBS_BASE_URL = (
     "https://careers.axa.com/careers-home/jobs?country=Switzerland&page=1"
@@ -55,7 +56,7 @@ class AxaSchweizJobsParser:
 
     def search(self, request: LinkedInSearchRequest) -> ParserSearchResponse:
         try:
-            with httpx.Client(
+            with ScraplingClient(
                 headers={
                     **AXA_SCHWEIZ_HEADERS,
                     "Origin": origin(self.base_url),

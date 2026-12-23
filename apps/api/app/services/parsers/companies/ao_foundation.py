@@ -14,6 +14,7 @@ from scrapling import Selector
 
 from app.models.parsers import LinkedInSearchRequest, ParsedJob, ParserSearchResponse
 from app.services.parsers.companies.base import DirectCompanyRequestError
+from app.services.parsers.scrapling_client import ScraplingClient
 
 AO_FOUNDATION_JOBS_BASE_URL = "https://careers.aofoundation.org/search/locale=en_US"
 AO_FOUNDATION_JOBS_PAGE_URL = "https://careers.aofoundation.org/tile-search-results/"
@@ -64,7 +65,7 @@ class AoFoundationJobsParser:
 
     def search(self, request: LinkedInSearchRequest) -> ParserSearchResponse:
         try:
-            with httpx.Client(
+            with ScraplingClient(
                 headers={**AO_FOUNDATION_HEADERS, "Referer": self.base_url},
                 timeout=self.timeout_seconds,
                 follow_redirects=True,

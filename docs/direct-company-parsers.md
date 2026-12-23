@@ -36,8 +36,8 @@ The API loads the group's entries from `apps/api/app/data/career_sites.json`.
 Each entry provides a stable source ID, display name, careers URL, reader and
 public board settings. Keep credentials and applicant data out of these settings.
 Readers in `app/services/parsers/careers` return vacancy records for the normal
-search, inventory and application workflow. The web catalog marks verified
-empty or Swiss-empty sources as `watch` and uses local monograms.
+search, inventory and application workflow. The web catalog marks sources without a verified Swiss opening at setup
+as `watch` and uses local monograms.
 
 On a site first seen without openings, a structured reader recognizes the
 employer's empty message and checks for Schema.org JobPosting entries on each
@@ -49,15 +49,33 @@ the city. Check the linked vacancy for the actual working arrangement.
 
 Run `python -m pytest tests/test_careers*.py` from `apps/api` to check the readers
 and inventory contract. A live check should also inspect individual detail
-pages, application links, board totals and the source's warnings. Bechtle and
-DXC use the application's Playwright Chromium installation.
+pages, application links, board totals and the source's warnings. Dynamic boards such as Bechtle, DXC and PI-ASP use Scrapling with the
+application's Chromium installation.
+
+## Direct employer transport
+
+All live employer traffic goes through Scrapling. Use `ScraplingClient` from
+`app.services.parsers.scrapling_client` for static pages, pagination, public
+read-only search requests and attachments. A single `FetcherSession` retains
+employer cookies for each scan. Use `client.dynamic()` for JS widgets or
+`DynamicSession` to capture a site's own browser responses across several pages.
+Keep browser readiness checks and catalog counts explicit. Treat incomplete
+boards as failures and preserve prior vacancies.
+
+For HTML use the Scrapling response selector or `careers.common.document` for
+the underlying DOM. Decode feeds and PDFs from the original response bytes.
+The `scrapling_defaults` option enables the library's standard headers for
+sites that require them. A monitored section may publish only an invitation
+to send a CV. Recognize its specific baseline and check for JobPosting data
+and links to genuine job descriptions. Never ingest the invitation as a job.
+
 
 
 ## Stack
 
 - Python 3.12, FastAPI, and Pydantic on the backend;
-- `httpx` for HTTP/API requests and parallel detail-page loading;
-- `scrapling` (`Fetcher` and `Selector`) for HTML and CSS selectors;
+- `scrapling` for employer network requests, browser rendering and HTML selectors
+- `httpx` for URL encoding, request and response formats, and test fixtures
 - SQLAlchemy and PostgreSQL for known vacancies, screening results, and matches;
 - OpenAI API or Codex through OpenClaw for AI screening and AI matching;
 - Next.js, React, and TypeScript for source selection and vacancy display;

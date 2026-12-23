@@ -13,6 +13,7 @@ from scrapling import Selector
 
 from app.models.parsers import LinkedInSearchRequest, ParsedJob, ParserSearchResponse
 from app.services.parsers.companies.base import DirectCompanyRequestError
+from app.services.parsers.scrapling_client import ScraplingClient
 
 BOSS_INFO_JOBS_URL = "https://www.bossinfo.com/karriere/jobs/"
 BOSS_INFO_COMPANY = "Boss Info AG"
@@ -69,7 +70,7 @@ class BossInfoJobsParser:
 
     def search(self, request: LinkedInSearchRequest) -> ParserSearchResponse:
         try:
-            with httpx.Client(
+            with ScraplingClient(
                 headers=BOSS_INFO_HEADERS,
                 timeout=self.timeout_seconds,
                 follow_redirects=True,

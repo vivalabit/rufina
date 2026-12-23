@@ -14,6 +14,7 @@ from scrapling import Selector
 
 from app.models.parsers import LinkedInSearchRequest, ParsedJob, ParserSearchResponse
 from app.services.parsers.companies.base import DirectCompanyRequestError
+from app.services.parsers.scrapling_client import ScraplingClient
 
 NETAPP_SWITZERLAND_JOBS_BASE_URL = (
     "https://careers.netapp.com/location/switzerland-jobs/27600/2658434/2"
@@ -74,7 +75,7 @@ class NetAppSwitzerlandJobsParser:
 
     def search(self, request: LinkedInSearchRequest) -> ParserSearchResponse:
         try:
-            with httpx.Client(
+            with ScraplingClient(
                 headers={**NETAPP_HEADERS, "Origin": self.site_origin, "Referer": self.base_url},
                 timeout=self.timeout_seconds,
                 follow_redirects=True,

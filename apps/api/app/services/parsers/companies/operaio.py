@@ -11,6 +11,7 @@ from scrapling import Selector
 
 from app.models.parsers import LinkedInSearchRequest, ParsedJob, ParserSearchResponse
 from app.services.parsers.companies.base import DirectCompanyRequestError
+from app.services.parsers.scrapling_client import ScraplingClient
 
 OPERAIO_CAREERS_URL = "https://www.operaio.ch/en/career"
 OPERAIO_COMPANY = "Operaio GmbH"
@@ -58,7 +59,7 @@ class OperaioJobsParser:
 
     def search(self, request: LinkedInSearchRequest) -> ParserSearchResponse:
         try:
-            with httpx.Client(
+            with ScraplingClient(
                 headers=OPERAIO_HEADERS,
                 timeout=self.timeout_seconds,
                 follow_redirects=True,

@@ -13,6 +13,7 @@ from scrapling import Selector
 
 from app.models.parsers import LinkedInSearchRequest, ParsedJob, ParserSearchResponse
 from app.services.parsers.companies.base import DirectCompanyRequestError
+from app.services.parsers.scrapling_client import ScraplingClient
 
 SWITCH_JOBS_BASE_URL = "https://recruitingapp-2563.umantis.com/Jobs/1?lang=ger"
 SWITCH_HEADERS = {
@@ -57,7 +58,7 @@ class SwitchJobsParser:
 
     def search(self, request: LinkedInSearchRequest) -> ParserSearchResponse:
         try:
-            with httpx.Client(
+            with ScraplingClient(
                 headers=SWITCH_HEADERS,
                 timeout=self.timeout_seconds,
                 follow_redirects=True,

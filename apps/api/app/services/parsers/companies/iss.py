@@ -13,6 +13,7 @@ from scrapling import Selector
 
 from app.models.parsers import LinkedInSearchRequest, ParsedJob, ParserSearchResponse
 from app.services.parsers.companies.base import DirectCompanyRequestError
+from app.services.parsers.scrapling_client import ScraplingClient
 
 ISS_JOBS_BASE_URL = "https://www.ch.issworld.com/de-ch/karriere/offene-stellen"
 ISS_JOBS_API_URL = "https://live.solique.ch/ISS/de/ajax/"
@@ -59,7 +60,7 @@ class IssJobsParser:
 
     def search(self, request: LinkedInSearchRequest) -> ParserSearchResponse:
         try:
-            with httpx.Client(
+            with ScraplingClient(
                 headers={
                     **ISS_HEADERS,
                     "Referer": f"{self.job_board_origin}/ISS/de/",

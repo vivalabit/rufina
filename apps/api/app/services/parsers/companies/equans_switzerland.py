@@ -4,12 +4,13 @@ import re
 from collections.abc import Iterable
 from math import ceil
 from typing import Any
-from urllib.parse import urljoin, urlsplit
+from urllib.parse import parse_qs, urljoin, urlsplit
 
 import httpx
 
 from app.models.parsers import LinkedInSearchRequest, ParsedJob, ParserSearchResponse
 from app.services.parsers.companies.base import DirectCompanyRequestError
+from app.services.parsers.scrapling_client import ScraplingClient
 
 EQUANS_SWITZERLAND_JOBS_BASE_URL = (
     "https://www.equans.com/join-us?jobs_offer%5BrefinementList%5D%5Bcountry_en%5D"
@@ -50,9 +51,7 @@ EQUANS_HEADERS = {
     ),
 }
 JOB_ID_PATTERN = re.compile(r"^\d+$")
-JOB_PATH_PATTERN = re.compile(
-    r"^/(?:en/)?jobs/(?P<id>\d+)-[a-z0-9][a-z0-9-]*$", re.IGNORECASE
-)
+JOB_PATH_PATTERN = re.compile(r"^/(?:en/)?jobs/(?P<id>\d+)-[a-z0-9][a-z0-9-]*$", re.IGNORECASE)
 TIMESTAMP_PATTERN = re.compile(r"^\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}$")
 
 
@@ -88,13 +87,8 @@ class EquansSwitzerlandJobsParser:
 
     def search(self, request: LinkedInSearchRequest) -> ParserSearchResponse:
         try:
-            with httpx.Client(
-                headers={
-                    **EQUANS_HEADERS,
-                    "Referer": self.base_url,
-                    "x-algolia-application-id": self.application_id,
-                    "x-algolia-api-key": self.api_key,
-                },
+            with ScraplingClient(
+                headers=EQUANS_HEADERS,
                 timeout=self.timeout_seconds,
                 follow_redirects=True,
                 transport=self.transport,
@@ -126,9 +120,22 @@ class EquansSwitzerlandJobsParser:
         client: httpx.Client,
         *,
         page: int,
+        board: dict[int, dict[str, Any]] | None = None,
     ) -> tuple[int, int, int, list[dict[str, Any]]]:
+        if board is not None:
+            if page not in board:
+                raise EquansSwitzerlandParseError(
+                    f"Equans job board did not load results page {page + 1}"
+                )
+            return parse_search_payload(board[page], expected_page=page)
+
         response = client.post(
             self.search_url,
+            headers={
+                "Referer": self.base_url,
+                "x-algolia-application-id": self.application_id,
+                "x-algolia-api-key": self.api_key,
+            },
             json={
                 "query": "",
                 "filters": EQUANS_FILTERS,
@@ -141,9 +148,52 @@ class EquansSwitzerlandJobsParser:
         response.raise_for_status()
         return parse_search_payload(response.json(), expected_page=page)
 
+    def fetch_board(self, client: ScraplingClient) -> dict[int, dict[str, Any]]:
+        """Read the results loaded by Equans' public Swiss job board."""
+        pages: dict[int, dict[str, Any]] = {}
+        host = urlsplit(EQUANS_SWITZERLAND_JOBS_SEARCH_URL).hostname
+
+        def receive(response):
+            target = urlsplit(response.url)
+            if (
+                target.hostname != host
+                or target.path != "/1/indexes/*/queries"
+                or response.status != 200
+            ):
+                return
+            for result in response.json().get("results", []):
+                # The same response contains a global facet-only result.
+                if result.get("index") != "jobs_offer" or not result.get("hitsPerPage"):
+                    continue
+                pages[result["page"]] = result
+
+        def setup(page):
+            page.on("response", receive)
+
+        def render(page):
+            for number in range(self.max_pages):
+                if number:
+                    if number == 1:
+                        decline = page.get_by_text("Continue without Accepting", exact=True)
+                        if decline.count():
+                            decline.first.click(timeout=5000)
+                    page.locator(".ais-InfiniteHits .show-more button").click(timeout=8000)
+                for _ in range(120):
+                    if number in pages:
+                        break
+                    page.wait_for_timeout(100)
+                if number not in pages:
+                    return
+                count = pages[number].get("nbPages")
+                if not isinstance(count, int) or count > self.max_pages or number + 1 >= count:
+                    return
+
+        client.dynamic(self.base_url, page_setup=setup, page_action=render).raise_for_status()
+        return pages
+
     def collect_records(
         self,
-        client: httpx.Client,
+        client: ScraplingClient,
     ) -> tuple[list[dict[str, Any]], int, int]:
         page_requests = 0
         last_total = 0
@@ -152,7 +202,15 @@ class EquansSwitzerlandJobsParser:
         # Algolia pages can shift when an offer is added or removed. Accept a
         # snapshot only when every page agrees on totals and all IDs are unique.
         for catalog_pass in range(1, self.max_catalog_passes + 1):
-            first_page = self.fetch_page(client, page=0)
+            # Preserve explicitly configured search endpoints. The default
+            # board loads its public results itself, without sending API keys.
+            board = (
+                self.fetch_board(client)
+                if self.search_url.lower() == EQUANS_SWITZERLAND_JOBS_SEARCH_URL.lower()
+                else None
+            )
+
+            first_page = self.fetch_page(client, page=0, board=board)
             page_requests += 1
             expected_total = first_page[1]
             expected_pages = first_page[2]
@@ -170,7 +228,7 @@ class EquansSwitzerlandJobsParser:
 
             pages = [first_page]
             for page in range(1, required_pages):
-                pages.append(self.fetch_page(client, page=page))
+                pages.append(self.fetch_page(client, page=page, board=board))
                 page_requests += 1
 
             records_by_id: dict[str, dict[str, Any]] = {}
@@ -187,7 +245,7 @@ class EquansSwitzerlandJobsParser:
                 records_seen += len(records)
                 for record in records:
                     job_id = str(record["id"])
-                    normalized = dict(record)
+                    normalized = {k: record[k] for k in EQUANS_ATTRIBUTES if k in record}
                     normalized["listing_page"] = page
                     normalized["listing_pass"] = catalog_pass
                     normalized["total_available"] = expected_total
@@ -206,20 +264,38 @@ class EquansSwitzerlandJobsParser:
 
     def normalize_job(self, record: dict[str, Any]) -> ParsedJob:
         public_url = build_job_url(self.base_url, record.get("url_en"))
+        apply_url = optional_text(record.get("apply_url_en"))
+        target = urlsplit(apply_url or "")
+        query = parse_qs(target.query)
+        if not (
+            target.scheme == "https"
+            and target.hostname == "career55.sapsf.eu"
+            and query.get("company") == ["equans"]
+            and query.get("career_ns") == ["job_application"]
+            and query.get("career_job_req_id", [""])[0].isdigit()
+        ):
+            apply_url = public_url
+        raw = dict(record)
+        description = optional_text(record.get("description_en"))
+        if (
+            not any(char.isalpha() for char in description or "")
+            or description == optional_text(record.get("title_en"))
+            or description == "EinleitungAufgabeProfilChance"
+        ):
+            description = None
+            raw["detail_error"] = "Equans published no vacancy description"
         return ParsedJob(
             source=self.parser_id,
             title=optional_text(record.get("title_en")),
             company="Equans",
             location=extract_location(record),
             url=public_url,
-            # Equans publishes one generic SuccessFactors URL for every offer.
-            # Keep the vacancy page so the offer ID/context is not lost.
-            apply_url=public_url,
+            apply_url=apply_url,
             posted_at=optional_text(record.get("created_at")),
             employment_type=extract_employment_type(record),
             seniority=None,
-            description=optional_text(record.get("description_en")),
-            raw=dict(record),
+            description=description,
+            raw=raw,
         )
 
 
